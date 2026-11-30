@@ -2,7 +2,7 @@
 
 Een onofficiële checklist-gids voor GTA VI, in het Nederlands. Per hoofdstuk zie je wat je moet doen voor het verhaal verdergaat, zodat je geen verzamelobjecten, unieke wapens, voertuigen of zijmissies mist.
 
-**[Open de app](https://JOUWNAAM.github.io/leonida-gids/)**
+**[Open de app](https://3DMS-Timo.github.io/leonida-guide/)**
 
 ## Wat staat erin
 
