@@ -304,6 +304,42 @@
     }
   }
 
+  // Uitnodiging om de gids als app te installeren
+  function setupInstall() {
+    const box = $("installBox"), btn = $("installBtn"), help = $("installHelp");
+    const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+    if (standalone || prefs.installDismissed) return;
+    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    let deferred = null;
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferred = e;
+      box.hidden = false;
+    });
+    if (isIOS) box.hidden = false;
+
+    btn.addEventListener("click", async () => {
+      if (deferred) {
+        deferred.prompt();
+        const { outcome } = await deferred.userChoice;
+        deferred = null;
+        if (outcome === "accepted") box.hidden = true;
+      } else if (isIOS) {
+        help.textContent = "Tik op de deelknop (het vierkantje met de pijl omhoog) en kies ‘Zet op beginscherm’.";
+        help.hidden = false;
+      }
+    });
+    window.addEventListener("appinstalled", () => { box.hidden = true; });
+    $("installClose").addEventListener("click", () => {
+      box.hidden = true;
+      prefs.installDismissed = true;
+      save(PREFS_KEY, prefs);
+    });
+  }
+
+  setupInstall();
   setupControls();
   loadContent();
 

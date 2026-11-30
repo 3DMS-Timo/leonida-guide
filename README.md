@@ -25,7 +25,7 @@ De gids wordt regelmatig aangevuld.
 
 ## Installeren op je telefoon
 
-Je hebt geen app store en geen account nodig.
+Je hebt geen app store en geen account nodig. In Chrome, Edge en Safari verschijnt bovenaan de app een knop **Installeer als app**. Zie je die niet, volg dan de stappen hieronder.
 
 **Android:** open de link in Chrome, tik op het menu (⋮) en kies **App installeren** of **Toevoegen aan startscherm**.
 

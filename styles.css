@@ -86,6 +86,43 @@ body::before {
   padding-right: 1.125rem;
 }
 
+/* Uitnodiging om te installeren */
+.install {
+  margin: 1.1rem 0 0;
+  padding: .85rem .95rem;
+  background: var(--surface);
+  border: 1px solid var(--magenta);
+  border-radius: 14px;
+  box-shadow: 0 0 16px var(--glow-magenta), inset 0 0 14px rgba(201, 52, 155, .18);
+}
+.install[hidden] { display: none; }
+.install-text { margin: 0 0 .65rem; font-weight: 600; }
+.install-actions { display: flex; align-items: center; gap: .75rem; }
+.install-btn {
+  font: inherit;
+  font-weight: 800;
+  color: var(--on-accent);
+  background: linear-gradient(90deg, var(--pink), var(--orange));
+  border: 0;
+  border-radius: 999px;
+  padding: .5rem 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 0 14px var(--glow-pink);
+}
+.install-close {
+  margin-left: auto;
+  font: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  padding: .25rem .5rem;
+  cursor: pointer;
+}
+.install-help { margin: .65rem 0 0; color: var(--muted); font-size: .9rem; }
+.install-help[hidden] { display: none; }
+.install-btn:focus-visible, .install-close:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 .spoiler-banner {
   display: inline-block;
   margin: 1.1rem 0 0;
