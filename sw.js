@@ -1,5 +1,6 @@
-// Netwerk eerst, cache als terugval: nieuwe inhoud verschijnt meteen, offline werkt de laatste versie.
-const CACHE = "leonida-v1";
+// Netwerk eerst (zonder browsercache), cache als terugval:
+// elke opening met internet haalt de nieuwste bestanden op, offline werkt de laatste versie.
+const CACHE = "leonida-v2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "content.json", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png"];
 
@@ -16,17 +17,22 @@ self.addEventListener("activate", (e) => {
 });
 
 self.addEventListener("fetch", (e) => {
-  if (e.request.method !== "GET") return;
+  const req = e.request;
+  if (req.method !== "GET") return;
+  const sameOrigin = new URL(req.url).origin === self.location.origin;
+  const network = sameOrigin
+    ? fetch(req.url, { cache: "no-cache", credentials: "same-origin" })
+    : fetch(req);
   e.respondWith(
-    fetch(e.request)
+    network
       .then((res) => {
         if (res && (res.ok || res.type === "opaque")) {
           const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
+          caches.open(CACHE).then((c) => c.put(req, copy));
         }
         return res;
       })
-      .catch(() => caches.match(e.request, { ignoreSearch: true })
+      .catch(() => caches.match(req, { ignoreSearch: true })
         .then((hit) => hit || caches.match("index.html")))
   );
 });

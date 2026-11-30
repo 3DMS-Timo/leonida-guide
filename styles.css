@@ -3,54 +3,33 @@
    coral #F87572, orange #FF9B55, warm yellow #FFB458 */
 
 :root {
-  /* Licht: zonsondergang op papier */
-  --bg: #FFF3E9;
-  --bg-glass: rgba(255, 243, 233, .9);
-  --surface: #FFFFFF;
-  --surface-2: #FFE4D4;
-  --ink: #2A0B4D;
-  --muted: #6B3B85;
-  --line: #F0C9C0;
+  /* Altijd donker: Vice City bij nacht */
+  --bg: #160628;
+  --bg-glass: rgba(22, 6, 40, .86);
+  --surface: #24093F;
+  --surface-2: #3B146B;
+  --ink: #FFF1E6;
+  --muted: #D2B4E6;
+  --line: #4B1C7E;
   --violet: #3B146B;
   --purple: #7B208F;
-  --magenta: #B8288A;
-  --pink: #E0506A;
+  --magenta: #C9349B;
+  --pink: #F36A78;
   --coral: #F87572;
   --orange: #FF9B55;
   --yellow: #FFB458;
-  --on-accent: #2A0B4D;
-  --glow-magenta: rgba(201, 52, 155, .28);
-  --glow-pink: rgba(243, 106, 120, .3);
-  --glow-yellow: rgba(255, 155, 85, .35);
-  --title-ink: #3B146B;
+  --on-accent: #1F0838;
+  --glow-magenta: rgba(201, 52, 155, .75);
+  --glow-pink: rgba(243, 106, 120, .7);
+  --glow-yellow: rgba(255, 180, 88, .7);
+  --title-ink: #FFF1E6;
   --sunset: linear-gradient(90deg, #C9349B, #F36A78, #FF9B55, #FFB458);
-  --check-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7' fill='none' stroke='%232A0B4D' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --check-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7' fill='none' stroke='%231F0838' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
+  color-scheme: dark;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* Donker: Vice City bij nacht */
-    --bg: #160628;
-    --bg-glass: rgba(22, 6, 40, .86);
-    --surface: #24093F;
-    --surface-2: #3B146B;
-    --ink: #FFF1E6;
-    --muted: #D2B4E6;
-    --line: #4B1C7E;
-    --magenta: #C9349B;
-    --pink: #F36A78;
-    --on-accent: #1F0838;
-    --glow-magenta: rgba(201, 52, 155, .75);
-    --glow-pink: rgba(243, 106, 120, .7);
-    --glow-yellow: rgba(255, 180, 88, .7);
-    --title-ink: #FFF1E6;
-    --check-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7' fill='none' stroke='%231F0838' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-    color-scheme: dark;
-  }
 }
 
 *, *::before, *::after { box-sizing: inherit; }
@@ -143,9 +122,6 @@ h1 {
   text-underline-offset: 4px;
   text-shadow: 0 0 10px var(--glow-yellow);
 }
-@media (prefers-color-scheme: light) {
-  .top-links a { color: var(--magenta); text-shadow: none; }
-}
 
 .chapters { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: .75rem; }
 .chapters button {
@@ -165,6 +141,13 @@ h1 {
   border-color: var(--magenta);
   box-shadow: 0 0 0 1px var(--magenta), 0 0 14px var(--glow-magenta), inset 0 0 10px var(--glow-magenta);
 }
+.chapters button.locked {
+  color: var(--muted);
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--purple);
+}
+.chapters button.locked:hover { color: var(--ink); border-color: var(--pink); }
 .chapter-sub { margin: 0; color: var(--muted); }
 .progress-text {
   margin: .6rem 0 0;
@@ -173,9 +156,6 @@ h1 {
   font-size: 1.35rem;
   color: var(--yellow);
   text-shadow: 0 0 12px var(--glow-yellow);
-}
-@media (prefers-color-scheme: light) {
-  .progress-text { color: var(--purple); text-shadow: none; }
 }
 
 /* ---------- Werkbalk ---------- */
@@ -273,9 +253,6 @@ details[open] > summary .section-title { color: var(--ink); }
   white-space: nowrap;
 }
 .section-count.complete { color: var(--yellow); text-shadow: 0 0 10px var(--glow-yellow); }
-@media (prefers-color-scheme: light) {
-  .section-count.complete { color: var(--magenta); text-shadow: none; }
-}
 
 ul.items { list-style: none; margin: 0 0 1.1rem; padding: 0; }
 .item { margin: 0 0 .55rem; }
@@ -326,7 +303,14 @@ ul.items { list-style: none; margin: 0 0 1.1rem; padding: 0; }
   color: var(--pink);
   text-shadow: 0 0 8px var(--glow-pink);
 }
-@media (prefers-color-scheme: light) { .item-tag { text-shadow: none; } }
+.item-meta {
+  display: inline-block;
+  margin-top: .45rem;
+  margin-right: .75rem;
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--orange);
+}
 .item img { display: block; max-width: 100%; border-radius: 8px; margin-top: .5rem; }
 .item.done .item-title, .item.done .item-text, .item.done .item-tag { opacity: .6; }
 .item.done .item-title { text-decoration: line-through; text-decoration-color: var(--pink); text-decoration-thickness: 2px; }
@@ -345,6 +329,8 @@ ul.items { list-style: none; margin: 0 0 1.1rem; padding: 0; }
 /* ---------- Voet ---------- */
 .foot { padding-bottom: 2.5rem; color: var(--muted); font-size: .85rem; }
 .foot p { margin: .25rem 0; }
+.foot .spoiler { margin-bottom: 1rem; }
+.reset.inline { margin: 0 0 0 .35rem; font-size: inherit; }
 .reset {
   font: inherit;
   color: var(--pink);

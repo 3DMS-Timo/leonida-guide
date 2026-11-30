@@ -288,7 +288,8 @@
             }
           ]
         }
-      ]
+      ],
+      "number": 1
     },
     {
       "id": "h2",
@@ -712,18 +713,14 @@
               "text": "0300 is gelezen uit een transcript. Bevestig in het spel."
             },
             {
-              "id": "prijs-dominator",
-              "title": "Registratieprijs Dominator",
-              "text": "$2.950 lijkt laag tegenover de verkoopprijs van $7.200."
-            },
-            {
               "id": "namen",
               "title": "Namen",
               "text": "Wapen- en plaatsnamen komen uit automatische transcripten en kunnen verkeerd gespeld zijn."
             }
           ]
         }
-      ]
+      ],
+      "number": 2
     },
     {
       "id": "h3",
@@ -926,11 +923,559 @@
             }
           ]
         }
+      ],
+      "number": 3
+    },
+    {
+      "id": "h4",
+      "number": 4,
+      "title": "Hoofdstuk 4",
+      "subtitle": "Y Hotel: alles wat je moet doen vóór Sunset",
+      "sections": [
+        {
+          "id": "vertrek",
+          "title": "Voor je vertrekt",
+          "items": [
+            {
+              "id": "point-of-no-return",
+              "title": "Ken het point of no return",
+              "text": "Na VCIA Takedown en het telefoontje van Valentina ligt er een envelop aan de balie van het Y Hotel. Zodra je die oppakt, start Sunset en speel je zes à zeven verhaalmissies na elkaar, tot ver in Hoofdstuk 5. Je verliest ook de suite in het Y Hotel.",
+              "missable": true
+            },
+            {
+              "id": "saves",
+              "title": "Maak drie backup-saves",
+              "text": "Vóór Power Play (voor Felipe), vóór VCIA Takedown (voor het unieke wapen) en vlak voor je naar de balie van het Y Hotel gaat. Het laatste deel van dit hoofdstuk bevat ook een keuze die het verhaal beïnvloedt.",
+              "missable": true
+            },
+            {
+              "id": "abe-75000",
+              "title": "Hou $75.000 klaar voor Abe",
+              "text": "Na Party Hard moet je $75.000 naar Abe Gonzalez sturen via BuckMe om het verhaal verder te zetten."
+            }
+          ]
+        },
+        {
+          "id": "missables",
+          "title": "Wat je kunt missen",
+          "items": [
+            {
+              "id": "bad-driver",
+              "title": "Bad Driver! (Felipe)",
+              "text": "Na Party Hard contacteert Andrea je over Felipe. Je vindt hem in een bar in Millport, als Jason of Lucia. Doe dit vóór Power Play, anders is de missie weg. Spaar je Felipe, dan krijg je later zijn auto via Collect Felipe’s Gift. Dood je hem, dan betaalt Andrea $20.000. Sla op voor je kiest.",
+              "missable": true
+            },
+            {
+              "id": "shayna",
+              "title": "This Is a Free Call From… (Shayna)",
+              "text": "Alleen als Lucia. Rij na Lawyer Up door of rond Hamlet, dan vraagt Shayna een lift vanuit de gevangenis. Start Pick Up Shayna (zandloper) zodra hij verschijnt, want de missie kan verlopen. Telt niet mee voor 100%.",
+              "missable": true
+            },
+            {
+              "id": "lmg6",
+              "title": "Francisco’s LMG-6 (VCIA Takedown)",
+              "text": "In het laatste vuurgevecht, als je met Jason Andrea verdedigt terwijl ze de tassen inlaadt: raap het wapen van de grond voor je in het busje stapt.",
+              "missable": true
+            },
+            {
+              "id": "squalo",
+              "title": "Ultimate Edition: Shitzu Squalo",
+              "text": "Boot aan Washington Beach met een kist explosieve wapens aan boord. Volgens de meeste bronnen alleen in dit hoofdstuk: neem boot en kist voor Sunset.",
+              "missable": true
+            }
+          ]
+        },
+        {
+          "id": "tips-h4",
+          "title": "Handig in dit hoofdstuk",
+          "items": [
+            {
+              "id": "y-hotel-autos-h4",
+              "title": "Auto’s aan het Y Hotel",
+              "text": "Tijdens Ocean Beach, de eerste missie, staan nog dure auto’s op de oprit. Daarna niet meer."
+            },
+            {
+              "id": "bankkluizen",
+              "title": "That’s Where the Money Is…",
+              "text": "Na de overval op de luchthaven (‘Wait at the Cafe’) gaan acht grote bankkluizen open. Die kun je ook na het verhaal nog beroven."
+            },
+            {
+              "id": "advanced-tracker",
+              "title": "Ontgrendel het verwijderen van Advanced Trackers",
+              "text": "Na Photo/Shoot: lever genoeg auto’s van Randy’s Wish List tot hij vraagt naar een ’64 Declasse Mamba GT (¡Dale Mamba!). Daarna kun je bij elke Pay ’n’ Spray auto’s met een Advanced Tracker registreren of verkopen."
+            }
+          ]
+        },
+        {
+          "id": "kan-later",
+          "title": "Kan ook later",
+          "info": true,
+          "items": [
+            {
+              "id": "later-eddie",
+              "title": "Eddie Acosta",
+              "text": "Zijn feest en crypto-opzet lopen door in Hoofdstuk 5. Ga alleen en betaal hem geen $50.000."
+            },
+            {
+              "id": "later-pete",
+              "title": "Pilot Pete",
+              "text": "Jasons vrachtvluchten (The Last Mile) lopen door in Hoofdstuk 5."
+            },
+            {
+              "id": "suite-701",
+              "title": "Suite 701",
+              "text": "In de suite van het Y Hotel liggen geen missable tijdschriften of kaarten. Scan wel WAiNK-sculptuur #22 aan de ingang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h5",
+      "number": 5,
+      "title": "Hoofdstuk 5",
+      "subtitle": "De finale: alles wat je moet doen vóór Protective Custody",
+      "sections": [
+        {
+          "id": "vertrek",
+          "title": "Voor de finale",
+          "items": [
+            {
+              "id": "geen-missables",
+              "title": "Niets definitief te missen",
+              "text": "Er is in dit hoofdstuk geen inhoud gevonden die je definitief kunt missen. Na de aftiteling kom je terug in free roam, net vóór Meet Abe."
+            },
+            {
+              "id": "vrij-rondrijden",
+              "title": "Free roam komt terug na Operation Savage Glory",
+              "text": "Tot dan zit je vast aan een reeks missies met een vast wantedniveau van vijf sterren."
+            },
+            {
+              "id": "abe-150000",
+              "title": "Betaal Abe $150.000",
+              "text": "Na Honest Abe stuur je $150.000 naar het kantoor van Abe via BuckMe. Pas daarna kun je Protective Custody starten."
+            },
+            {
+              "id": "einde-factoren",
+              "title": "Je einde hangt af van drie dingen",
+              "text": "Je Family Savings, je Criminal Profile en je relatie tussen Jason en Lucia op het moment dat je Protective Custody start. Zet overtollig geld op Family Savings vóór je naar Abe gaat.",
+              "missable": true
+            },
+            {
+              "id": "relatie-bevroren",
+              "title": "Je relatie wordt vastgezet",
+              "text": "Het relatieniveau van Jason en Lucia wordt bevroren op de waarde van de eerste keer dat je Meet Abe bereikt.",
+              "missable": true
+            },
+            {
+              "id": "saves-finale",
+              "title": "Sla op vóór de laatste twee missies",
+              "text": "Maak een save in een apart slot vóór Protective Custody en nog een vóór The End of the Road. Zo kun je later een ander einde proberen.",
+              "missable": true
+            },
+            {
+              "id": "proceed-postpone",
+              "title": "Proceed of Postpone",
+              "text": "Aan de deur van Abe kies je Proceed of Postpone. Met Postpone hou je de marker en kun je eerst nog dingen afronden."
+            }
+          ]
+        },
+        {
+          "id": "na-afloop",
+          "title": "Na de aftiteling",
+          "info": true,
+          "items": [
+            {
+              "id": "na-cheats",
+              "title": "Cheats en 100%",
+              "text": "Na het verhaal worden cheats ontgrendeld en verschijnt de 100%-checklist."
+            },
+            {
+              "id": "na-zijreeksen",
+              "title": "Zijreeksen",
+              "text": "Een checklist raadt aan om de reeksen van Andy, Bret, Tyrone en Pilot Pete af te ronden vóór de finale. Nodig is het niet: ze blijven beschikbaar na het verhaal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verzamel",
+      "kind": "rubric",
+      "title": "Verzamelobjecten",
+      "subtitle": "Alle soorten, hoeveel er zijn en wat je nodig hebt voor 100%",
+      "sections": [
+        {
+          "id": "100-procent",
+          "title": "Wat telt voor 100%",
+          "items": [
+            {
+              "id": "v-kaarten",
+              "title": "Verzamelkaarten: 15 van 18 sets",
+              "text": "480 kaarten in 18 sets. Je hebt 15 volledige sets nodig. Kies de drie moeilijkste om over te slaan, best grote sets van 36."
+            },
+            {
+              "id": "v-wainK",
+              "title": "WAiNK-locaties: 100 scans",
+              "text": "Meer dan 112 plekken: bezienswaardigheden, curiosa, sculpturen en No Flusher-tags. Scan met de WAiNK-app."
+            },
+            {
+              "id": "v-flamingos",
+              "title": "Cocaine Flamingos: 100 van 125",
+              "text": "Schiet op het lijf van een roze tuinflamingo. Hij laat cocaïne vallen die je bij een heler verkoopt. Flamingo’s met een zwart-gele bek zijn decoratie en breken niet."
+            },
+            {
+              "id": "v-onderwater",
+              "title": "Onderwatervondsten: alle 33",
+              "text": "In zeven scheepswrakreeksen, via de duikjobs van Kenton (vanaf Hoofdstuk 1). Daarnaast moet je 5 van de 7 reeksen van Kenton afronden."
+            },
+            {
+              "id": "v-lezen",
+              "title": "Tijdschriften, boeken en strips: 30 van 34",
+              "text": "27 titels plus 7 Book Swaps. Elke titel telt één keer, en de meeste liggen ook op vaste plekken elders."
+            },
+            {
+              "id": "v-meditatie",
+              "title": "Meditatieplekken: 15 van 18",
+              "text": "Voor de trofee Positive Mental Attitude heb je alle 18 nodig."
+            },
+            {
+              "id": "v-styles",
+              "title": "Discovered Styles: 70 van 79",
+              "text": "Tattoo-magazines van Jason, Lucia en algemene, plus 34 luxehorloges. Magazines scan je met WAiNK."
+            },
+            {
+              "id": "v-playlists",
+              "title": "Unieke playlists: allebei",
+              "text": "Twee verborgen radioplaylists."
+            },
+            {
+              "id": "v-bret-decks",
+              "title": "Bret’s Target Decks: alle 15",
+              "text": "Hoort bij de jacht via Bret."
+            },
+            {
+              "id": "v-basketbal",
+              "title": "Basketbalringen: 90 van 100",
+              "text": "Ook goed voor Focus."
+            },
+            {
+              "id": "v-stunts",
+              "title": "Stunts: 300 van 397",
+              "text": "130 stuntsprongen, 202 keer onder een brug door, 40 vliegtuigen door een smalle opening en 25 basejumps. Met 250 krijg je de trofee Cunning Stunts."
+            },
+            {
+              "id": "v-dieren",
+              "title": "Dieren: 100 van 255",
+              "text": "Bestudeer ze met een verrekijker, je hoeft niet te jagen. Elk hondenras en kattenras telt apart, vissen tellen als je erlangs zwemt."
+            },
+            {
+              "id": "v-voertuigen",
+              "title": "Voertuigen: 200 van 277 basismodellen",
+              "text": "Elk voertuig dat je ontdekt telt. Met 100 krijg je de trofee Whip It Good."
+            },
+            {
+              "id": "v-wapens",
+              "title": "Standaardwapens: 50",
+              "text": "Wapens ontdekken telt mee voor 100%."
+            }
+          ]
+        },
+        {
+          "id": "kaartsets",
+          "title": "De 18 kaartsets",
+          "items": [
+            {
+              "id": "set-vc-flamingos",
+              "title": "Vice City Flamingos (24)",
+              "text": "Alle 24 geeft de schermfilter Bubblegum."
+            },
+            {
+              "id": "set-vc-narcos",
+              "title": "Vice City Narcos (24)",
+              "text": "Bryson Powers in de Starlet Motel hoort hierbij."
+            },
+            {
+              "id": "set-vc-manatees",
+              "title": "Vice City Manatees (24)"
+            },
+            {
+              "id": "set-vc-futbol",
+              "title": "Vice City Club De Fútbol (30)"
+            },
+            {
+              "id": "set-lc-swingers",
+              "title": "Liberty City Swingers (24)"
+            },
+            {
+              "id": "set-lc-penetrators",
+              "title": "Liberty City Penetrators (24)"
+            },
+            {
+              "id": "set-lc-wrath",
+              "title": "Liberty City Wrath (24)"
+            },
+            {
+              "id": "set-ls-corkers",
+              "title": "Los Santos Corkers (24)",
+              "text": "Eén bron telt er 25."
+            },
+            {
+              "id": "set-ls-panic",
+              "title": "Los Santos Panic (24)"
+            },
+            {
+              "id": "set-ls-pounders",
+              "title": "Los Santos Pounders (24)"
+            },
+            {
+              "id": "set-wrestling",
+              "title": "Backyard Wrestling (12)",
+              "text": "De kleinste set."
+            },
+            {
+              "id": "set-top-hooker",
+              "title": "America’s Next Top Hooker (24)"
+            },
+            {
+              "id": "set-delights",
+              "title": "Delights Dancers (18)",
+              "text": "Vicki (nr. 2) en Harley zitten in Port Gellhorn."
+            },
+            {
+              "id": "set-jack-hearts",
+              "title": "Jack of Hearts Dancers (36)"
+            },
+            {
+              "id": "set-nine1nine",
+              "title": "Nine1Nine Dancers (36)"
+            },
+            {
+              "id": "set-ratface",
+              "title": "The Legends of Ratface (36)"
+            },
+            {
+              "id": "set-right-wing",
+              "title": "Right Wing: America’s Hero (36)"
+            },
+            {
+              "id": "set-ed-comics",
+              "title": "Ed Comics Universe (36)"
+            }
+          ]
+        },
+        {
+          "id": "tips-verzamel",
+          "title": "Tips",
+          "info": true,
+          "items": [
+            {
+              "id": "t-volgen",
+              "title": "Je voortgang volgen",
+              "text": "Open de kaart, ga met L1/R1 (LB/RB) naar Progress en kies Collections. Daar zie je vanaf het begin hoeveel er van elke soort is."
+            },
+            {
+              "id": "t-kaarten-vinden",
+              "title": "Waar kaarten liggen",
+              "text": "Binnen op tafels en aan muren, buiten in gele telefooncellen en op gereedschapskisten. Kijk ook in garages, trailers en achterkamers."
+            },
+            {
+              "id": "t-kleurvarianten",
+              "title": "Kleurvarianten tellen apart",
+              "text": "Brons, zilver en goud zijn aparte kaarten. Dubbele exemplaren tellen niet."
+            },
+            {
+              "id": "t-verkopen",
+              "title": "Kaarten verkopen",
+              "text": "Pandjeshuizen betalen ongeveer $20 tot meer dan $1.000 per kaart. Een verkochte kaart blijft meetellen in je collectie. Check wel eerst de prijs van zeldzame kaarten."
+            },
+            {
+              "id": "t-horloges",
+              "title": "Luxehorloges",
+              "text": "Met 10 horloges krijg je een cheat om de tijd vooruit te zetten, met 20 een cheat om de tijd stil te zetten."
+            },
+            {
+              "id": "t-flamingo-cheat",
+              "title": "50 flamingo’s",
+              "text": "Geeft de cheat voor een opblaasbare flamingo."
+            },
+            {
+              "id": "t-checklist",
+              "title": "De 100%-checklist",
+              "text": "Alles wat je tijdens het verhaal verzamelt telt mee, maar de checklist zelf verschijnt pas na de aftiteling. Het verhaal is goed voor de helft van de 100%."
+            },
+            {
+              "id": "t-trofeeen",
+              "title": "Trofeeën",
+              "text": "Don’t Touch My Deck (3 kaartsets), You WAiNKer! (100 scans), This Was No Boat Accident (scheepswrakken), Positive Mental Attitude (alle 18 meditaties) en Whip It Good (100 voertuigen)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voertuigen",
+      "kind": "rubric",
+      "title": "Voertuigen",
+      "subtitle": "Registreren, trackers, de beste auto’s en geld verdienen met auto’s",
+      "sections": [
+        {
+          "id": "zo-werkt-het",
+          "title": "Zo werkt het",
+          "info": true,
+          "items": [
+            {
+              "id": "trackers",
+              "title": "Drie soorten trackers",
+              "text": "Geen tracker, een Standard Tracker (geel) of een Advanced Tracker. Check het met de scanner-app voor je een auto steelt. Niet-geregistreerde gestolen auto’s verdwijnen na een tijd."
+            },
+            {
+              "id": "moses-uitleg",
+              "title": "Moses (Hoofdstuk 2)",
+              "text": "Neemt alleen auto’s zonder tracker. Je eerste registratie is gratis, daarna betaal je per auto.",
+              "chapter": 2
+            },
+            {
+              "id": "garages-kopen",
+              "title": "Garages kopen",
+              "text": "Via de Vice City Real Estate-app (vanaf Hoofdstuk 2). Er zijn acht garages te koop, van $4.000 tot $40.000.",
+              "chapter": 2
+            },
+            {
+              "id": "payns-standard",
+              "title": "Pay ’n’ Spray en Standard Trackers",
+              "text": "Vanaf Hoofdstuk 3, nadat je Randy hebt ontmoet, kun je auto’s met een Standard Tracker registreren bij een Pay ’n’ Spray.",
+              "chapter": 3
+            },
+            {
+              "id": "key-cloner",
+              "title": "Key Cloner",
+              "text": "Moderne dure auto’s start je niet zonder Key Cloner. Je krijgt hem van Randy in Clonin’ Keys, Makin’ GS (Hoofdstuk 3), ongeveer halverwege dat hoofdstuk.",
+              "chapter": 3
+            },
+            {
+              "id": "advanced-uitleg",
+              "title": "Advanced Trackers",
+              "text": "Pas na Photo/Shoot in Hoofdstuk 4 en de Mamba GT voor Randy kun je ze bij een Pay ’n’ Spray registreren of verkopen. Wijs op de kaart een Pay ’n’ Spray aan om te zien welke trackers hij aanvaardt.",
+              "chapter": 4
+            },
+            {
+              "id": "unieke-naam",
+              "title": "Registreren wist de naam",
+              "text": "Registreer je een unieke auto, dan verliest hij zijn speciale naam."
+            }
+          ]
+        },
+        {
+          "id": "gratis-registratie",
+          "title": "Beste auto voor je gratis registratie",
+          "items": [
+            {
+              "id": "penumbra-ff",
+              "title": "Maibatsu ’97 Penumbra FF",
+              "text": "Groen, in een villagarage op Vespucci Island. Geen tracker en geen Key Cloner nodig, een van de snelste auto’s die je in Hoofdstuk 2 kunt registreren. De favoriet van de meeste gidsen.",
+              "chapter": 2
+            },
+            {
+              "id": "firebug",
+              "title": "Vapid Firebug Dominator",
+              "text": "Voor La Cascara Motel in Port Gellhorn. Supercharger en nitro, registratie normaal $2.950, verkoop ongeveer $7.000.",
+              "chapter": 2
+            },
+            {
+              "id": "kamacho",
+              "title": "Black Moth Kamacho",
+              "text": "Bij het safehouse La Polilla Negra in Watson Bay. Zes plaatsen in de kofferbak, sterk offroad, geen tracker.",
+              "chapter": 2
+            },
+            {
+              "id": "bison",
+              "title": "Bravado Bison 1800",
+              "text": "In Hamlet, onder Boone Speedway. Zes plaatsen in de kofferbak, de praktische keuze.",
+              "chapter": 2
+            },
+            {
+              "id": "sultan",
+              "title": "Emperor Sultan",
+              "text": "Ten noorden van de werkplaats van Moses. Vier zitplaatsen, vier plaatsen in de kofferbak, registratie $1.600.",
+              "chapter": 2
+            },
+            {
+              "id": "raceway-parking",
+              "title": "Tip: parking van Gellhorn Raceway",
+              "text": "Daar staan elke dag andere auto’s. Kijk na een nacht slapen opnieuw.",
+              "chapter": 2
+            }
+          ]
+        },
+        {
+          "id": "gratis-autos",
+          "title": "Gratis auto’s om te halen",
+          "items": [
+            {
+              "id": "moses-sultan",
+              "title": "Moses’ custom Sultan",
+              "text": "Een geschenk na zijn optionele aanvragen (Karin Futo, Annis Hellion, BF Bandito en een Western Nightblade). Staat in de kleine garage naast de werkplaats.",
+              "chapter": 2
+            },
+            {
+              "id": "growler-veh",
+              "title": "Vanessa’s Growler",
+              "text": "Gratis registratie via de laptop in het appartement. Zie Hoofdstuk 3.",
+              "missable": true,
+              "chapter": 3
+            },
+            {
+              "id": "felipe-auto",
+              "title": "Felipe’s auto",
+              "text": "Als je Felipe spaart in Bad Driver!. Zie Hoofdstuk 4.",
+              "missable": true,
+              "chapter": 4
+            },
+            {
+              "id": "thrax",
+              "title": "Andrew Node’s Thrax",
+              "text": "Volgens een gids de snelste auto van het spel, zonder tracker. In de garage van de villa van Andrew Node op Starfish Island. Bespaart een registratie van ongeveer $70.000.",
+              "chapter": 3
+            }
+          ]
+        },
+        {
+          "id": "geld-autos",
+          "title": "Geld verdienen met auto’s",
+          "info": true,
+          "items": [
+            {
+              "id": "geld-moses",
+              "title": "Moses (Hoofdstuk 2)",
+              "text": "Ongeveer $1.000 per auto zonder tracker van de hoofdweg in Port Gellhorn. Zijn zes gevraagde auto’s leveren samen meer dan $18.000 op.",
+              "chapter": 2
+            },
+            {
+              "id": "geld-payns",
+              "title": "Pay ’n’ Spray (Hoofdstuk 3)",
+              "text": "Ongeveer $4.000 voor een goede auto met een Standard Tracker.",
+              "chapter": 3
+            },
+            {
+              "id": "wish-list",
+              "title": "Randy’s Wish List (Hoofdstuk 3)",
+              "text": "Ongeveer 18 dure sportwagens, elk $30.000 of meer als je ze in perfecte staat levert. Laat schade eerst herstellen bij een Pay ’n’ Spray. Een van de beste geldbronnen voor de bankkluizen opengaan.",
+              "chapter": 3
+            },
+            {
+              "id": "tracker-truc",
+              "title": "Truc voor Advanced Trackers",
+              "text": "Laat Jason de gestolen auto rijden terwijl Lucia hem in een andere auto voorgaat naar Randy. Zolang Jason rijdt, gaat de tracker niet af. Dit is een glitch die later gepatcht kan worden.",
+              "chapter": 3
+            }
+          ]
+        }
       ]
     },
     {
       "id": "tips",
-      "kind": "tips",
+      "kind": "rubric",
       "title": "Tips & tricks",
       "subtitle": "Stats, wapens, geld en de politie: wat het spel je niet vertelt",
       "sections": [
@@ -1009,12 +1554,14 @@
             {
               "id": "boost-hell",
               "title": "Circles of Hell: gezondheid",
-              "text": "Garage in het noorden van Port Gellhorn, tussen 22 en 4 uur. Zoek de rode gloed en de graffiti ‘Welcome to Hellhole’. Je krijgt ook het legendarische Hellspawn Comshot 12-jachtgeweer."
+              "text": "Garage in het noorden van Port Gellhorn, tussen 22 en 4 uur. Zoek de rode gloed en de graffiti ‘Welcome to Hellhole’. Je krijgt ook het legendarische Hellspawn Comshot 12-jachtgeweer.",
+              "chapter": 2
             },
             {
               "id": "boost-alien",
               "title": "Alien-ontvoering: gezondheid, uithoudingsvermogen én focus",
-              "text": "Vanaf Hoofdstuk 2, ’s nachts: een auto met knipperende lichten bij de Starlet Motel. Volg het spoor van kleren het bos in en keer terug naar de auto. Slaap daarna met hetzelfde personage tot de alien-droom komt, los de puzzel op en red de alien in de echte faciliteit."
+              "text": "Vanaf Hoofdstuk 2, ’s nachts: een auto met knipperende lichten bij de Starlet Motel. Volg het spoor van kleren het bos in en keer terug naar de auto. Slaap daarna met hetzelfde personage tot de alien-droom komt, los de puzzel op en red de alien in de echte faciliteit.",
+              "chapter": 2
             },
             {
               "id": "boost-flush",
@@ -1029,12 +1576,14 @@
             {
               "id": "boost-aardbei",
               "title": "Kyle’s gemuteerde aardbei: uithoudingsvermogen",
-              "text": "Kies ‘Eat’ wanneer Kyle je de aardbei aanbiedt tijdens zijn missie om chemicaliën op te halen."
+              "text": "Kies ‘Eat’ wanneer Kyle je de aardbei aanbiedt tijdens zijn missie om chemicaliën op te halen.",
+              "chapter": 2
             },
             {
               "id": "boost-leguaan",
               "title": "Leguanen schieten: focus",
-              "text": "Luister naar geweerschoten bij de wegenwerken ten oosten van Port Gellhorn. Pak het geweer, neem de weddenschap van $250 aan en win."
+              "text": "Luister naar geweerschoten bij de wegenwerken ten oosten van Port Gellhorn. Pak het geweer, neem de weddenschap van $250 aan en win.",
+              "chapter": 2
             },
             {
               "id": "boost-brainwash",

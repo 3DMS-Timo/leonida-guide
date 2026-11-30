@@ -2,11 +2,13 @@
 
 Een onofficiële checklist-gids voor GTA VI, in het Nederlands. Per hoofdstuk zie je wat je moet doen voor het verhaal verdergaat, zodat je geen verzamelobjecten, unieke wapens, voertuigen of zijmissies mist.
 
-**[Open de app](https://3DMS-Timo.github.io/leonida-guide/)**
+**[Open de app](https://JOUWNAAM.github.io/leonida-gids/)**
 
 ## Wat staat erin
 
-- **Hoofdstuk 1 tot en met 3:** alles wat je moet doen voor het point of no return van elk hoofdstuk, met locaties, kluiscodes en tips.
+- **Hoofdstuk 1 tot en met 5:** alles wat je moet doen voor het point of no return van elk hoofdstuk, met locaties, kluiscodes en tips.
+- **Verzamelobjecten:** elke soort, hoeveel er zijn, wat je nodig hebt voor 100% en een vinkje per kaartset.
+- **Voertuigen:** trackers en registreren uitgelegd, de beste auto’s voor je gratis registratie, gratis auto’s en geld verdienen met auto’s.
 - **Tips & tricks:** stats trainen en onderhouden, alle permanente boosts, de beste wapens en hulpstukken, geld, de politie en handige bediening.
 - **Duidelijke markering** van alles wat na een hoofdstuk definitief verdwijnt.
 - **Aparte lijsten** met onbevestigde meldingen en met punten waar bronnen elkaar tegenspreken.
@@ -18,7 +20,7 @@ De gids wordt regelmatig aangevuld.
 
 - Vink af wat je gedaan hebt. Je voortgang wordt per hoofdstuk bijgehouden.
 - Toon alleen wat na het hoofdstuk verdwijnt, of verberg wat je al afvinkte.
-- Zoek op een naam, een plaats of een missie.
+- Zoek op een naam, een plaats of een missie, in de hele gids tegelijk.
 - Na de eerste keer openen werkt de gids ook offline.
 
 ## Installeren op je telefoon
@@ -31,9 +33,9 @@ Je hebt geen app store en geen account nodig.
 
 Je vinkjes worden alleen op je eigen toestel bewaard. Wis je de browsergegevens of verwijder je de app, dan ben je ze kwijt.
 
-## Spoilers
+## Spoilerbescherming
 
-De gids noemt missienamen en gebeurtenissen per hoofdstuk. Open alleen het hoofdstuk waar je zit als je verrassingen wilt vermijden.
+Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint, en tips uit latere hoofdstukken blijven tot dan verborgen, ook in de zoekresultaten. Onderaan de app kun je de bescherming terugzetten.
 
 ## Bronnen
 
