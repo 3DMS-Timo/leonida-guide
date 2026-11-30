@@ -87,6 +87,16 @@ h1 {
   letter-spacing: -0.02em;
   margin: 1.25rem 0 .75rem;
 }
+.top-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: -.25rem 0 .9rem; }
+.top-links[hidden] { display: none; }
+.top-links a {
+  color: var(--aqua);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.top-links a:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
 .chapters { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: .5rem; }
 .chapters button {
   font: inherit;

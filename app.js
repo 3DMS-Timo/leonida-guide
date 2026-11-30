@@ -15,7 +15,9 @@
 
   let content = null;
   let progress = load(PROGRESS_KEY, {});
-  let prefs = Object.assign({ chapter: null, onlyMissable: false, hideDone: false, closed: {} }, load(PREFS_KEY, {}));
+  let prefs = Object.assign({ chapter: null, onlyMissable: false, hideDone: false, open: {} }, load(PREFS_KEY, {}));
+  if (!prefs.open) prefs.open = {};
+  delete prefs.closed;
   let query = "";
 
   const keyFor = (chapter, item) => `${chapter.id}:${item.id}`;
@@ -130,11 +132,11 @@
       if (!items.length) continue;
       shown += items.length;
 
-      const closedKey = `${chapter.id}:${section.id}`;
-      const details = el("details", { class: `section${section.info ? " info" : ""}`, open: query ? true : !prefs.closed[closedKey] });
+      const openKey = `${chapter.id}:${section.id}`;
+      const details = el("details", { class: `section${section.info ? " info" : ""}`, open: query ? true : !!prefs.open[openKey] });
       details.addEventListener("toggle", () => {
         if (query) return;
-        if (details.open) delete prefs.closed[closedKey]; else prefs.closed[closedKey] = true;
+        if (details.open) prefs.open[openKey] = true; else delete prefs.open[openKey];
         save(PREFS_KEY, prefs);
       });
 
@@ -154,6 +156,14 @@
       main.append(el("p", { class: "empty", text: msg }));
     }
     updateCounts();
+  }
+
+  function renderLinks() {
+    const nav = $("topLinks");
+    const links = Array.isArray(content.links) ? content.links.filter((l) => l && l.url && l.label) : [];
+    nav.replaceChildren(...links.map((l) =>
+      el("a", { href: l.url, target: "_blank", rel: "noopener", text: l.label })));
+    nav.hidden = !links.length;
   }
 
   function setupControls() {
@@ -197,6 +207,7 @@
       content = await res.json();
       if (!Array.isArray(content.chapters) || !content.chapters.length) throw new Error("geen hoofdstukken");
       if (content.updated) $("updated").textContent = `Inhoud bijgewerkt op ${content.updated}`;
+      renderLinks();
       render();
     } catch (err) {
       main.replaceChildren(el("p", { class: "empty",
