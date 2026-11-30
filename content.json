@@ -2,6 +2,289 @@
   "updated": "2026-11-30",
   "chapters": [
     {
+      "id": "h1",
+      "title": "Hoofdstuk 1",
+      "subtitle": "Key Lento: alles wat je moet doen vóór Tourist Trap",
+      "sections": [
+        {
+          "id": "vertrek",
+          "title": "Voor je vertrekt",
+          "items": [
+            {
+              "id": "point-of-no-return",
+              "title": "Ken het point of no return",
+              "text": "Tourist Trap start via het doel Take Up Mattia’s Offer, na Recalibration. Daarna volgen Tourist Trap, Home Sweet Home en Discharge Time zonder free roam tot Hoofdstuk 2. Je laatste waarschuwing: na het jachtfeest vraagt Lucia of je klaar bent voor de job van Mattia.",
+              "missable": true
+            },
+            {
+              "id": "backup-save",
+              "title": "Maak een aparte backup-save",
+              "text": "Sla op in een nieuw slot vlak voor Take Up Mattia’s Offer en overschrijf die save nooit. Er zijn 15 manuele slots en geen mission replay.",
+              "missable": true
+            },
+            {
+              "id": "huis-kwijt",
+              "title": "Je verliest Jasons huis",
+              "text": "Het huis in Key Lento is na dit hoofdstuk voorgoed weg als woning, met alles wat erin zit.",
+              "missable": true
+            }
+          ]
+        },
+        {
+          "id": "geld",
+          "title": "Geld",
+          "items": [
+            {
+              "id": "family-savings",
+              "title": "Zet $5.000 op Family Savings",
+              "text": "Via BuckMe. Alleen Family Savings (tot $5.000) gaat zeker mee. Cash op zak gaat verloren zodra Tourist Trap start, en volgens de meeste bronnen ook je gewone BuckMe-saldo.",
+              "missable": true
+            },
+            {
+              "id": "vloerbergplaats",
+              "title": "Leeg de bergplaats onder de vloer",
+              "text": "Haal het geld onder de losse vloerplanken in Jasons huis en stort het, voor je het huis verliest.",
+              "missable": true
+            },
+            {
+              "id": "rest-uitgeven",
+              "title": "Geef de rest uit aan wapens en kleren",
+              "text": "Gekochte wapens, kleren en tatoeages hou je. Unieke wapens die je hebt opgeraapt raak je nooit kwijt."
+            },
+            {
+              "id": "geen-auto-upgrades",
+              "title": "Steek geen geld in Jasons auto",
+              "text": "Al je persoonlijke voertuigen gaan verloren met hun upgrades, ook die van de Ultimate Edition en de gratis Ganado Retro Build uit Just a Scratch."
+            },
+            {
+              "id": "overvallen-wachten",
+              "title": "Bewaar de grote overvallen voor later",
+              "text": "Geld uit overvallen in Hoofdstuk 1 wordt mee gewist. De grote bendeoperaties lopen niet weg."
+            },
+            {
+              "id": "lost-drugs",
+              "title": "Find the Lost Drugs",
+              "text": "Vier pakketten in het moeras ten zuidwesten van Hamlet (Mariana County), elk ongeveer $900 waard. Na Swamped kun je ook een boot ten oosten van Corsair Key doorzoeken. Verkoop ze bij Donnie.",
+              "missable": true
+            },
+            {
+              "id": "donnie-heler",
+              "title": "Verkoop bij Donnie vóór Clear Skies",
+              "text": "Donnie betaalt meer dan Brian voor drugs, maar stopt ergens tussen het begin van Clear Skies en het einde van Swamped. Brian stopt aan het einde van het hoofdstuk.",
+              "missable": true
+            },
+            {
+              "id": "papegaai",
+              "title": "Geld van de papegaai achter Three Sheets Liquor",
+              "text": "Ga via het steegje rechts van de winkel en het kapotte hek de binnenplaats op. Schakel de gewapende bewakers uit, praat met de papegaai en neem het geld bij de generator. Stort het meteen."
+            },
+            {
+              "id": "trailer-cash",
+              "title": "Cash in de trailer (Gone Fishing)",
+              "text": "Stop bij de rood-witte trailer voor je in het watervliegtuig stapt.",
+              "missable": true
+            }
+          ]
+        },
+        {
+          "id": "huis",
+          "title": "Jasons huis",
+          "items": [
+            {
+              "id": "leesvoer",
+              "title": "Lees alle boeken en tijdschriften",
+              "text": "Ashes of Glory (dressoir slaapkamer), Lethal by Design (eettafel), Orca (dressoir met de radio), Body Copy (tafel op het balkon tussen grill en kettlebells) en Off the Hook (toonbank in de opslagruimte beneden). Lethal by Design en Body Copy zijn alleen hier bekend.",
+              "missable": true
+            },
+            {
+              "id": "reparaties",
+              "title": "Doe de huisreparaties",
+              "text": "Dak, trap, reling en muur, daarna schilderen. Elke reparatie verbetert je relatie met Lucia. Doe ze vóór je Lucia ophaalt in Coming Home. Zie je de reling-prompt niet, kijk dan tussen het squat rack en de ladder.",
+              "missable": true
+            },
+            {
+              "id": "meditatie",
+              "title": "Mediteer met Lucia op het balkon",
+              "text": "Na Down to Earth: zoek Lucia ’s ochtends in de keuken (of slaap tot de volgende dag) tot ze zegt dat ze gaat mediteren. Volg haar naar het balkon, hou L2/LT om op haar te focussen en druk X/A om te accepteren.",
+              "missable": true
+            },
+            {
+              "id": "consolegames",
+              "title": "Speel de consolegames",
+              "text": "De spelconsole in het huis is een van de activiteiten die aan dit hoofdstuk vastzitten."
+            },
+            {
+              "id": "ue-voertuigen",
+              "title": "Ultimate Edition: Enduro en kajak",
+              "text": "De Dinka Enduro en de Crest Kayak bij het huis verdwijnen met het huis. Gebruik ze nu als je ze wilt proberen.",
+              "missable": true
+            },
+            {
+              "id": "kenton",
+              "title": "Start alvast met Kentons scheepswrakken",
+              "text": "Niet missable: Kenton stopt na dit hoofdstuk tijdelijk en komt later terug. Vroeg beginnen geeft wel een voorsprong."
+            }
+          ]
+        },
+        {
+          "id": "zijmissies",
+          "title": "Zijmissies en klusjes",
+          "items": [
+            {
+              "id": "shirley-rum",
+              "title": "Get Shirley’s Rum",
+              "text": "Na Unwanted Attention roept buurvrouw Shirley je. Koop Salty Squid-rum bij Three Sheets Liquor, net ten zuidwesten van Jasons huis. Levert 3% focus op.",
+              "missable": true
+            },
+            {
+              "id": "shirley-scooter",
+              "title": "Steal the Scooter",
+              "text": "Ongeveer een dag later belt Shirley opnieuw. Steel de scooter van buurvrouw Peggy aan de overkant van het water en rij hem Shirleys veranda in. Daarna mag Jason haar Penumbra lenen; die komt niet terug als je hem vernielt.",
+              "missable": true
+            },
+            {
+              "id": "ring-the-bell",
+              "title": "Ring the Bell! met Cal",
+              "text": "Ga naar The Rusty Anchor zodra Cal je een sms stuurt, liefst voor je Swamped speelt. Geef Cal een lift naar huis om het T-shirt en de pet van de bar te ontgrendelen.",
+              "missable": true
+            },
+            {
+              "id": "clock-out",
+              "title": "Clock Out: haal Lucia op",
+              "text": "Als Lucia na Day Release belt na een vroege shift: accepteer en haal haar vóór 16 uur op aan het Key Lento Community Center.",
+              "missable": true
+            },
+            {
+              "id": "errands",
+              "title": "Klusjes voor Coming Home",
+              "text": "Bloemen kopen, boodschappen doen, naar de kapper en Lucia’s kleren ophalen bij Andy. Ze hebben een zandloper en verdwijnen als je Lucia ophaalt.",
+              "missable": true
+            },
+            {
+              "id": "ketting",
+              "title": "Koop de ketting voor Lucia",
+              "text": "Na Feng Shui bij The Siren’s Chest in het zuidwesten van Key Lento, $475. Het is een ketting met de naam Tomás. In Hoofdstuk 2 heb je hem nodig als onderpand bij Linda.",
+              "missable": true
+            },
+            {
+              "id": "pipework-snel",
+              "title": "Doe Pipework meteen",
+              "text": "Onbevestigd: een speler meldt dat Brian de huur zelf ophaalt als je te lang wacht."
+            },
+            {
+              "id": "clean-up-donnie",
+              "title": "Doe Clean Up After Donnie meteen",
+              "text": "Onbevestigd: spelers melden dat de missie na Tourist Trap niet meer start. Doe ze zodra Donnie belt."
+            },
+            {
+              "id": "swamped-keuze",
+              "title": "Wees eerlijk tegen Lucia na Swamped",
+              "text": "Zwijg je over Brians pensioen, dan krijg je ruzie in Recalibration en daalt je relatie met Lucia."
+            }
+          ]
+        },
+        {
+          "id": "tijdens-missies",
+          "title": "Tijdens missies",
+          "items": [
+            {
+              "id": "sigaren",
+              "title": "Sigaren van Mandy (Pipework)",
+              "text": "Na het herstellen van de gootsteen gooit Mandy haar sigarendoos naar buiten. Raap de sigaren op voor je vertrekt.",
+              "missable": true
+            },
+            {
+              "id": "zonnebril-lucia",
+              "title": "Zonnebril voor Lucia (Day Release)",
+              "text": "Op het middendek van het jacht: praat met het koppel bij de reling aan de trap naar beneden.",
+              "missable": true
+            },
+            {
+              "id": "revolver-donnie",
+              "title": "Donnies H&L .38-revolver (Don Gone)",
+              "text": "Na het gevecht bij de trailer ligt hij in de kofferbak van Donnies auto. Neem hem voor je de auto vernietigt. Een uniek wapen.",
+              "missable": true
+            },
+            {
+              "id": "aviators-donnie",
+              "title": "Donnies pilotenbril (Don Gone)",
+              "text": "Op het badkamerrek in Donnies trailer.",
+              "missable": true
+            },
+            {
+              "id": "garderobe",
+              "title": "Claim kleding in je garderobe",
+              "text": "Opgeraapte kleding en accessoires zoals zonnebrillen moet je in je garderobe claimen, anders kun je ze kwijtraken."
+            },
+            {
+              "id": "jas-andy",
+              "title": "Andy’s jas (Home Sweet Home)",
+              "text": "Bel Andy voor een lift terwijl Lucia ontsnapt en bereik haar auto zonder gezien te worden."
+            }
+          ]
+        },
+        {
+          "id": "kan-later",
+          "title": "Kan ook later",
+          "info": true,
+          "items": [
+            {
+              "id": "later-operaties",
+              "title": "Illegale operaties",
+              "text": "Het Exotic Animals Front en de twee Kingfisher-overvallen blijven beschikbaar."
+            },
+            {
+              "id": "later-bigfoot",
+              "title": "Bigfoot en Kirk",
+              "text": "De Bigfoot-reeks verloopt niet. Kirks reeks start nu maar kan pas in Hoofdstuk 2 af."
+            },
+            {
+              "id": "later-kenton-cal",
+              "title": "Kenton en Cal",
+              "text": "Kentons scheepswrakken en Cals visuitdaging pauzeren alleen even."
+            }
+          ]
+        },
+        {
+          "id": "na-te-kijken",
+          "title": "Nog na te kijken",
+          "info": true,
+          "items": [
+            {
+              "id": "buckme-saldo",
+              "title": "BuckMe-saldo",
+              "text": "De meeste bronnen zeggen dat het verloren gaat, één bron zegt dat het meegaat. Hou het veilig: alleen Family Savings telt."
+            },
+            {
+              "id": "bergplaats-later",
+              "title": "Bergplaats later terughalen?",
+              "text": "Een gids meldt dat je de bergplaats van Jason later in het afgebrande huis kunt terughalen. Leeg hem toch nu."
+            },
+            {
+              "id": "meditatie-trofee",
+              "title": "Meditatie en trofee",
+              "text": "Volgens updates telt de balkonmeditatie niet mee voor Positive Mental Attitude, of komt er later een vervanger. Niet alle gidsen zijn het eens."
+            },
+            {
+              "id": "deadlines",
+              "title": "Deadlines",
+              "text": "Ring the Bell! (begin Swamped of later), Donnie als heler (Clear Skies of Swamped) en Find the Lost Drugs (na Buck Me of Down to Earth) worden verschillend gerapporteerd."
+            },
+            {
+              "id": "leesvoer-aantal",
+              "title": "Aantal leesbare items",
+              "text": "Een bron spreekt van 27 items in het huis, de meeste noemen er vijf."
+            },
+            {
+              "id": "jason-auto",
+              "title": "Naam van Jasons auto",
+              "text": "Bronnen noemen zowel een Ganado als een Gauntlet."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "h2",
       "title": "Hoofdstuk 2",
       "subtitle": "Port Gellhorn: alles wat je moet doen vóór Checking Out",
@@ -46,20 +329,18 @@
             {
               "id": "kaart-vicki",
               "title": "Kaart: Vicki",
-              "text": "Op de vloer naast het toilet in de badkamer van de receptie. Hoort bij de Delights Dancers (nr. 2).",
-              "missable": true
+              "text": "Op de vloer naast het toilet in de badkamer van de receptie (Delights Dancers nr. 2). Een tweede exemplaar ligt onder een stoel op het hoogste dak van de appartementen op de hoek van SW 10th Ave en SW 11th St in Southside."
             },
             {
               "id": "kaart-bryson",
               "title": "Kaart: Bryson Powers",
-              "text": "Op de wasmachine in de wasruimte, in het midden van het motel. Hoort bij de Vice City Narcos.",
+              "text": "Op de wasmachine in de wasruimte, in het midden van het motel. Hoort bij de Vice City Narcos. De wasruimte zou na dit hoofdstuk dichtgetimmerd zijn.",
               "missable": true
             },
             {
               "id": "kaart-victor",
               "title": "Kaart: Victor Maravilla",
-              "text": "Op de koelkast in de keuken. De keuken is pas open tijdens of na Coffee Break.",
-              "missable": true
+              "text": "Op de koelkast in de keuken, die pas open is tijdens of na Coffee Break. Een tweede exemplaar ligt op een bank in een honkbaldugout in het westen van Ambrosia."
             },
             {
               "id": "tijdschrift-help",
@@ -81,7 +362,7 @@
             {
               "id": "linda",
               "title": "Betaal Linda $900 en haal de ketting terug",
-              "text": "Ga als Lucia naar de receptie. Linda aanvaardt geen afbetaling en rekent boetes aan als je wacht. De ketting is later in het spel nog belangrijk.",
+              "text": "Ga als Lucia naar de receptie. Linda aanvaardt geen afbetaling en rekent boetes aan: $900, $1.080 als Lucia eerst gaat winkelen, en meer na Slam Dunk. Betaal dus vroeg. De ketting is later in het spel nog belangrijk.",
               "missable": true
             },
             {
@@ -141,6 +422,29 @@
               "id": "ufo",
               "title": "Zoek de UFO (optioneel)",
               "text": "Ga na 2 uur ’s nachts alleen naar het noordwesten van het motel en zoek een auto met knipperende lichten."
+            },
+            {
+              "id": "capri-cops",
+              "title": "Jachtgeweer in Capri Cops",
+              "text": "Geheime missie na Coffee Break. Als je je spullen uit de kofferbak van de politieauto haalt, ligt rechts het CPD Moreland 850-jachtgeweer. Laat je het liggen, dan krijg je het niet meer.",
+              "missable": true
+            },
+            {
+              "id": "vicki-dans",
+              "title": "Vicki’s dans in Delights",
+              "text": "Rij meteen na Girls’ Trip terug naar Delights. Doe je eerst andere jobs, dan mis je de dans.",
+              "missable": true
+            },
+            {
+              "id": "manhunt-ff50",
+              "title": "Geweer van de jager (Manhunt)",
+              "text": "Neem na het gevecht in Manhunt het FF-50-sluipschuttersgeweer van zijn lichaam, voor je via het boothuis vlucht.",
+              "missable": true
+            },
+            {
+              "id": "kyle-vliegtuig",
+              "title": "Laat Kyle niet sterven",
+              "text": "Sterft Kyle of crasht het vliegtuig in Check Out McKittrick Farm, dan loopt zijn reeks vast. Oplossing: steel het vliegtuig op de boerderij. Dood Kyle ook niet in Buddy...? als je de Hulk-easter-egg wilt zien."
             }
           ]
         },
@@ -335,13 +639,13 @@
           "items": [
             {
               "id": "satan",
-              "title": "Satan-baasgevecht",
-              "text": "Tussen middernacht en 4 uur gloeit het huis rood en staat de garage open. Praat met de twee mannen, stap in het busje en kijk in het kampvuur. Meer gezondheid en een legendarisch jachtgeweer."
+              "title": "Circles of Hell (Satan-baasgevecht)",
+              "text": "Garage in het noorden van Port Gellhorn, tussen 22 en 4 uur: het huis gloeit rood en de garage staat open. Praat met de twee mannen, stap in het busje en kijk in het kampvuur. Meer gezondheid en het legendarische Hellspawn Comshot 12-jachtgeweer."
             },
             {
               "id": "paddenstoelen",
               "title": "Paddenstoelentrip",
-              "text": "In een container in East Lumix. Eet ze en rond het parcours af. Meer uithoudingsvermogen."
+              "text": "In een container op de werf bij Lake Tallaloko, ten noorden van Milliport. Eet ze en rond het parcours af. Meer uithoudingsvermogen voor het personage dat het afmaakt."
             },
             {
               "id": "aliens",
@@ -352,6 +656,32 @@
               "id": "complotflyer",
               "title": "Complotflyer",
               "text": "In een herentoilet op Corsair Key. Volg het spoor naar de waterzuivering. Meer uithoudingsvermogen."
+            }
+          ]
+        },
+        {
+          "id": "onbevestigd",
+          "title": "Onbevestigde meldingen",
+          "items": [
+            {
+              "id": "thrillbillies",
+              "title": "Eerste Thrillbillies-missie nu doen",
+              "text": "Een paar spelers konden ze na Hoofdstuk 2 niet meer starten, en de kraampjes van de Mud Club verkochten niets meer. Andere spelers hadden geen probleem."
+            },
+            {
+              "id": "cowboyhoed",
+              "title": "Cowboyhoed op de rommelmarkt",
+              "text": "Op de bank van de rommelmarkt met ballonnen in het zuiden van Port Gellhorn ligt een cowboyhoed voor $35. Eén speler meldt dat hij later weg was."
+            },
+            {
+              "id": "dr-bill-cash",
+              "title": "Extra cash bij de landingsbaan (Slam Dunk)",
+              "text": "Raap het geld op de landingsbaan op voor je met de pijnstillers vertrekt."
+            },
+            {
+              "id": "motel-jachtgeweer",
+              "title": "Jachtgeweer op het bed (Checking Out)",
+              "text": "Er zou een jachtgeweer op het bed in de motelkamer liggen. Neem het voor je de kamer verlaat."
             }
           ]
         },
@@ -384,6 +714,509 @@
               "id": "namen",
               "title": "Namen",
               "text": "Wapen- en plaatsnamen komen uit automatische transcripten en kunnen verkeerd gespeld zijn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "title": "Hoofdstuk 3",
+      "subtitle": "Vice City: alles wat je moet doen vóór The Cartel Heist",
+      "sections": [
+        {
+          "id": "vertrek",
+          "title": "Voor je vertrekt",
+          "items": [
+            {
+              "id": "point-of-no-return",
+              "title": "Ken het einde van het hoofdstuk",
+              "text": "The Cartel Heist (de bankoverval met Raul) is de laatste missie. Na de overval kies je Hang Out of Go Now. Go Now start meteen Hoofdstuk 4. Hang Out laat je vrij rondrijden, maar zodra je terug naar het appartement gaat, begint Hoofdstuk 4. Kies Hang Out als er nog iets openstaat, maar doe best alles vóór de overval.",
+              "missable": true
+            },
+            {
+              "id": "backup-saves",
+              "title": "Maak backup-saves",
+              "text": "Sla apart op vóór Dubious Provenance, Safe Word, The Missing Link en The Cartel Heist. Die eerste drie bevatten een keuze of een uniek wapen.",
+              "missable": true
+            },
+            {
+              "id": "buit-verkopen",
+              "title": "Verkoop al je buit",
+              "text": "Buit in je tas kan verdwijnen als het verhaal verder gaat. Verkoop alles bij een heler voor je verder speelt."
+            },
+            {
+              "id": "vermiste-personen-h3",
+              "title": "Opgelet met de zaak van de vermiste personen",
+              "text": "Heb je die zaak niet afgerond in Hoofdstuk 2? Spelers melden dat het verhaal kan vastlopen als je ze afrondt terwijl je in Hoofdstuk 3 niet vrij kunt wisselen van personage. Wacht tot wisselen weer vrij kan en maak eerst een save."
+            }
+          ]
+        },
+        {
+          "id": "appartement",
+          "title": "Bayside-appartement 201",
+          "items": [
+            {
+              "id": "growler",
+              "title": "Vanessa’s Growler en gratis garage",
+              "text": "1) Bekijk de foto van de overleden hond in de gang: Muffins. 2) Bekijk het schetsboek op het dressoir in de slaapkamer: een koningin (Queen). 3) Draai het om: 15. 4) Open de laptop in de slaapkamer met Muffins-Queen-15. 5) Open in WhatUp de chat met Unknown: garagecode 92665. 6) Rij naar Aline’s Thrift Store in La Perle, steek de parking van het motel ernaast over, loop voorbij Auntie’s Place naar de omheinde zone bij Twa Ponya Tattoo. 7) Toets 92665 in bij de garage met een strik naast de deur. Rij de roze Growler (ongeveer $22.660) naar buiten om hem gratis te registreren. De Del Rio Boulevard Garage blijft van jou.",
+              "missable": true
+            },
+            {
+              "id": "passion-bc",
+              "title": "Tijdschrift: Passion B.C.",
+              "text": "In de badkamer, naast het bad.",
+              "missable": true
+            },
+            {
+              "id": "two-pricks",
+              "title": "Tijdschrift: Two Pricks in the Bush",
+              "text": "In de woonkamer, op de tafel voor de tv.",
+              "missable": true
+            }
+          ]
+        },
+        {
+          "id": "tijdens-missies",
+          "title": "Tijdens missies",
+          "items": [
+            {
+              "id": "monty-pistool",
+              "title": "Monty’s 1992 Pistol (The Missing Link)",
+              "text": "In Sloppy Molly’s in Watson Bay: versla de eerste vijand van het vuurgevecht, draai meteen om en raap het gouden pistool op van de vloer van de fotokamer. Verlaat je de kamer zonder, dan is het weg.",
+              "missable": true
+            },
+            {
+              "id": "monty-verhoor",
+              "title": "Verhoor van Monty (The Missing Link)",
+              "text": "Laat Monty als Jason niet helemaal in de alligatorvijver zakken terwijl je Rauls vragen beantwoordt. Dat levert de Professional-bonus op."
+            },
+            {
+              "id": "gil-kalinga",
+              "title": "Gil’s Kalinga .50 en $1.500 (Safe Word)",
+              "text": "Doe de optionele oefening met de kluis in Rauls compound en stop niet te vroeg: boren, de kabel door het mechanisme leiden en de deur openhouden. Neem daarna het wapen en het geld uit de kluis.",
+              "missable": true
+            },
+            {
+              "id": "boobies-bricks",
+              "title": "Boobie’s Bricks: $3.500 (Bricked Up)",
+              "text": "Neem in de eerste kamer de rode tas met drugs aan het einde van de tafel, voor je de kamer verlaat. Telt ook voor de Professional-bonus.",
+              "missable": true
+            },
+            {
+              "id": "club-scenes",
+              "title": "Scènes in de club",
+              "text": "Voor je de Dimez ontmoet: draai aan de basknop op de dansvloer voor een optreden van Dwnfly, en luister bij de VIP-zone op het gelijkvloers naar Boobie en de muziekproducer.",
+              "missable": true
+            },
+            {
+              "id": "optionele-doelen",
+              "title": "Lees de optionele doelen",
+              "text": "Ook Company Property en The Missing Link hebben optionele doelen die je kunt missen. Bekijk de doelen voor je een missie start."
+            },
+            {
+              "id": "bae-luxe-knuppel",
+              "title": "Bae-Luxe’s knuppel (Cooties)",
+              "text": "Beloning voor Cooties: rond de opnames af, ontsnap aan de bende en breng de auto terug naar de studio."
+            }
+          ]
+        },
+        {
+          "id": "zijmissies",
+          "title": "Zijmissies",
+          "items": [
+            {
+              "id": "race-yago",
+              "title": "Race Against Yago",
+              "text": "Als Jason, een paar speldagen na Join a Street Race en Bumper to Bumper. Herken hem aan het zandloper-icoon op de kaart en start hem meteen: de tijd loopt. Spreek Santiago aan, kies de tweede race (Freeway Run) en huur een auto. Winnen levert $3.800 op en opent Brother to Brother. Mis je hem, dan loopt Yago’s reeks vast en kan de trofee Strangers & Freaks in gevaar komen.",
+              "missable": true
+            },
+            {
+              "id": "halifax",
+              "title": "Halifax en het beeld (Dubious Provenance)",
+              "text": "Start bij Evelyn Andrews Antiques in Capri. Aanvaard je Halifax’ bod, dan geeft hij zijn horloge als onderpand. Weiger je, bel hem dan later terug vóór het einde van het hoofdstuk, anders verdwijnen deel 2 en 3. Vertrouw hem in het motel in deel 2. In deel 3 ligt in een opslagcontainer ongeveer $2.500 aan cash en juwelen plus een ’32 Hustler. Spaar hem op het einde: zelfde buit, geen schade aan je Criminal Profile.",
+              "missable": true
+            },
+            {
+              "id": "bret-h3",
+              "title": "Bret als Jason (als je hem nog niet deed)",
+              "text": "Bret Vogel in Lummox County: geeft het Killtelligence SM-69-geweer en opent de jacht."
+            },
+            {
+              "id": "y-hotel-autos",
+              "title": "Steel de auto’s aan het Y Hotel",
+              "text": "De luxeauto’s aan de ingang van het Y Hotel in Vice Beach kun je alleen nemen voor het hotel in Hoofdstuk 4 je safehouse wordt. Sommige brengen meer dan $10.000 op of staan op Randy’s Wish List.",
+              "missable": true
+            },
+            {
+              "id": "yasmani-codes",
+              "title": "Kluiscodes juweliers van Yasmani",
+              "text": "Casa de Empeño: 1680 (doe deze eerst, je krijgt de Snap Gun). Richardson Jewelry: 6815. Donovan Banks & Co.: 0104."
+            },
+            {
+              "id": "bonussen",
+              "title": "Claim je pre-order- en GTA+-bonussen",
+              "text": "Vanaf dit hoofdstuk: de ’55 Vapid Stanier met garage aan het Ocean View Hotel (pre-order) en de garage in Crosstown met de Elegy (GTA+)."
+            }
+          ]
+        },
+        {
+          "id": "kan-later",
+          "title": "Kan ook later",
+          "info": true,
+          "items": [
+            {
+              "id": "later-reeksen",
+              "title": "Billy, Kyle en Yasmani",
+              "text": "Hun reeksen lopen door na dit hoofdstuk."
+            },
+            {
+              "id": "later-andy",
+              "title": "Andy (Lucia)",
+              "text": "Andy’s vijf missies voor Lucia starten nu maar blijven openstaan na het verhaal."
+            },
+            {
+              "id": "later-overvallen",
+              "title": "Overvallen",
+              "text": "Een half afgewerkte Kingpin Bowling komt na een tijd terug, en bendeoperaties ook."
+            }
+          ]
+        },
+        {
+          "id": "onbevestigd",
+          "title": "Onbevestigde meldingen",
+          "items": [
+            {
+              "id": "snapmatic-garage",
+              "title": "Snapmatic-aanbod: garage met 1010 Cheetah",
+              "text": "Een bron meldt een tijdelijk Snapmatic-bericht met een gratis garage en een 1010 Cheetah. Een andere bron zegt dat je die garage krijgt door de vijf 1010-muurschilderingen te vinden. Kijk geregeld op je telefoon."
+            },
+            {
+              "id": "gil-later",
+              "title": "Kluis van Gil later nog open?",
+              "text": "Er zijn meldingen dat je vóór de overval nog eens kunt terugkeren naar de oefenkluis. Reken er niet op."
+            }
+          ]
+        },
+        {
+          "id": "na-te-kijken",
+          "title": "Nog na te kijken",
+          "info": true,
+          "items": [
+            {
+              "id": "einde-appartement",
+              "title": "Wanneer verlies je het appartement?",
+              "text": "De meeste gidsen zeggen na The Cartel Heist, één wiki zegt pas in Ocean Beach (de eerste missie van Hoofdstuk 4). De garagecode zou na Hoofdstuk 3 niet meer werken."
+            },
+            {
+              "id": "namen-h3",
+              "title": "Namen",
+              "text": "Bronnen schrijven ‘Two Pricks in the Bush’ en ‘in the Brush’, en ‘Monty’s 1992 Pistol’ en ‘1922 Pistol’."
+            },
+            {
+              "id": "halifax-weigeren",
+              "title": "Halifax weigeren",
+              "text": "Niet alle gidsen zijn het eens over wat er gebeurt als je zijn bod eerst weigert."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "kind": "tips",
+      "title": "Tips & tricks",
+      "subtitle": "Stats, wapens, geld en de politie: wat het spel je niet vertelt",
+      "sections": [
+        {
+          "id": "stats",
+          "title": "Stats trainen en onderhouden",
+          "info": true,
+          "items": [
+            {
+              "id": "drie-stats",
+              "title": "De drie stats",
+              "text": "Strength (roze hart) verhoogt je maximale gezondheid, Cardio (groene bliksem) je maximale uithoudingsvermogen en Focus (paars oog) hoe lang je Combat Focus-slowmotion duurt. Elke stat heeft vier niveaus en wordt apart bijgehouden voor Jason en Lucia. Je volgt alles in de Fitness-app op je telefoon."
+            },
+            {
+              "id": "strength-trainen",
+              "title": "Strength trainen",
+              "text": "Met gewichten: bench press, deadlift, chest fly, squats of kettlebells. Gratis op Jasons terras in Hoofdstuk 1, daarna in fitnessstudio’s (lidmaatschap aan de balie). Drie oefeningen vormen een volledige sessie."
+            },
+            {
+              "id": "cardio-trainen",
+              "title": "Cardio trainen",
+              "text": "Loopband, hometrainer en bokszak (haal een score van minstens 90) in de fitnessstudio. Gratis kan ook: lopen, fietsen, zwemmen en kajakken."
+            },
+            {
+              "id": "focus-trainen",
+              "title": "Focus trainen",
+              "text": "Via schietstanden, meditatieplekken, basketbal en vissen. Focuswinst is blijvend."
+            },
+            {
+              "id": "workout-vensters",
+              "title": "Train binnen de workout-vensters",
+              "text": "Strength en Cardio werken met vensters in de Fitness-app. Train wanneer een venster openstaat en maak de sessie af: stop je halverwege, dan telt het niet. Vuistregel van Rockstar: drie oefeningen per dag, drie dagen na elkaar, levert een niveau op."
+            },
+            {
+              "id": "onderhoud",
+              "title": "Onderhoud: sla geen vensters over",
+              "text": "Strength en Cardio zakken als je workout-vensters mist. Focus zakt niet. Een korte sessie per venster is genoeg om je niveau te houden."
+            },
+            {
+              "id": "herstel",
+              "title": "Herstel sneller",
+              "text": "Neem na het trainen een eiwitshake (in je koelkast) of een proteïnereep (in fitnessstudio’s): dat verkort de wachttijd tot het volgende venster. Rust tussen sessies en slaap genoeg, want dagen zonder slaap vertragen het herstel van gezondheid en uithoudingsvermogen."
+            },
+            {
+              "id": "samen-trainen",
+              "title": "Train samen",
+              "text": "Vanaf Hoofdstuk 2 kun je met je partner naar de fitnessstudio. Terwijl jij met het ene personage traint, werkt het andere zijn training automatisch af."
+            },
+            {
+              "id": "tijdelijke-buffs",
+              "title": "Tijdelijke boosts",
+              "text": "Koffie, energiedrankjes en eten met een bliksemicoon geven extra uithoudingsvermogen, eten met een harticoon extra gezondheid. Eet of drink vlak voor een missie, dan begin je boven je normale maximum. Adrenaline uit je loadout maakt alles even veel sterker."
+            },
+            {
+              "id": "na-hoofdstuk-1",
+              "title": "Jason na Hoofdstuk 1",
+              "text": "Na het einde van Hoofdstuk 1 ligt Jason dagen in bed. Zijn fitness is daarna lager en moet je opnieuw opbouwen."
+            },
+            {
+              "id": "zwemmen",
+              "title": "Sneller zwemmen",
+              "text": "Klik de linkerstick in voor extra snelheid, en nog eens voor topsnelheid. Is je uithoudingsvermogen op, duik dan: onder water gebruik je je longcapaciteit en zwem je ongeveer twee keer zo lang."
+            }
+          ]
+        },
+        {
+          "id": "boosts",
+          "title": "Permanente boosts",
+          "items": [
+            {
+              "id": "boost-shirley",
+              "title": "Get Shirley’s Rum: Focus",
+              "text": "Alleen in Hoofdstuk 1, vóór Tourist Trap. Shirley roept Jason bij haar huis in Key Lento op weg naar Pipework.",
+              "missable": true
+            },
+            {
+              "id": "boost-hell",
+              "title": "Circles of Hell: gezondheid",
+              "text": "Garage in het noorden van Port Gellhorn, tussen 22 en 4 uur. Zoek de rode gloed en de graffiti ‘Welcome to Hellhole’. Je krijgt ook het legendarische Hellspawn Comshot 12-jachtgeweer."
+            },
+            {
+              "id": "boost-alien",
+              "title": "Alien-ontvoering: gezondheid, uithoudingsvermogen én focus",
+              "text": "Vanaf Hoofdstuk 2, ’s nachts: een auto met knipperende lichten bij de Starlet Motel. Volg het spoor van kleren het bos in en keer terug naar de auto. Slaap daarna met hetzelfde personage tot de alien-droom komt, los de puzzel op en red de alien in de echte faciliteit."
+            },
+            {
+              "id": "boost-flush",
+              "title": "The Final Flush: uithoudingsvermogen",
+              "text": "Scan met WAiNK de #NOFLUSHERS-poster in het toilet op Corsair Key. Volg dr. Merle van Frank’s Waffles naar de waterzuivering. Nadat je Merle hebt doorgespoeld, stap je zelf in de kamer voor je het gebouw verlaat. Ga je weg zonder, dan mis je de boost."
+            },
+            {
+              "id": "boost-paddenstoel",
+              "title": "Paddenstoelenparcours: uithoudingsvermogen",
+              "text": "Container met een ‘???’-interactie op de werf bij Lake Tallaloko, ten noorden van Milliport. Alleen het personage dat het parcours afmaakt, krijgt de boost."
+            },
+            {
+              "id": "boost-aardbei",
+              "title": "Kyle’s gemuteerde aardbei: uithoudingsvermogen",
+              "text": "Kies ‘Eat’ wanneer Kyle je de aardbei aanbiedt tijdens zijn missie om chemicaliën op te halen."
+            },
+            {
+              "id": "boost-leguaan",
+              "title": "Leguanen schieten: focus",
+              "text": "Luister naar geweerschoten bij de wegenwerken ten oosten van Port Gellhorn. Pak het geweer, neem de weddenschap van $250 aan en win."
+            },
+            {
+              "id": "boost-brainwash",
+              "title": "Brainwashed: focus",
+              "text": "IAA Black Site in het noorden van Mariana County. Code 085355 op het klavier aan de boom. Herstel de stroom, druk op beide hangarknoppen en ga in de stoel voor de tv zitten. Neem daarna het Brainwasher 1922-pistool bij de tv."
+            },
+            {
+              "id": "boost-griffin",
+              "title": "Goud op Griffin Shooting Range: focus",
+              "text": "Haal goud op elk parcours."
+            },
+            {
+              "id": "boost-rodgers",
+              "title": "Goud op Rodgers Ranch & Shooting Range: focus",
+              "text": "Haal ook hier overal goud voor een extra focus-boost."
+            }
+          ]
+        },
+        {
+          "id": "wapens",
+          "title": "Wapens en upgrades",
+          "info": true,
+          "items": [
+            {
+              "id": "loadout",
+              "title": "Je draagt maar vier vuurwapens",
+              "text": "Twee handwapens en twee lange wapens, plus een slagwapen, een explosief en uitrusting. Dat is niet uit te breiden. De rest bewaar je in de kofferbak van je persoonlijke auto of in de wapenkast van een Ammu-Nation. Een gestolen auto bewaart je loadout niet."
+            },
+            {
+              "id": "eigendom",
+              "title": "Gekocht, opgeraapt of uniek",
+              "text": "Lichtblauw icoon: gekocht, altijd terug te halen. Wit: opgeraapt, kwijt als je het verliest. Goud: uniek wapen, na het oprapen beschikbaar in elke wapenkast. Koop dus de wapens waar je echt op rekent."
+            },
+            {
+              "id": "gedeeld",
+              "title": "Wat Jason en Lucia delen",
+              "text": "Een gekocht wapen krijgen ze allebei, wie ook betaalt. Hulpstukken, loadout en munitie heeft elk personage apart."
+            },
+            {
+              "id": "snel-wisselen",
+              "title": "Loadout aanpassen vanuit de auto",
+              "text": "Je kunt je loadout ook aanpassen vanuit de bestuurdersstoel, zonder naar de kofferbak te lopen."
+            },
+            {
+              "id": "koop-eerst",
+              "title": "Beste wapens om te kopen",
+              "text": "Duke 556 ($1.450, BuckMe nodig): het beste allroundwapen. Hawk & Little Mediator ($900, soms in solden): zeer nauwkeurig. Moreland 850-jachtgeweer ($700, de helft tijdens Gear Up). Laird 350-sluipschuttersgeweer ($950). Als handwapen: de Girardi ES9 (gratis in Unwanted Attention) of de Klose K17."
+            },
+            {
+              "id": "gratis-uniek",
+              "title": "Gratis unieke wapens om vroeg te halen",
+              "text": "Assassin Nipper .38 met demper (Permit Keys, zonder gevecht), Drug Mule KZ-59 (onder water bij de Riquezas Keys), Unpacked Comshot 12 (huis in Key Lento), Hunter’s Laird 350 (twee jagers bij Hamlet), Kingfishers W-22 met demper (Kingfishers-compound) en Swamp Bait Akulus (hut in Pelican Valley)."
+            },
+            {
+              "id": "hulpstukken",
+              "title": "Welke hulpstukken eerst",
+              "text": "1) Vergroot magazijn ($55–$130): minder herladen, geen nadelen. 2) Goedkoop vizier ($130–$235): daarmee kun je in first-person richten. 3) Voorgreep ($215–$280) voor minder terugslag. Een demper maakt stealth veel makkelijker en is voor sommige gidsen de eerste aankoop. Bewaar dure kijkers ($725) voor later. Een magazijnwissel draai je alleen terug aan een Ammu-Nation-werkbank."
+            },
+            {
+              "id": "vest",
+              "title": "Trek je kogelwerend vest aan",
+              "text": "Een gekocht of gevonden vest doe je niet automatisch aan. Open het itemwiel (hou L1/LB) en kies het vest. Een blauwe balk boven je gezondheid betekent dat je het draagt."
+            },
+            {
+              "id": "politieauto",
+              "title": "Noodvoorraad: politieauto’s",
+              "text": "Uit de kofferbak van een politieauto kun je een jachtgeweer, een karabijn en een vest halen."
+            }
+          ]
+        },
+        {
+          "id": "geld",
+          "title": "Geld",
+          "info": true,
+          "items": [
+            {
+              "id": "storten",
+              "title": "Stort na elke klus",
+              "text": "Cash op zak verlies je volledig als je sterft of wordt gearresteerd, net als de buit die je bij je hebt. Stort op de bank en verkoop tassen bij een heler voor je iets riskants doet. Je partner kan buit voor je gaan verkopen."
+            },
+            {
+              "id": "banklimiet",
+              "title": "Je banklimiet groeit met het verhaal",
+              "text": "$15.000 na Buck Me, $100.000 na Coffee Break, $500.000 na Credit Check en $2.000.000 bij de start van Hoofdstuk 4. Zit je aan je limiet, dan blijven betalingen ‘pending’ tot je genoeg uitgeeft."
+            },
+            {
+              "id": "family-savings-tip",
+              "title": "Family Savings",
+              "text": "Jason en Lucia delen het Family Savings-saldo. Wat je erop zet, kun je niet meer opnemen. Stort dus alleen geld dat je echt kunt missen."
+            },
+            {
+              "id": "bewakers-markeren",
+              "title": "Markeer bewakers voor een overval",
+              "text": "Loop eerst binnen als klant, richt op een bewaker alsof je hem wilt aanspreken en druk rechts op de D-pad. Er blijft een pijl boven zijn hoofd staan."
+            },
+            {
+              "id": "kleurpakket",
+              "title": "Kleurpakketten in de buit",
+              "text": "Loop je met gestolen cash te ver van de plek waar je het nam, dan barst het pakje open en is het geld verloren."
+            }
+          ]
+        },
+        {
+          "id": "politie",
+          "title": "Politie, heat en Criminal Profile",
+          "info": true,
+          "items": [
+            {
+              "id": "getuigen",
+              "title": "Zonder getuigen geen politie",
+              "text": "Een misdaad wordt alleen gemeld als iemand ze ziet of als er een alarm afgaat. Voorkomen is makkelijker dan ontsnappen."
+            },
+            {
+              "id": "heat-iconen",
+              "title": "Lees de heat-iconen",
+              "text": "Rode iconen rechtsboven tonen wat de politie van je weet: je outfit, je auto, je wapen, je partner of camerabeelden. Wissel van kleren, laat de auto achter of spuit hem over, stop je wapen weg, ga apart van je partner en wis lokale camerabeelden aan de terminal. Beelden in de cloud blijven bestaan."
+            },
+            {
+              "id": "outfits-kofferbak",
+              "title": "Bewaar outfits in je kofferbak",
+              "text": "Je persoonlijke auto kan tot vijf outfits bevatten. Je wisselt via de kledingoptie in het wapenwiel, waar je ook bent."
+            },
+            {
+              "id": "heat-zone",
+              "title": "Heat blijft in de buurt hangen",
+              "text": "Ook na een achtervolging kan de politie je herkennen in de omgeving van de misdaad. Verlaat het gebied of hou je even gedeisd."
+            },
+            {
+              "id": "verstoppen",
+              "title": "Verstop je in een stilstaande auto",
+              "text": "In een stilstaande auto kun je je verstoppen om de politie kwijt te raken."
+            },
+            {
+              "id": "focus-politie",
+              "title": "Agenten staan niet op de minimap",
+              "text": "Hou D-pad omlaag ingedrukt: het spel vertraagt en toont agenten en interessante plekken in de buurt."
+            },
+            {
+              "id": "criminal-profile",
+              "title": "Hou je Criminal Profile proper",
+              "text": "Je profiel gaat van Professional naar Irredeemable, en die laatste stap is blijvend. Vermijd onnodig geweld en bedreig mensen liever dan te schieten. Met een Professional-profiel ontsnap je makkelijker. Hou D-pad rechts ingedrukt om je profiel te zien."
+            }
+          ]
+        },
+        {
+          "id": "bediening",
+          "title": "Handige bediening",
+          "info": true,
+          "items": [
+            {
+              "id": "snel-uitstappen",
+              "title": "Snel uitstappen",
+              "text": "Dubbeltik uitstappen (Driehoek/Y): stilstaand blijft de motor draaien voor een snelle vlucht, rijdend spring je eruit en blijft het gaspedaal ingedrukt."
+            },
+            {
+              "id": "duwen",
+              "title": "Auto of boot terugduwen",
+              "text": "Loop tegen een gekantelde auto of een vastgelopen boot aan en hou Vierkant/X ingedrukt om hem te duwen. Zo hoef je geen sleepdienst te betalen."
+            },
+            {
+              "id": "autodeur",
+              "title": "Aanvallen met de autodeur",
+              "text": "Druk tijdens het rijden op Vierkant/X om je deur tegen iemand naast je te slaan. Op een motor geef je een trap."
+            },
+            {
+              "id": "kaartkleuren",
+              "title": "Kaartkleuren",
+              "text": "Donkerblauwe gebouwen op de kaart kun je binnengaan, lichtblauwe niet."
+            },
+            {
+              "id": "first-person",
+              "title": "Even in first-person kijken",
+              "text": "Sta stil, hou L2/LT ingedrukt en klik de rechterstick in. Met R2/RT zoom je in."
+            },
+            {
+              "id": "afleiden",
+              "title": "Vijanden afleiden en markeren",
+              "text": "Gooi een fles om bewakers af te leiden (hou R2/RT, mik en laat los). Je kunt vijanden ook markeren zodat je ze door muren ziet."
+            },
+            {
+              "id": "qr-codes",
+              "title": "Scan QR-codes",
+              "text": "Met de camera van je telefoon kun je QR-codes in de wereld scannen. Sommige starten extra inhoud, soms pas na een tijdje via sms."
+            },
+            {
+              "id": "instellingen",
+              "title": "Richtinstellingen",
+              "text": "Onder Settings › Gameplay › Combat stel je Targeting (Partial of Free Aim), de sterkte van aim assist en Quick Draw in."
             }
           ]
         }

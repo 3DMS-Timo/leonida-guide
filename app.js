@@ -58,6 +58,10 @@
       })
     );
     $("chapterSub").textContent = chapter.subtitle || "";
+    const isTips = chapter.kind === "tips";
+    $("onlyMissable").hidden = isTips;
+    $("search").placeholder = isTips ? "Zoek in deze rubriek" : "Zoek in dit hoofdstuk";
+    $("resetChapter").textContent = isTips ? "Vinkjes van deze rubriek wissen" : "Vinkjes van dit hoofdstuk wissen";
     const { total, done } = countChapter(chapter);
     $("progressText").textContent = total ? `${done} van ${total} afgevinkt` : "";
     $("horizonFill").style.width = total ? `${(done / total) * 100}%` : "0%";
@@ -75,7 +79,7 @@
       el("span", { class: "item-title", text: item.title }),
       item.text ? el("span", { class: "item-text", text: item.text }) : null,
       item.image ? el("img", { src: item.image, alt: item.imageAlt || "", loading: "lazy" }) : null,
-      item.missable && !section.info ? el("span", { class: "item-tag", text: "Kun je definitief missen" }) : null,
+      item.missable && !section.info ? el("span", { class: "item-tag", text: "Verdwijnt na dit hoofdstuk" }) : null,
     ];
 
     if (section.info) {
@@ -111,14 +115,15 @@
     if (!content) return;
     renderHeader();
     const chapter = currentChapter();
+    const onlyMissable = prefs.onlyMissable && chapter.kind !== "tips";
     const frag = document.createDocumentFragment();
     let shown = 0;
 
     for (const section of chapter.sections) {
       const items = section.items.filter((item) => {
         if (!matches(item)) return false;
-        if (section.info) return !prefs.onlyMissable && !prefs.hideDone || !!query;
-        if (prefs.onlyMissable && !item.missable) return false;
+        if (section.info) return !onlyMissable || !!query;
+        if (onlyMissable && !item.missable) return false;
         if (prefs.hideDone && progress[keyFor(chapter, item)]) return false;
         return true;
       });
@@ -144,8 +149,8 @@
     if (!shown) {
       const msg = query
         ? `Niets gevonden voor “${query}”. Probeer een ander woord.`
-        : prefs.hideDone ? "Alles in dit hoofdstuk is afgevinkt. Zet “Verberg afgevinkt” uit om alles weer te zien."
-        : "Dit hoofdstuk heeft nog geen inhoud.";
+        : prefs.hideDone ? "Alles hier is afgevinkt. Zet “Verberg afgevinkt” uit om alles weer te zien."
+        : chapter.kind === "tips" ? "Deze rubriek heeft nog geen inhoud." : "Dit hoofdstuk heeft nog geen inhoud.";
       main.append(el("p", { class: "empty", text: msg }));
     }
     updateCounts();
