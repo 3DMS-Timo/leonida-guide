@@ -1,0 +1,16 @@
+{
+  "name": "Leonida Gids",
+  "short_name": "Leonida Gids",
+  "description": "Onofficiële checklist-gids voor GTA VI",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1B1029",
+  "theme_color": "#1B1029",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

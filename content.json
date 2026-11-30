@@ -1,0 +1,393 @@
+{
+  "updated": "2026-11-30",
+  "chapters": [
+    {
+      "id": "h2",
+      "title": "Hoofdstuk 2",
+      "subtitle": "Port Gellhorn: alles wat je moet doen vóór Checking Out",
+      "sections": [
+        {
+          "id": "vertrek",
+          "title": "Voor je vertrekt",
+          "items": [
+            {
+              "id": "point-of-no-return",
+              "title": "Ken het point of no return",
+              "text": "De laatste missie heet Checking Out (op de kaart: Move to Vice City). Ze verschijnt pas als alle andere hoofdmissies klaar zijn en je minstens $15.000 hebt. Het hoofdstuk eindigt pas als je in kamer 6 naar de badkamerdeur loopt en de koffer neemt. Opslaan en je omkleden in de kamer kan nog zonder gevolgen.",
+              "missable": true
+            },
+            {
+              "id": "backup-save",
+              "title": "Maak een aparte backup-save",
+              "text": "Sla op in een nieuw slot vlak voor je de koffer neemt en overschrijf die save nooit. Speel verder in een ander slot. Er is geen mission replay en geen chapter select.",
+              "missable": true
+            },
+            {
+              "id": "15000",
+              "title": "Spaar $15.000",
+              "text": "Je aandeel van $10.000 uit Afternoon Delight komt de volgende speldag op je BuckMe-rekening en duwt je meestal over de grens."
+            },
+            {
+              "id": "geen-marker",
+              "title": "Geen marker ondanks $15.000?",
+              "text": "Kijk op je kaart onder Story: er staat dan nog een hoofdmissie open. Rond 34% voortgang op je save-scherm zit je dicht bij het einde."
+            },
+            {
+              "id": "terugkeren",
+              "title": "Doe alles nu, niet later",
+              "text": "Je kunt later terug naar Port Gellhorn, maar in de eerste missies van Hoofdstuk 3 zoekt de politie je daar actief."
+            }
+          ]
+        },
+        {
+          "id": "motel",
+          "title": "Starlet Motel",
+          "items": [
+            {
+              "id": "kaart-vicki",
+              "title": "Kaart: Vicki",
+              "text": "Op de vloer naast het toilet in de badkamer van de receptie. Hoort bij de Delights Dancers (nr. 2).",
+              "missable": true
+            },
+            {
+              "id": "kaart-bryson",
+              "title": "Kaart: Bryson Powers",
+              "text": "Op de wasmachine in de wasruimte, in het midden van het motel. Hoort bij de Vice City Narcos.",
+              "missable": true
+            },
+            {
+              "id": "kaart-victor",
+              "title": "Kaart: Victor Maravilla",
+              "text": "Op de koelkast in de keuken. De keuken is pas open tijdens of na Coffee Break.",
+              "missable": true
+            },
+            {
+              "id": "tijdschrift-help",
+              "title": "Tijdschrift: Help Me Help You Help Me",
+              "text": "Op de tafel in de receptie. Je moet het bekijken, niet oppakken.",
+              "missable": true
+            },
+            {
+              "id": "tijdschrift-wizard",
+              "title": "Tijdschrift: Wizard Wang",
+              "text": "Op de toonbank naast de radio in de cafetaria. Voor 100% heb je 30 van de 34 boeken en tijdschriften nodig.",
+              "missable": true
+            },
+            {
+              "id": "wandkaart",
+              "title": "Bekijk de wandkaart en alles wat leesbaar is",
+              "text": "Naast de balie in de receptie. Voegt locaties in Port Gellhorn toe aan je kaart."
+            },
+            {
+              "id": "linda",
+              "title": "Betaal Linda $900 en haal de ketting terug",
+              "text": "Ga als Lucia naar de receptie. Linda aanvaardt geen afbetaling en rekent boetes aan als je wacht. De ketting is later in het spel nog belangrijk.",
+              "missable": true
+            },
+            {
+              "id": "katten",
+              "title": "Aai en voeder de drie zwerfkatten",
+              "text": "Ze lopen rond het motel. Levert een focus-boost op."
+            },
+            {
+              "id": "gewichten",
+              "title": "Train met de gewichten bij het zwembad",
+              "text": "Als Lucia. Maakt haar gezondheidsbalk groter."
+            },
+            {
+              "id": "kaarten-verkopen",
+              "title": "Verzamelkaarten zijn ook geld waard",
+              "text": "Pandjeshuizen kopen ze later op."
+            }
+          ]
+        },
+        {
+          "id": "zijmissies",
+          "title": "Zijmissies en personages",
+          "items": [
+            {
+              "id": "vermiste-personen",
+              "title": "Rond de zaak van de vermiste personen af",
+              "text": "Bekijk de poster aan de receptie, bel de tiplijn en ga naar het verlaten magazijn bij de garage van Moses. Wacht tot na Coffee Break, zodat je vrij kunt wisselen van personage. Rond de laatste ontmoeting af vóór Checking Out: spelers melden een bug waarbij je vastzit als Lucia en er geen hoofdmissies meer verschijnen. Zit je al in Hoofdstuk 3, maak dan eerst een nieuwe save.",
+              "missable": true
+            },
+            {
+              "id": "wyman",
+              "title": "Help Wyman met zijn Dominator",
+              "text": "Op de parking van het motel. Praat met hem als Lucia, kies de optie over autopech en hou het gas stabiel. Je krijgt een focus-boost en later $50. Dit opent de Mud Club-jobs: de race Thrillbillies (tot $2.500) en een job van $2.000 waarbij je een crossmotor houdt. Met de Ultimate Edition ontgrendel je hier ook de Dominator-buggy.",
+              "missable": true
+            },
+            {
+              "id": "kyle",
+              "title": "Lees de flyer Pilot Wanted",
+              "text": "Naast de kantoordeur van het motel. Boerderijjob van Kyle voor $400. Zijn latere missies geven meer uithoudingsvermogen via de gemuteerde aardbeien."
+            },
+            {
+              "id": "bret",
+              "title": "Ontmoet Bret als Jason",
+              "text": "Na Coffee Break: wacht op zijn sms en ga alleen. Je krijgt een uniek jachtgeweer."
+            },
+            {
+              "id": "delights",
+              "title": "Kaart Harley en pool in Delights",
+              "text": "De kaart ligt op een stoel in Delights Cabaret. Speel er pool vóór Afternoon Delight, want daarna is je tegenstander lang weg."
+            },
+            {
+              "id": "raceway",
+              "title": "Klop de tijdrit op Gellhorn Raceway",
+              "text": "Rijd de oefenronde en klop de tijd van 1 minuut. Dan kom je in de groepschat voor races."
+            },
+            {
+              "id": "ufo",
+              "title": "Zoek de UFO (optioneel)",
+              "text": "Ga na 2 uur ’s nachts alleen naar het noordwesten van het motel en zoek een auto met knipperende lichten."
+            }
+          ]
+        },
+        {
+          "id": "geld",
+          "title": "Geld",
+          "items": [
+            {
+              "id": "bank",
+              "title": "Stort je cash op de bank",
+              "text": "Bank, cash, wapens en geregistreerde auto’s gaan mee naar Hoofdstuk 3. Cash op zak verlies je wel volledig als je sterft."
+            },
+            {
+              "id": "buckme",
+              "title": "Haal de BuckMe-spaarbonus",
+              "text": "Zet $5.000 op family savings. Je krijgt $2.000 bonus en een Silver-rekening met een limiet van $100.000. Dit geld kun je niet meer opnemen."
+            },
+            {
+              "id": "moses-lijst",
+              "title": "Lever de autolijst van Moses",
+              "text": "Na Daily Driver stuurt Moses foto’s van zes auto’s. In goede staat leveren ze samen meer dan $18.000 op."
+            },
+            {
+              "id": "dunk",
+              "title": "Lever al je buit in bij Dunk",
+              "text": "Na Slam Dunk leg je buit in de koffer van de auto achter zijn trailer. Controleer ook je eigen kofferbak op vergeten tassen."
+            },
+            {
+              "id": "overvallen",
+              "title": "Doe de overvallen",
+              "text": "Bij het pandjeshuis schakel je eerst de beveiliging uit en bedreig je daarna de eigenaar voor de kluiscode. Lees alles op overvallocaties. Een vinkje op de kaart betekent dat je alles hebt. Word je gearresteerd, dan verlies je al je buit, ook die in je kofferbak."
+            },
+            {
+              "id": "winkels",
+              "title": "Kleine winkels",
+              "text": "Leveren $200 tot $1.000 op. Ga via de achterdeur: in het kantoor staat vaak een geldkistje. Een beroofde winkel blijft een tijd dicht."
+            },
+            {
+              "id": "juwelier",
+              "title": "Buck’s Jewelry Store",
+              "text": "Overval die ’s nachts. Schakel in het kantoor het alarm en de camera’s uit."
+            },
+            {
+              "id": "geldfarm",
+              "title": "Geldfarm in het magazijn",
+              "text": "In het ongemarkeerde magazijn in het zuiden: loot uit twee busjes en de kluis, ongeveer $3.600 per ronde. Rij over de brug en keer om alles te laten herverschijnen."
+            }
+          ]
+        },
+        {
+          "id": "voertuigen",
+          "title": "Voertuigen",
+          "items": [
+            {
+              "id": "gratis-registratie",
+              "title": "Gebruik je gratis registratie goed",
+              "text": "Scan auto’s eerst met de app. Moses weigert auto’s met een tracker of auto’s die vlak bij zijn zaak gestolen zijn, en hij werkt met een wachttijd en een daglimiet. Tips: de Gauntlet met nitro in de garage achter Big Joe’s Car Wash in Ambrosia, of de Firebug Dominator bij La Cascara."
+            },
+            {
+              "id": "garage",
+              "title": "Gratis garage via Daily Driver",
+              "text": "Breng de witte ’82 Canis Crawler terug naar Moses. De garage in Port Gellhorn blijft van jou.",
+              "missable": true
+            },
+            {
+              "id": "takeldienst",
+              "title": "Haal je auto’s uit de takeldienst",
+              "text": "Op het terrein bij het politiekantoor (groen auto-icoon). Doe ook de job Impounded Vehicle voor Lucia’s auto (na Coffee Break)."
+            },
+            {
+              "id": "slots",
+              "title": "Let op je registratieslots",
+              "text": "Een geregistreerde auto neemt een slot in, ook als hij ergens anders geparkeerd staat."
+            },
+            {
+              "id": "scooter-bros",
+              "title": "Overweeg Scooter Bros Premium",
+              "text": "Eenmalig $12.500: drie gratis leveringen per dag, gerepareerd en volgetankt, ook uit de takeldienst. Alleen als je geld over hebt."
+            },
+            {
+              "id": "outfit",
+              "title": "Leg een reserve-outfit in je kofferbak",
+              "text": "De politie herkent je outfit en je auto. Je kaart toont welke van de twee herkend is."
+            }
+          ]
+        },
+        {
+          "id": "unieke-voertuigen",
+          "title": "Unieke voertuigen",
+          "items": [
+            {
+              "id": "ghost-cruiser",
+              "title": "Ghost Cruiser (fiets)",
+              "text": "Bij het telefoonpaal-gedenkteken langs de snelweg. Kun je niet verkopen."
+            },
+            {
+              "id": "truth-caracara",
+              "title": "Vapid Truth and Justice Caracara",
+              "text": "Achteraan bij het magazijn (gang-hideout). Verkopen $6.490, registreren $5.550."
+            },
+            {
+              "id": "walton",
+              "title": "Fruit Outlet Walton (perzikwagen)",
+              "text": "Bij Serena’s Bargain Store. Open, geen tracker. Verkopen $970."
+            },
+            {
+              "id": "golfkar",
+              "title": "Party Time-golfkar",
+              "text": "Naast de perzikwagen. Scannen voor 100%."
+            },
+            {
+              "id": "cheetah-rebel",
+              "title": "Karin Cheetah Rebel",
+              "text": "Slot en alarm, geen tracker. Registreren $6.750."
+            },
+            {
+              "id": "firebug-dominator",
+              "title": "Vapid Firebug Dominator",
+              "text": "Voor La Cascara Motel. Supercharger en nitro. Verkopen $7.200, registreren $2.950."
+            },
+            {
+              "id": "smuggler-caracara",
+              "title": "Vapid Smuggler Caracara",
+              "text": "Bij Brooks Boatworks. Verkopen $5.855, registreren $5.550."
+            },
+            {
+              "id": "yuga",
+              "title": "Bravado Yuga",
+              "text": "Open, geen tracker. Verkopen $3.190, registreren $3.200."
+            }
+          ]
+        },
+        {
+          "id": "wapens",
+          "title": "Wapens",
+          "items": [
+            {
+              "id": "munitie",
+              "title": "Munitie voor Jason én Lucia",
+              "text": "Ze delen wapens, maar geen munitie of hulpstukken. Vul voor beiden aan."
+            },
+            {
+              "id": "wapenkast",
+              "title": "Gebruik de groene wapenkast",
+              "text": "In elke wapenwinkel recupereer je daar wapens die je bezit. Koop een verloren wapen dus niet opnieuw."
+            },
+            {
+              "id": "dark-knight-drifter",
+              "title": "Dark Knight Drifter",
+              "text": "Dubbelloops jachtgeweer, $2.400, alleen te koop bij Gellhorn Outfitters."
+            },
+            {
+              "id": "la-cascara",
+              "title": "La Cascara Motel",
+              "text": "Klim via het puin aan de zuidkant naar boven. Kluiscode 6969. In de kamer ernaast ligt een legendarische SMG met demper. Neem daarna de Firebug Dominator mee."
+            },
+            {
+              "id": "magazijn-smg",
+              "title": "Magazijn (gang-hideout)",
+              "text": "Zware SMG in de kluis. Achteraan staat de Truth and Justice Caracara."
+            },
+            {
+              "id": "kingpin",
+              "title": "Kingpin Bowling",
+              "text": "Legendarisch jachtgeweer op de pooltafel, duur horloge op de salontafel, kluiscode 0300. Het notitieblok naast de kluis geeft info over Brooks Boatworks."
+            },
+            {
+              "id": "brooks",
+              "title": "Brooks Boatworks",
+              "text": "Zwaar bewaakt: werk rustig en met demper. Legendarisch aanvalsgeweer in het kleine gebouw in het noordoosten, kluiscode 6823 op de tweede verdieping ($5.300 tot $7.900)."
+            },
+            {
+              "id": "zwevende-bank",
+              "title": "Zwevende bank bij Dunk",
+              "text": "Tegenover Dunks trailer. Schiet het touw kapot en ga op de bank zitten voor een legendarisch wapen."
+            },
+            {
+              "id": "munitiekist-dunk",
+              "title": "Munitiekist achter Dunks trailer",
+              "text": "Loop helemaal naar achteren en dan naar links."
+            },
+            {
+              "id": "granaatwerper",
+              "title": "Granaatwerper",
+              "text": "Achter het winkelcentrum onderaan in Port Gellhorn: over het hek, het steegje in en de kist openbreken. Niet legendarisch, dus leg hem in je kofferbak."
+            }
+          ]
+        },
+        {
+          "id": "upgrades",
+          "title": "Permanente upgrades",
+          "items": [
+            {
+              "id": "satan",
+              "title": "Satan-baasgevecht",
+              "text": "Tussen middernacht en 4 uur gloeit het huis rood en staat de garage open. Praat met de twee mannen, stap in het busje en kijk in het kampvuur. Meer gezondheid en een legendarisch jachtgeweer."
+            },
+            {
+              "id": "paddenstoelen",
+              "title": "Paddenstoelentrip",
+              "text": "In een container in East Lumix. Eet ze en rond het parcours af. Meer uithoudingsvermogen."
+            },
+            {
+              "id": "aliens",
+              "title": "Alien-reeks",
+              "text": "Tussen 2 en 6 uur bij een verlaten auto. Drie delen. Meer gezondheid, uithoudingsvermogen en focus."
+            },
+            {
+              "id": "complotflyer",
+              "title": "Complotflyer",
+              "text": "In een herentoilet op Corsair Key. Volg het spoor naar de waterzuivering. Meer uithoudingsvermogen."
+            }
+          ]
+        },
+        {
+          "id": "na-te-kijken",
+          "title": "Nog na te kijken",
+          "info": true,
+          "items": [
+            {
+              "id": "wapens-sterven",
+              "title": "Wapens bij sterven",
+              "text": "Een bron zegt dat alleen gekochte wapens permanent zijn, een andere dat gevonden legendarische wapens ook blijven."
+            },
+            {
+              "id": "drifter-2100",
+              "title": "Een tweede Drifter?",
+              "text": "Een video noemt een Drifter voor $2.100 in een andere wapenwinkel. Mogelijk een ander wapen dan de Dark Knight Drifter."
+            },
+            {
+              "id": "code-kingpin",
+              "title": "Kluiscode Kingpin",
+              "text": "0300 is gelezen uit een transcript. Bevestig in het spel."
+            },
+            {
+              "id": "prijs-dominator",
+              "title": "Registratieprijs Dominator",
+              "text": "$2.950 lijkt laag tegenover de verkoopprijs van $7.200."
+            },
+            {
+              "id": "namen",
+              "title": "Namen",
+              "text": "Wapen- en plaatsnamen komen uit automatische transcripten en kunnen verkeerd gespeld zijn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
