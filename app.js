@@ -15,8 +15,9 @@
 
   let content = null;
   let progress = load(PROGRESS_KEY, {});
-  let prefs = Object.assign({ chapter: null, onlyMissable: false, hideDone: false, open: {} }, load(PREFS_KEY, {}));
+  let prefs = Object.assign({ chapter: null, onlyMissable: false, hideDone: false, open: {}, showSpoilers: {} }, load(PREFS_KEY, {}));
   if (!prefs.open) prefs.open = {};
+  if (!prefs.showSpoilers) prefs.showSpoilers = {};
   delete prefs.closed;
   let query = "";
 
@@ -24,7 +25,10 @@
   const keyFor = (chapter, item) => `${chapter.id}:${item.id}`;
   const isChapter = (c) => typeof c.number === "number";
   const isRubric = (c) => !isChapter(c);
-  const allowed = (obj) => !(typeof obj.chapter === "number" && obj.chapter > prefs.unlocked);
+  const laterThanUnlocked = (obj) => typeof obj.chapter === "number" && obj.chapter > prefs.unlocked;
+  // In rubrieken blijven items uit latere hoofdstukken zichtbaar, maar wazig, tot je spoilers toont.
+  const isSpoiler = (chapter, section, item) =>
+    isRubric(chapter) && !prefs.showSpoilers[chapter.id] && (laterThanUnlocked(item) || laterThanUnlocked(section));
   const visibleChapters = () => content.chapters.filter((c) => isRubric(c) || c.number <= prefs.unlocked);
   const nextLocked = () => content.chapters.find((c) => isChapter(c) && c.number === prefs.unlocked + 1);
   const currentChapter = () => {
@@ -55,14 +59,12 @@
     save(PREFS_KEY, prefs);
   }
 
-  const countable = (section) => !section.info && allowed(section);
 
   function countChapter(chapter) {
     let total = 0, done = 0;
     for (const s of chapter.sections) {
-      if (!countable(s)) continue;
+      if (s.info) continue;
       for (const item of s.items) {
-        if (!allowed(item)) continue;
         total++;
         if (progress[keyFor(chapter, item)]) done++;
       }
@@ -99,6 +101,8 @@
     $("chapterSub").textContent = chapter.subtitle || "";
     const rubric = isRubric(chapter);
     $("onlyMissable").hidden = rubric;
+    $("showSpoilers").hidden = !rubric;
+    $("showSpoilers").setAttribute("aria-pressed", String(!!prefs.showSpoilers[chapter.id]));
     $("resetChapter").textContent = rubric ? "Vinkjes van deze rubriek wissen" : "Vinkjes van dit hoofdstuk wissen";
     const { total, done } = countChapter(chapter);
     $("progressText").textContent = total ? `${done} van ${total} afgevinkt` : "";
@@ -118,19 +122,25 @@
 
   function renderItem(chapter, section, item) {
     const done = !!progress[keyFor(chapter, item)];
+    const spoiler = isSpoiler(chapter, section, item);
+    const fromChapter = typeof item.chapter === "number" ? item.chapter : section.chapter;
+    const hidden = spoiler ? { "aria-hidden": "true" } : {};
     const textBits = [
-      el("span", { class: "item-title", text: item.title }),
-      item.text ? el("span", { class: "item-text", text: item.text }) : null,
-      item.image ? el("img", { src: item.image, alt: item.imageAlt || "", loading: "lazy" }) : null,
-      isRubric(chapter) && typeof item.chapter === "number" ? el("span", { class: "item-meta", text: `Vanaf hoofdstuk ${item.chapter}` }) : null,
-      item.missable && !section.info ? el("span", { class: "item-tag", text: isRubric(chapter) ? "Kun je missen" : "Verdwijnt na dit hoofdstuk" }) : null,
+      spoiler ? el("span", { class: "visually-hidden", text: "Verborgen spoiler." }) : null,
+      el("span", { class: "item-title", text: item.title, ...hidden }),
+      item.text ? el("span", { class: "item-text", text: item.text, ...hidden }) : null,
+      item.image ? el("img", { src: item.image, alt: spoiler ? "" : (item.imageAlt || ""), loading: "lazy", ...hidden }) : null,
+      isRubric(chapter) && typeof fromChapter === "number"
+        ? el("span", { class: `item-meta${spoiler ? " is-spoiler" : ""}`, text: spoiler ? `Spoiler · vanaf hoofdstuk ${fromChapter}` : `Vanaf hoofdstuk ${fromChapter}` })
+        : null,
+      item.missable && !section.info && !spoiler ? el("span", { class: "item-tag", text: isRubric(chapter) ? "Kun je missen" : "Verdwijnt na dit hoofdstuk" }) : null,
     ];
 
-    if (section.info) return el("li", { class: "item" }, el("div", {}, textBits));
+    if (section.info) return el("li", { class: `item${spoiler ? " spoiler" : ""}` }, el("div", {}, textBits));
 
-    const box = el("input", { type: "checkbox" });
+    const box = el("input", { type: "checkbox", disabled: spoiler, "aria-label": spoiler ? "Verborgen spoiler" : null });
     box.checked = done;
-    const li = el("li", { class: `item${item.missable ? " missable" : ""}${done ? " done" : ""}` },
+    const li = el("li", { class: `item${item.missable && !spoiler ? " missable" : ""}${done ? " done" : ""}${spoiler ? " spoiler" : ""}` },
       el("label", {}, [box, el("span", {}, textBits)]));
     box.addEventListener("change", () => {
       const k = keyFor(chapter, item);
@@ -145,7 +155,7 @@
   function filterItems(chapter, section) {
     const onlyMissable = prefs.onlyMissable && isChapter(chapter);
     return section.items.filter((item) => {
-      if (!allowed(item) || !matches(item)) return false;
+      if (!matches(item)) return false;
       if (section.info) return !onlyMissable || !!query;
       if (onlyMissable && !item.missable) return false;
       if (prefs.hideDone && progress[keyFor(chapter, item)]) return false;
@@ -174,7 +184,7 @@
         if (s.info) continue;
         const counter = main.querySelector(`[data-count="${chapter.id}:${s.id}"]`);
         if (!counter) continue;
-        const items = s.items.filter(allowed);
+        const items = s.items;
         const done = items.filter((i) => progress[keyFor(chapter, i)]).length;
         counter.textContent = `${done}/${items.length}`;
         counter.classList.toggle("complete", items.length > 0 && done === items.length);
@@ -193,7 +203,6 @@
       // Zoeken in de hele gids (alleen ontgrendelde hoofdstukken)
       for (const chapter of visibleChapters()) {
         for (const section of chapter.sections) {
-          if (!allowed(section)) continue;
           const items = filterItems(chapter, section);
           if (!items.length) continue;
           shown += items.length;
@@ -203,7 +212,6 @@
     } else {
       const chapter = currentChapter();
       for (const section of chapter.sections) {
-        if (!allowed(section)) continue;
         const items = filterItems(chapter, section);
         if (!items.length) continue;
         shown += items.length;
@@ -243,6 +251,15 @@
     };
     bindToggle("onlyMissable", "onlyMissable");
     bindToggle("hideDone", "hideDone");
+
+    $("showSpoilers").addEventListener("click", () => {
+      if (!content) return;
+      const chapter = currentChapter();
+      prefs.showSpoilers[chapter.id] = !prefs.showSpoilers[chapter.id];
+      if (!prefs.showSpoilers[chapter.id]) delete prefs.showSpoilers[chapter.id];
+      save(PREFS_KEY, prefs);
+      render();
+    });
 
     $("search").addEventListener("input", (e) => {
       query = e.target.value.trim().toLowerCase();

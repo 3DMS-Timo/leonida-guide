@@ -86,6 +86,18 @@ body::before {
   padding-right: 1.125rem;
 }
 
+.spoiler-banner {
+  display: inline-block;
+  margin: 1.1rem 0 0;
+  padding: .3rem .75rem;
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--pink);
+  border: 1px solid var(--pink);
+  border-radius: 999px;
+  box-shadow: 0 0 10px var(--glow-pink), inset 0 0 8px rgba(243, 106, 120, .25);
+  text-shadow: 0 0 8px var(--glow-pink);
+}
 h1 {
   font-stretch: 62%;
   font-weight: 900;
@@ -93,7 +105,7 @@ h1 {
   font-size: clamp(2.9rem, 14vw, 4.4rem);
   line-height: .9;
   letter-spacing: .005em;
-  margin: 1.4rem 0 .7rem;
+  margin: .9rem 0 .7rem;
   color: var(--title-ink);
   text-shadow:
     0 0 2px var(--title-ink),
@@ -311,6 +323,19 @@ ul.items { list-style: none; margin: 0 0 1.1rem; padding: 0; }
   font-weight: 700;
   color: var(--orange);
 }
+/* Spoilers in rubrieken: vak zichtbaar, inhoud wazig */
+.item.spoiler label, .item.spoiler > div { cursor: default; border-left-color: var(--line); }
+.item.spoiler .item-title,
+.item.spoiler .item-text,
+.item.spoiler img {
+  filter: blur(6px);
+  -webkit-user-select: none;
+  user-select: none;
+  pointer-events: none;
+}
+.item.spoiler input { opacity: .35; cursor: not-allowed; }
+.item-meta.is-spoiler { color: var(--pink); text-shadow: 0 0 8px var(--glow-pink); }
+.toggle[hidden] { display: none; }
 .item img { display: block; max-width: 100%; border-radius: 8px; margin-top: .5rem; }
 .item.done .item-title, .item.done .item-text, .item.done .item-tag { opacity: .6; }
 .item.done .item-title { text-decoration: line-through; text-decoration-color: var(--pink); text-decoration-thickness: 2px; }

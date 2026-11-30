@@ -35,7 +35,7 @@ Je vinkjes worden alleen op je eigen toestel bewaard. Wis je de browsergegevens 
 
 ## Spoilerbescherming
 
-Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint, en tips uit latere hoofdstukken blijven tot dan verborgen, ook in de zoekresultaten. Onderaan de app kun je de bescherming terugzetten.
+Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint. In de rubrieken Verzamelobjecten, Voertuigen en Tips & tricks zijn tips uit latere hoofdstukken wazig gemaakt. Met de knop **Spoilers weergeven** bovenaan elke rubriek maak je ze leesbaar. Onderaan de app kun je de bescherming terugzetten.
 
 ## Bronnen
 
