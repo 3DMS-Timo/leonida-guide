@@ -23,6 +23,88 @@
   for (const k of ["open", "showSpoilers", "lastByGroup"]) if (!prefs[k]) prefs[k] = {};
   delete prefs.closed;
   let query = "";
+  if (prefs.lang !== "nl" && prefs.lang !== "en") prefs.lang = "en";
+
+  // ---------- Talen ----------
+  const STR = {
+    en: {
+      appName: "Leonida Guide", banner: "This guide may contain spoilers", loading: "Loading guide…",
+      installText: "Add the guide to your home screen. It then works like an app, even offline.",
+      installBtn: "Install as app", installClose: "Don’t show again",
+      installIOS: "Tap the share button (the square with the arrow pointing up) and choose ‘Add to Home Screen’.",
+      search: "Search", searchPh: "Search the whole guide", onlyMissable: "Missable before chapter ends",
+      showSpoilers: "Show spoilers", hideDone: "Hide ticked", offline: "You’re offline. You’re seeing the last loaded version of the guide.",
+      resetChapter: "Clear ticks for this chapter", resetRubric: "Clear ticks for this section", relock: "Reset",
+      footer: "Unofficial fan guide. Not affiliated with Rockstar Games.", updated: (d) => `Content updated on ${d}`,
+      navGroups: "Categories", navParts: "Sections", navLinks: "External links", controller: "Controller", language: "Language",
+      unlockConfirm: (t) => `Have you already started ${t}?\n\nThis chapter will then become visible, with mission names and details that may spoil the story.`,
+      overviewSub: "Your progress across the whole guide, and a backup of your ticks.",
+      progress: (d, t, all) => `${d} of ${t} ticked${all ? " in total" : ""}`,
+      spoilerAll: (n) => `Spoiler protection: chapters 1 to ${n} visible.`, spoilerOne: "Spoiler protection: only Chapter 1 visible.",
+      metaSpoilerCh: (n) => `Spoiler · from chapter ${n}`, metaSpoiler: "Spoiler", metaFrom: (n) => `From chapter ${n}`,
+      hiddenSpoiler: "Hidden spoiler.", tagRubric: "Missable", tagChapter: "Missable before chapter ends",
+      lockedNote: "Later chapters are still locked. You unlock them under Chapters.",
+      goal: (l, d, t) => `${l}: ${d} of ${t}`, target: (t) => `Goal: ${t}`,
+      bkTitle: "Backup of your ticks",
+      bkText: (n) => `Your ${n} ticks are only stored in the browser on this device. Download a backup now and then, so you don’t lose them when you switch phones or clear your browser data.`,
+      bkLast: (d, old) => `Last backup: ${d}${old ? ". Time for a new one." : "."}`, bkNone: "You haven’t made a backup yet.",
+      bkExport: "Download backup", bkImport: "Restore backup",
+      bkHint: "Restoring adds the ticks from the backup to what you already have. Nothing gets lost.",
+      importDone: (n) => n ? `${n} ticks restored.` : "Everything in this backup was already ticked.",
+      importFail: (m) => `This file couldn’t be read (${m}).`, importBad: "not a Leonida Guide backup",
+      emptySearch: (q) => `Nothing found for “${q}” in the whole guide. Try another word.`,
+      emptyDone: "Everything here is ticked. Turn off “Hide ticked” to see everything again.",
+      emptyRubric: "This section has no content yet.", emptyChapter: "This chapter has no content yet.",
+      loadFail: (m) => `The guide couldn’t be loaded (${m}). Check that content.json is valid JSON and reload the page.`,
+      relockConfirm: "Only show Chapter 1 again? Your ticks are kept.", resetConfirm: (t) => `Clear all ticks for ${t}?`,
+      btnNames: { square: "Square", cross: "Cross", circle: "Circle", triangle: "Triangle" }, locale: "en-GB",
+    },
+    nl: {
+      appName: "Leonida Gids", banner: "Deze gids kan spoilers bevatten", loading: "Gids laden…",
+      installText: "Zet de gids op je startscherm. Hij werkt dan als een app, ook offline.",
+      installBtn: "Installeer als app", installClose: "Niet meer tonen",
+      installIOS: "Tik op de deelknop (het vierkantje met de pijl omhoog) en kies ‘Zet op beginscherm’.",
+      search: "Zoeken", searchPh: "Zoek in de hele gids", onlyMissable: "Verdwijnt na hoofdstuk",
+      showSpoilers: "Spoilers weergeven", hideDone: "Verberg afgevinkt", offline: "Je bent offline. Je ziet de laatst geladen versie van de gids.",
+      resetChapter: "Vinkjes van dit hoofdstuk wissen", resetRubric: "Vinkjes van deze rubriek wissen", relock: "Terugzetten",
+      footer: "Onofficiële fangids. Niet verbonden aan Rockstar Games.", updated: (d) => `Inhoud bijgewerkt op ${d}`,
+      navGroups: "Categorieën", navParts: "Onderdelen", navLinks: "Externe links", controller: "Controller", language: "Taal",
+      unlockConfirm: (t) => `Ben je al aan ${t} begonnen?\n\nDan wordt dit hoofdstuk zichtbaar, met missienamen en details die het verhaal kunnen verklappen.`,
+      overviewSub: "Je voortgang in de hele gids, en een backup van je vinkjes.",
+      progress: (d, t, all) => `${d} van ${t} afgevinkt${all ? " in totaal" : ""}`,
+      spoilerAll: (n) => `Spoilerbescherming: hoofdstuk 1 tot en met ${n} zichtbaar.`, spoilerOne: "Spoilerbescherming: alleen Hoofdstuk 1 zichtbaar.",
+      metaSpoilerCh: (n) => `Spoiler · vanaf hoofdstuk ${n}`, metaSpoiler: "Spoiler", metaFrom: (n) => `Vanaf hoofdstuk ${n}`,
+      hiddenSpoiler: "Verborgen spoiler.", tagRubric: "Kun je missen", tagChapter: "Verdwijnt na dit hoofdstuk",
+      lockedNote: "Volgende hoofdstukken zijn nog vergrendeld. Je ontgrendelt ze onder Hoofdstukken.",
+      goal: (l, d, t) => `${l}: ${d} van ${t}`, target: (t) => `Doel: ${t}`,
+      bkTitle: "Backup van je vinkjes",
+      bkText: (n) => `Je ${n} vinkjes staan alleen in de browser op dit toestel. Download af en toe een backup, zodat je ze niet kwijtraakt als je van gsm wisselt of je browsergegevens wist.`,
+      bkLast: (d, old) => `Laatste backup: ${d}${old ? ". Tijd voor een nieuwe." : "."}`, bkNone: "Je hebt nog geen backup gemaakt.",
+      bkExport: "Backup downloaden", bkImport: "Backup terugzetten",
+      bkHint: "Terugzetten voegt de vinkjes uit de backup toe aan wat je al hebt. Er gaat niets verloren.",
+      importDone: (n) => n ? `${n} vinkjes teruggezet.` : "Alles uit deze backup stond al aangevinkt.",
+      importFail: (m) => `Dit bestand kon niet gelezen worden (${m}).`, importBad: "geen backup van de Leonida Gids",
+      emptySearch: (q) => `Niets gevonden voor “${q}” in de hele gids. Probeer een ander woord.`,
+      emptyDone: "Alles hier is afgevinkt. Zet “Verberg afgevinkt” uit om alles weer te zien.",
+      emptyRubric: "Deze rubriek heeft nog geen inhoud.", emptyChapter: "Dit hoofdstuk heeft nog geen inhoud.",
+      loadFail: (m) => `De gids kon niet geladen worden (${m}). Controleer of content.json geldige JSON is en herlaad de pagina.`,
+      relockConfirm: "Alleen Hoofdstuk 1 nog tonen? Je vinkjes blijven bewaard.", resetConfirm: (t) => `Alle vinkjes van ${t} wissen?`,
+      btnNames: { square: "Vierkant", cross: "Kruis", circle: "Cirkel", triangle: "Driehoek" }, locale: "nl-BE",
+    },
+  };
+  const T = () => STR[prefs.lang];
+  // Inhoud kan een gewone tekst zijn of { nl, en }.
+  const L = (v) => (v && typeof v === "object" ? (v[prefs.lang] ?? v.en ?? v.nl ?? "") : (v ?? ""));
+
+  function applyStatic() {
+    const t = T();
+    document.documentElement.lang = prefs.lang;
+    document.title = t.appName;
+    for (const node of document.querySelectorAll("[data-i18n]")) node.textContent = t[node.dataset.i18n];
+    for (const node of document.querySelectorAll("[data-i18n-ph]")) node.setAttribute("placeholder", t[node.dataset.i18nPh]);
+    for (const node of document.querySelectorAll("[data-i18n-aria]")) node.setAttribute("aria-label", t[node.dataset.i18nAria]);
+    for (const b of document.querySelectorAll("#langSwitch button")) b.setAttribute("aria-checked", String(b.dataset.lang === prefs.lang));
+  }
 
   // ---------- Hulpfuncties ----------
   const keyFor = (chapter, item) => `${chapter.id}:${item.id}`;
@@ -35,8 +117,8 @@
 
   const groupOf = (c) => c.group || (isChapter(c) ? "hoofdstukken" : "info");
   const groups = () => (Array.isArray(content.groups) && content.groups.length ? content.groups : [
-    { id: "hoofdstukken", title: "Hoofdstukken" }, { id: "verzamelen", title: "Verzamelen" },
-    { id: "info", title: "Info & tips" }, { id: OVERVIEW, title: "Voortgang" }]);
+    { id: "hoofdstukken", title: { en: "Chapters", nl: "Hoofdstukken" } }, { id: "verzamelen", title: { en: "Collect", nl: "Verzamelen" } },
+    { id: "info", title: "Info & tips" }, { id: OVERVIEW, title: { en: "Progress", nl: "Voortgang" } }]);
   const visibleChapters = () => content.chapters.filter((c) => isRubric(c) || c.number <= prefs.unlocked);
   const chaptersIn = (g) => visibleChapters().filter((c) => groupOf(c) === g);
   const nextLocked = () => content.chapters.find((c) => isChapter(c) && c.number === prefs.unlocked + 1);
@@ -49,18 +131,20 @@
 
   // Knoppen: in de inhoud staan PlayStation-namen tussen accolades, bv. {square} of {R2}.
   const BUTTONS = {
-    ps:   { square: ["□", "Vierkant"], cross: ["✕", "Kruis"], circle: ["○", "Cirkel"], triangle: ["△", "Driehoek"],
+    ps:   { square: ["□"], cross: ["✕"], circle: ["○"], triangle: ["△"],
             L1: ["L1"], R1: ["R1"], L2: ["L2"], R2: ["R2"], L3: ["L3"], R3: ["R3"] },
     xbox: { square: ["X"], cross: ["A"], circle: ["B"], triangle: ["Y"],
             L1: ["LB"], R1: ["RB"], L2: ["LT"], R2: ["RT"], L3: ["LS"], R3: ["RS"] },
   };
-  function rich(text) {
+  function rich(value) {
+    const text = L(value);
     const frag = document.createDocumentFragment();
     const platform = prefs.platform === "xbox" ? "xbox" : "ps";
     let last = 0;
     for (const m of String(text).matchAll(/\{(square|cross|circle|triangle|L1|R1|L2|R2|L3|R3)\}/g)) {
       if (m.index > last) frag.append(text.slice(last, m.index));
-      const [label, name] = BUTTONS[platform][m[1]];
+      const [label] = BUTTONS[platform][m[1]];
+      const name = platform === "ps" ? T().btnNames[m[1]] : null;
       const kbd = document.createElement("kbd");
       kbd.className = `btn btn-${platform} btn-${m[1].toLowerCase()}`;
       kbd.textContent = label;
@@ -134,7 +218,7 @@
   function renderHeader() {
     // Categorieën
     $("groupTabs").replaceChildren(...groups().map((g) => {
-      const b = el("button", { type: "button", text: g.title, "aria-current": prefs.group === g.id ? "true" : "false" });
+      const b = el("button", { type: "button", text: L(g.title), "aria-current": prefs.group === g.id ? "true" : "false" });
       b.addEventListener("click", () => {
         prefs.group = g.id;
         if (g.id !== OVERVIEW) prefs.chapter = prefs.lastByGroup[g.id] || (chaptersIn(g.id)[0] || {}).id;
@@ -151,15 +235,15 @@
     const tabs = [];
     if (!overview) {
       for (const c of chaptersIn(prefs.group)) {
-        const b = el("button", { type: "button", text: c.title, "aria-current": c.id === chapter.id ? "true" : "false" });
+        const b = el("button", { type: "button", text: L(c.title), "aria-current": c.id === chapter.id ? "true" : "false" });
         b.addEventListener("click", () => selectChapter(c));
         tabs.push(b);
       }
       const next = nextLocked();
       if (prefs.group === "hoofdstukken" && next) {
-        const lock = el("button", { type: "button", class: "locked", text: `🔒 ${next.title}` });
+        const lock = el("button", { type: "button", class: "locked", text: `🔒 ${L(next.title)}` });
         lock.addEventListener("click", () => {
-          const ok = confirm(`Ben je al aan ${next.title} begonnen?\n\nDan wordt dit hoofdstuk zichtbaar, met missienamen en details die het verhaal kunnen verklappen.`);
+          const ok = confirm(T().unlockConfirm(L(next.title)));
           if (!ok) return;
           prefs.unlocked = next.number;
           selectChapter(next);
@@ -174,12 +258,12 @@
     let total = 0, done = 0;
     if (overview) {
       for (const c of visibleChapters()) { const r = countChapter(c); total += r.total; done += r.done; }
-      $("chapterSub").textContent = "Je voortgang in de hele gids, en een backup van je vinkjes.";
+      $("chapterSub").textContent = T().overviewSub;
     } else {
       ({ total, done } = countChapter(chapter));
-      $("chapterSub").textContent = chapter.subtitle || "";
+      $("chapterSub").textContent = L(chapter.subtitle);
     }
-    $("progressText").textContent = total ? `${done} van ${total} afgevinkt${overview ? " in totaal" : ""}` : "";
+    $("progressText").textContent = total ? T().progress(done, total, overview) : "";
     $("horizonFill").style.width = total ? `${(done / total) * 100}%` : "0%";
 
     // Werkbalk: alleen knoppen die hier iets doen
@@ -192,22 +276,20 @@
     $("showSpoilers").setAttribute("aria-pressed", String(!overview && !!prefs.showSpoilers[chapter.id]));
     $("hideDone").hidden = !hasCheckables;
     $("resetChapter").hidden = !hasCheckables;
-    $("resetChapter").textContent = rubric ? "Vinkjes van deze rubriek wissen" : "Vinkjes van dit hoofdstuk wissen";
+    $("resetChapter").textContent = rubric ? T().resetRubric : T().resetChapter;
     $("platformSwitch").hidden = overview || !chapter.platformSwitch;
     for (const b of $("platformSwitch").querySelectorAll("button")) {
       b.setAttribute("aria-checked", String(b.dataset.platform === (prefs.platform === "xbox" ? "xbox" : "ps")));
     }
 
-    $("spoilerNote").textContent = prefs.unlocked > 1
-      ? `Spoilerbescherming: hoofdstuk 1 tot en met ${prefs.unlocked} zichtbaar.`
-      : "Spoilerbescherming: alleen Hoofdstuk 1 zichtbaar.";
+    $("spoilerNote").textContent = prefs.unlocked > 1 ? T().spoilerAll(prefs.unlocked) : T().spoilerOne;
     $("relock").hidden = prefs.unlocked <= 1;
   }
 
   // ---------- Items en secties ----------
   function matches(item) {
     if (!query) return true;
-    return `${item.title} ${item.text || ""}`.toLowerCase().includes(query);
+    return `${L(item.title)} ${L(item.text)}`.toLowerCase().includes(query);
   }
 
   function renderItem(chapter, section, item) {
@@ -218,22 +300,22 @@
     let meta = null;
     if (isRubric(chapter) && (typeof fromChapter === "number" || spoiler)) {
       const label = spoiler
-        ? (typeof fromChapter === "number" ? `Spoiler · vanaf hoofdstuk ${fromChapter}` : "Spoiler")
-        : `Vanaf hoofdstuk ${fromChapter}`;
+        ? (typeof fromChapter === "number" ? T().metaSpoilerCh(fromChapter) : T().metaSpoiler)
+        : T().metaFrom(fromChapter);
       meta = el("span", { class: `item-meta${spoiler ? " is-spoiler" : ""}`, text: label });
     }
     const textBits = [
-      spoiler ? el("span", { class: "visually-hidden", text: "Verborgen spoiler." }) : null,
+      spoiler ? el("span", { class: "visually-hidden", text: T().hiddenSpoiler }) : null,
       el("span", { class: "item-title", ...hidden }, rich(item.title)),
       item.text ? el("span", { class: "item-text", ...hidden }, rich(item.text)) : null,
-      item.image ? el("img", { src: item.image, alt: spoiler ? "" : (item.imageAlt || ""), loading: "lazy", ...hidden }) : null,
+      item.image ? el("img", { src: item.image, alt: spoiler ? "" : L(item.imageAlt), loading: "lazy", ...hidden }) : null,
       meta,
-      item.missable && !section.info && !spoiler ? el("span", { class: "item-tag", text: isRubric(chapter) ? "Kun je missen" : "Verdwijnt na dit hoofdstuk" }) : null,
+      item.missable && !section.info && !spoiler ? el("span", { class: "item-tag", text: isRubric(chapter) ? T().tagRubric : T().tagChapter }) : null,
     ];
 
     if (section.info) return el("li", { class: `item${spoiler ? " spoiler" : ""}` }, el("div", {}, textBits));
 
-    const box = el("input", { type: "checkbox", disabled: spoiler, "aria-label": spoiler ? "Verborgen spoiler" : null });
+    const box = el("input", { type: "checkbox", disabled: spoiler, "aria-label": spoiler ? T().hiddenSpoiler : null });
     box.checked = done;
     const li = el("li", { class: `item${item.missable && !spoiler ? " missable" : ""}${done ? " done" : ""}${spoiler ? " spoiler" : ""}` },
       el("label", {}, [box, el("span", {}, textBits)]));
@@ -294,7 +376,7 @@
     fill.style.width = `${pct}%`;
     wrap.append(fill);
     if (target && total) {
-      const mark = el("div", { class: "ov-target", title: `Doel: ${target}` });
+      const mark = el("div", { class: "ov-target", title: T().target(target) });
       mark.style.left = `${Math.min(100, (target / total) * 100)}%`;
       wrap.append(mark);
     }
@@ -307,11 +389,11 @@
       if (g.id === OVERVIEW) continue;
       const list = chaptersIn(g.id).filter((c) => countChapter(c).total > 0);
       if (!list.length) continue;
-      const block = el("section", { class: "ov-group" }, el("h2", { class: "ov-title", text: g.title }));
+      const block = el("section", { class: "ov-group" }, el("h2", { class: "ov-title", text: L(g.title) }));
       for (const c of list) {
         const { total, done } = countChapter(c);
         const row = el("button", { type: "button", class: `ov-row${done === total ? " complete" : ""}` }, [
-          el("span", { class: "ov-name", text: c.title }),
+          el("span", { class: "ov-name", text: L(c.title) }),
           el("span", { class: "ov-count", text: `${done}/${total}` }),
           bar(done, total),
         ]);
@@ -321,13 +403,13 @@
           const d = countSections(c, goal.sections);
           const totalIn = c.sections.filter((s) => goal.sections.includes(s.id)).reduce((n, s) => n + s.items.length, 0);
           block.append(el("div", { class: `ov-goal${d >= goal.target ? " complete" : ""}` }, [
-            el("span", { class: "ov-name", text: `${goal.label}: ${Math.min(d, goal.target)} van ${goal.target}` }),
+            el("span", { class: "ov-name", text: T().goal(L(goal.label), Math.min(d, goal.target), goal.target) }),
             bar(d, totalIn, goal.target),
           ]));
         }
       }
       if (g.id === "hoofdstukken" && nextLocked()) {
-        block.append(el("p", { class: "ov-note", text: `Volgende hoofdstukken zijn nog vergrendeld. Je ontgrendelt ze onder Hoofdstukken.` }));
+        block.append(el("p", { class: "ov-note", text: T().lockedNote }));
       }
       frag.append(block);
     }
@@ -336,18 +418,18 @@
     const last = prefs.lastBackup ? new Date(prefs.lastBackup) : null;
     const days = last ? Math.floor((Date.now() - last.getTime()) / 864e5) : null;
     const count = Object.keys(progress).length;
-    const exportBtn = el("button", { type: "button", class: "bk-btn", text: "Backup downloaden" });
-    const importBtn = el("button", { type: "button", class: "bk-btn ghost", text: "Backup terugzetten" });
+    const exportBtn = el("button", { type: "button", class: "bk-btn", text: T().bkExport });
+    const importBtn = el("button", { type: "button", class: "bk-btn ghost", text: T().bkImport });
     exportBtn.addEventListener("click", exportBackup);
     importBtn.addEventListener("click", () => $("importFile").click());
     frag.append(el("section", { class: "ov-group backup" }, [
-      el("h2", { class: "ov-title", text: "Backup van je vinkjes" }),
-      el("p", { class: "bk-text", text: `Je ${count} vinkjes staan alleen in de browser op dit toestel. Download af en toe een backup, zodat je ze niet kwijtraakt als je van gsm wisselt of je browsergegevens wist.` }),
+      el("h2", { class: "ov-title", text: T().bkTitle }),
+      el("p", { class: "bk-text", text: T().bkText(count) }),
       el("p", { class: `bk-last${!last || days > 14 ? " warn" : ""}`, text: last
-        ? `Laatste backup: ${last.toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric" })}${days > 14 ? ". Tijd voor een nieuwe." : "."}`
-        : "Je hebt nog geen backup gemaakt." }),
+        ? T().bkLast(last.toLocaleDateString(T().locale, { day: "numeric", month: "long", year: "numeric" }), days > 14)
+        : T().bkNone }),
       el("div", { class: "bk-actions" }, [exportBtn, importBtn]),
-      el("p", { class: "bk-hint", text: "Terugzetten voegt de vinkjes uit de backup toe aan wat je al hebt. Er gaat niets verloren." }),
+      el("p", { class: "bk-hint", text: T().bkHint }),
     ]));
     return frag;
   }
@@ -356,7 +438,7 @@
     const data = { app: "leonida-gids", version: 1, exportedAt: new Date().toISOString(), unlocked: prefs.unlocked, progress };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
-    const a = el("a", { href: url, download: `leonida-gids-backup-${new Date().toISOString().slice(0, 10)}.json` });
+    const a = el("a", { href: url, download: `leonida-backup-${new Date().toISOString().slice(0, 10)}.json` });
     document.body.append(a);
     a.click();
     a.remove();
@@ -369,7 +451,7 @@
   async function importBackup(file) {
     try {
       const data = JSON.parse(await file.text());
-      if (!data || data.app !== "leonida-gids" || typeof data.progress !== "object") throw new Error("geen backup van de Leonida Gids");
+      if (!data || data.app !== "leonida-gids" || typeof data.progress !== "object") throw new Error(T().importBad);
       let added = 0;
       for (const [k, v] of Object.entries(data.progress)) {
         if (v === true && !progress[k]) { progress[k] = true; added++; }
@@ -378,15 +460,16 @@
       save(PROGRESS_KEY, progress);
       save(PREFS_KEY, prefs);
       render();
-      alert(added ? `${added} vinkjes teruggezet.` : "Alles uit deze backup stond al aangevinkt.");
+      alert(T().importDone(added));
     } catch (err) {
-      alert(`Dit bestand kon niet gelezen worden (${err.message}).`);
+      alert(T().importFail(err.message));
     }
   }
 
   // ---------- Weergave ----------
   function render() {
     if (!content) return;
+    applyStatic();
     renderHeader();
     const frag = document.createDocumentFragment();
     let shown = 0;
@@ -397,7 +480,7 @@
           const items = filterItems(chapter, section);
           if (!items.length) continue;
           shown += items.length;
-          frag.append(renderSection(chapter, section, items, `${chapter.title} · ${section.title}`));
+          frag.append(renderSection(chapter, section, items, `${L(chapter.title)} · ${L(section.title)}`));
         }
       }
     } else if (isOverview()) {
@@ -409,17 +492,16 @@
         const items = filterItems(chapter, section);
         if (!items.length) continue;
         shown += items.length;
-        frag.append(renderSection(chapter, section, items, section.title));
+        frag.append(renderSection(chapter, section, items, L(section.title)));
       }
     }
 
     main.replaceChildren(frag);
     if (!shown) {
       const chapter = currentChapter();
-      const msg = query
-        ? `Niets gevonden voor “${query}” in de hele gids. Probeer een ander woord.`
-        : prefs.hideDone ? "Alles hier is afgevinkt. Zet “Verberg afgevinkt” uit om alles weer te zien."
-        : chapter && isRubric(chapter) ? "Deze rubriek heeft nog geen inhoud." : "Dit hoofdstuk heeft nog geen inhoud.";
+      const msg = query ? T().emptySearch(query)
+        : prefs.hideDone ? T().emptyDone
+        : chapter && isRubric(chapter) ? T().emptyRubric : T().emptyChapter;
       main.append(el("p", { class: "empty", text: msg }));
     }
     updateCounts();
@@ -428,7 +510,7 @@
   function renderLinks() {
     const nav = $("topLinks");
     const links = Array.isArray(content.links) ? content.links.filter((l) => l && l.url && l.label) : [];
-    nav.replaceChildren(...links.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", text: l.label })));
+    nav.replaceChildren(...links.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", text: L(l.label) })));
     nav.hidden = !links.length;
   }
 
@@ -471,18 +553,31 @@
     $("resetChapter").addEventListener("click", () => {
       const chapter = currentChapter();
       if (!content || !chapter) return;
-      if (!confirm(`Alle vinkjes van ${chapter.title} wissen?`)) return;
+      if (!confirm(T().resetConfirm(L(chapter.title)))) return;
       for (const k of Object.keys(progress)) if (k.startsWith(`${chapter.id}:`)) delete progress[k];
       save(PROGRESS_KEY, progress);
       render();
     });
 
     $("relock").addEventListener("click", () => {
-      if (!confirm("Alleen Hoofdstuk 1 nog tonen? Je vinkjes blijven bewaard.")) return;
+      if (!confirm(T().relockConfirm)) return;
       prefs.unlocked = 1;
       save(PREFS_KEY, prefs);
       render();
     });
+
+    for (const b of $("langSwitch").querySelectorAll("button")) {
+      b.addEventListener("click", () => {
+        prefs.lang = b.dataset.lang;
+        save(PREFS_KEY, prefs);
+        applyStatic();
+        if (content) {
+          if (content.updated) $("updated").textContent = T().updated(content.updated);
+          renderLinks();
+          render();
+        }
+      });
+    }
 
     $("importFile").addEventListener("change", (e) => {
       const file = e.target.files && e.target.files[0];
@@ -501,14 +596,13 @@
       const res = await fetch("content.json", { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       content = await res.json();
-      if (!Array.isArray(content.chapters) || !content.chapters.length) throw new Error("geen hoofdstukken");
-      if (content.updated) $("updated").textContent = `Inhoud bijgewerkt op ${content.updated}`;
+      if (!Array.isArray(content.chapters) || !content.chapters.length) throw new Error("no chapters");
+      if (content.updated) $("updated").textContent = T().updated(content.updated);
       initState();
       renderLinks();
       render();
     } catch (err) {
-      main.replaceChildren(el("p", { class: "empty",
-        text: `De gids kon niet geladen worden (${err.message}). Controleer of content.json geldige JSON is en herlaad de pagina.` }));
+      main.replaceChildren(el("p", { class: "empty", text: T().loadFail(err.message) }));
     }
   }
 
@@ -535,7 +629,7 @@
         deferred = null;
         if (outcome === "accepted") box.hidden = true;
       } else if (isIOS) {
-        help.textContent = "Tik op de deelknop (het vierkantje met de pijl omhoog) en kies ‘Zet op beginscherm’.";
+        help.textContent = T().installIOS;
         help.hidden = false;
       }
     });
@@ -547,6 +641,7 @@
     });
   }
 
+  applyStatic();
   setupInstall();
   setupControls();
   loadContent();

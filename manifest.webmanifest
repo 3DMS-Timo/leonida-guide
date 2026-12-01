@@ -1,8 +1,8 @@
 {
-  "name": "Leonida Gids",
-  "short_name": "Leonida Gids",
-  "description": "Onofficiële checklist-gids voor GTA VI",
-  "lang": "nl",
+  "name": "Leonida Guide",
+  "short_name": "Leonida Guide",
+  "description": "Unofficial checklist guide for GTA VI",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
