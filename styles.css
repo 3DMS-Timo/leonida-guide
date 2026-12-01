@@ -172,11 +172,44 @@ h1 {
   text-shadow: 0 0 10px var(--glow-yellow);
 }
 
+/* Categorieën: hoofdniveau */
+.groups {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 4px;
+  margin: 0 0 .75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.groups button {
+  font: inherit;
+  font-stretch: 75%;
+  font-weight: 800;
+  font-size: .95rem;
+  line-height: 1.15;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  padding: .55rem .25rem;
+  cursor: pointer;
+}
+.groups button[aria-current="true"] {
+  color: var(--on-accent);
+  background: linear-gradient(135deg, var(--magenta), var(--pink) 60%, var(--orange));
+  box-shadow: 0 0 16px var(--glow-magenta);
+}
+.groups button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+/* Onderdelen binnen een categorie */
 .chapters { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: .75rem; }
+.chapters[hidden] { display: none; }
 .chapters button {
   font: inherit;
   font-weight: 700;
-  font-size: .95rem;
+  font-size: .875rem;
   color: var(--muted);
   background: var(--surface);
   border: 2px solid var(--line);
@@ -467,6 +500,94 @@ kbd.btn-ps.btn-square, kbd.btn-ps.btn-cross, kbd.btn-ps.btn-circle, kbd.btn-ps.b
   text-decoration: underline;
   cursor: pointer;
 }
+
+/* Voortgangsoverzicht */
+.ov-group { padding: .5rem 0 1.25rem; border-bottom: 1px solid var(--line); }
+.ov-group:last-child { border-bottom: 0; }
+.ov-title {
+  font-stretch: 75%;
+  font-weight: 800;
+  font-size: 1.45rem;
+  margin: .75rem 0 .6rem;
+}
+.ov-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .35rem .75rem;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--purple);
+  border-radius: 12px;
+  padding: .7rem .9rem;
+  margin: 0 0 .5rem;
+  cursor: pointer;
+}
+.ov-row:hover { border-color: var(--magenta); }
+.ov-row.complete { border-left-color: var(--yellow); }
+.ov-name { font-weight: 700; }
+.ov-count { font-stretch: 75%; font-weight: 800; color: var(--muted); }
+.ov-row.complete .ov-count { color: var(--yellow); text-shadow: 0 0 10px var(--glow-yellow); }
+.ov-bar {
+  grid-column: 1 / -1;
+  position: relative;
+  height: 8px;
+  background: var(--line);
+  border-radius: 99px;
+  overflow: visible;
+}
+.ov-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--sunset);
+  box-shadow: 0 0 8px var(--glow-pink);
+}
+.ov-target {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  background: var(--yellow);
+  box-shadow: 0 0 6px var(--glow-yellow);
+}
+.ov-goal {
+  display: grid;
+  gap: .35rem;
+  margin: -.2rem 0 .7rem;
+  padding: 0 .9rem .3rem 1.4rem;
+  font-size: .875rem;
+  color: var(--muted);
+}
+.ov-goal .ov-name { font-weight: 600; }
+.ov-goal.complete .ov-name { color: var(--yellow); }
+.ov-note { color: var(--muted); font-size: .875rem; margin: .25rem 0 0; }
+
+.backup .bk-text { margin: 0 0 .6rem; color: var(--muted); }
+.bk-last { margin: 0 0 .9rem; font-weight: 700; }
+.bk-last.warn { color: var(--orange); }
+.bk-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.bk-btn {
+  font: inherit;
+  font-weight: 800;
+  color: var(--on-accent);
+  background: linear-gradient(90deg, var(--pink), var(--orange));
+  border: 0;
+  border-radius: 999px;
+  padding: .55rem 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 0 14px var(--glow-pink);
+}
+.bk-btn.ghost {
+  color: var(--ink);
+  background: transparent;
+  border: 2px solid var(--magenta);
+  box-shadow: 0 0 10px var(--glow-magenta);
+}
+.bk-btn:focus-visible, .ov-row:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+.bk-hint { color: var(--muted); font-size: .85rem; margin: .7rem 0 0; }
 
 @media (min-width: 40rem) {
   .toolbar-inner { flex-direction: row; align-items: center; }

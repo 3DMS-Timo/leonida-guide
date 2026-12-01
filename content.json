@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "links": [
     {
       "label": "Interactieve kaart met alles (MapGenie)",
@@ -289,7 +289,8 @@
           ]
         }
       ],
-      "number": 1
+      "number": 1,
+      "group": "hoofdstukken"
     },
     {
       "id": "h2",
@@ -600,33 +601,33 @@
             },
             {
               "id": "dark-knight-drifter",
-              "title": "Dark Knight Drifter",
-              "text": "Dubbelloops jachtgeweer, $2.400, alleen te koop bij Gellhorn Outfitters."
+              "title": "Darknite Drifter",
+              "text": "Dubbelloops jachtgeweer, $2.420, te koop bij de wapenwinkel Shrewsbury Drifter aan de noordwestrand van Port Gellhorn (in de video: Gellhorn Outfitters)."
             },
             {
               "id": "la-cascara",
               "title": "La Cascara Motel",
-              "text": "Klim via het puin aan de zuidkant naar boven. Kluiscode 6969. In de kamer ernaast ligt een legendarische SMG met demper. Neem daarna de Firebug Dominator mee."
+              "text": "Klim via het puin aan de zuidkant naar boven. Kluiscode 6969. In de kamer ernaast ligt de legendarische Scrapper VF5C (SMG met demper). Neem daarna de Firebug Dominator mee."
             },
             {
               "id": "magazijn-smg",
               "title": "Magazijn (gang-hideout)",
-              "text": "Zware SMG in de kluis. Achteraan staat de Truth and Justice Caracara."
+              "text": "Kolt & Associates Vatra (zware SMG) in de kluis. Achteraan staat de Truth and Justice Caracara."
             },
             {
               "id": "kingpin",
               "title": "Kingpin Bowling",
-              "text": "Legendarisch jachtgeweer op de pooltafel, duur horloge op de salontafel, kluiscode 0300. Het notitieblok naast de kluis geeft info over Brooks Boatworks."
+              "text": "Gutterball Moreland 850 op de pooltafel, duur horloge op de salontafel, kluiscode 0300. Het notitieblok naast de kluis geeft info over Brooks Boatworks."
             },
             {
               "id": "brooks",
               "title": "Brooks Boatworks",
-              "text": "Zwaar bewaakt: werk rustig en met demper. Legendarisch aanvalsgeweer in het kleine gebouw in het noordoosten, kluiscode 6823 op de tweede verdieping ($5.300 tot $7.900)."
+              "text": "Zwaar bewaakt: werk rustig en met demper. Clunker 556 (aanvalsgeweer) in het kleine gebouw in het noordoosten, kluiscode 6823 op de tweede verdieping ($5.300 tot $7.900)."
             },
             {
               "id": "zwevende-bank",
               "title": "Zwevende bank bij Dunk",
-              "text": "Tegenover Dunks trailer. Schiet het touw kapot en ga op de bank zitten voor een legendarisch wapen."
+              "text": "Tegenover Dunks trailer. Schiet het touw kapot en ga op de bank zitten voor de Couch Potato Mustang .357 (revolver)."
             },
             {
               "id": "munitiekist-dunk",
@@ -698,16 +699,6 @@
           "info": true,
           "items": [
             {
-              "id": "wapens-sterven",
-              "title": "Wapens bij sterven",
-              "text": "Een bron zegt dat alleen gekochte wapens permanent zijn, een andere dat gevonden legendarische wapens ook blijven."
-            },
-            {
-              "id": "drifter-2100",
-              "title": "Een tweede Drifter?",
-              "text": "Een video noemt een Drifter voor $2.100 in een andere wapenwinkel. Mogelijk een ander wapen dan de Dark Knight Drifter."
-            },
-            {
               "id": "code-kingpin",
               "title": "Kluiscode Kingpin",
               "text": "0300 is gelezen uit een transcript. Bevestig in het spel."
@@ -715,12 +706,13 @@
             {
               "id": "namen",
               "title": "Namen",
-              "text": "Wapen- en plaatsnamen komen uit automatische transcripten en kunnen verkeerd gespeld zijn."
+              "text": "Plaatsnamen komen uit automatische transcripten en kunnen verkeerd gespeld zijn. De wapennamen zijn gecontroleerd."
             }
           ]
         }
       ],
-      "number": 2
+      "number": 2,
+      "group": "hoofdstukken"
     },
     {
       "id": "h3",
@@ -924,7 +916,8 @@
           ]
         }
       ],
-      "number": 3
+      "number": 3,
+      "group": "hoofdstukken"
     },
     {
       "id": "h4",
@@ -1028,7 +1021,8 @@
             }
           ]
         }
-      ]
+      ],
+      "group": "hoofdstukken"
     },
     {
       "id": "h5",
@@ -1097,7 +1091,8 @@
             }
           ]
         }
-      ]
+      ],
+      "group": "hoofdstukken"
     },
     {
       "id": "verzamel",
@@ -1311,7 +1306,8 @@
             }
           ]
         }
-      ]
+      ],
+      "group": "verzamelen"
     },
     {
       "id": "voertuigen",
@@ -2962,6 +2958,1869 @@
             }
           ]
         }
+      ],
+      "group": "verzamelen",
+      "goals": [
+        {
+          "label": "Gescand voor 100%",
+          "target": 200,
+          "sections": [
+            "land-coupes",
+            "land-muscle",
+            "land-offroad",
+            "land-pickups",
+            "land-sedans",
+            "land-sport",
+            "land-super",
+            "land-suvs",
+            "land-vans",
+            "land-tweewielers",
+            "land-werk",
+            "land-dienst",
+            "water",
+            "lucht"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wapens",
+      "kind": "rubric",
+      "group": "verzamelen",
+      "title": "Unieke wapens",
+      "subtitle": "Alle legendarische wapens: waar je ze vindt en wat ze kosten",
+      "sections": [
+        {
+          "id": "over",
+          "title": "Zo werkt het",
+          "info": true,
+          "items": [
+            {
+              "id": "uw-uitleg",
+              "title": "Gouden namen",
+              "text": "Er zijn 126 unieke wapens. Je herkent ze aan hun gele naam. Elk heeft vaste hulpstukken en is sterker dan de gewone versie."
+            },
+            {
+              "id": "uw-permanent",
+              "title": "Je verliest ze nooit",
+              "text": "Een uniek wapen dat je opraapt, blijft voorgoed van jou: ook na sterven of een arrestatie. Je haalt het terug uit elke wapenkast, en Jason en Lucia delen het."
+            },
+            {
+              "id": "uw-namen",
+              "title": "Namen",
+              "text": "Bronnen schrijven sommige pistolen als ‘1922’ en andere als ‘1992’. Kijk in het spel naar de juiste naam."
+            }
+          ]
+        },
+        {
+          "id": "aanval",
+          "title": "Aanvalsgeweren",
+          "items": [
+            {
+              "id": "w-clunker-556",
+              "title": "Clunker 556",
+              "text": "Brooks Boatworks (illegale operatie), Port Gellhorn · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-kolt-associates-556",
+              "title": "Kolt & Associates 556",
+              "text": "Stash House (illegale operatie), Port Gellhorn · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-cockroach-xtreme-556",
+              "title": "Cockroach Xtreme 556",
+              "text": "Garage met één deur bij de Sunrise Motel, Tequesta, achter een stapel wc-rollen · Gratis"
+            },
+            {
+              "id": "w-cold-war-556",
+              "title": "Cold War 556",
+              "text": "Ondergrondse bunker in Big Pine, North Mariana County (code 085355) · Gratis"
+            },
+            {
+              "id": "w-grx-556",
+              "title": "GRX 556",
+              "text": "Leonida Carrier Warehouse (illegale operatie), Balsero · Gratis"
+            },
+            {
+              "id": "w-kingpin-heathen",
+              "title": "Kingpin Heathen",
+              "text": "Vespucci Mansion (illegale operatie), Vespucci Island · Gratis"
+            },
+            {
+              "id": "w-la-polilla-negra-vf-g1",
+              "title": "La Polilla Negra VF-G1",
+              "text": "Watson Bay Safehouse (illegale operatie) · Gratis"
+            },
+            {
+              "id": "w-la-polilla-negra-kz-59",
+              "title": "La Polilla Negra KZ-59",
+              "text": "Palmer Fishing Warehouse (illegale operatie), Watson Bay. Zwaar gevecht · Gratis"
+            },
+            {
+              "id": "w-drug-mule-kz-59",
+              "title": "Drug Mule KZ-59",
+              "text": "Onder water bij een gezonken speedboot, noordkust van Riquezas Keys · Gratis"
+            },
+            {
+              "id": "w-san4san-kz-59",
+              "title": "San4San KZ-59",
+              "text": "Janjak’s Garage (illegale operatie), La Perle · Gratis"
+            },
+            {
+              "id": "w-guardia-brothers-fra",
+              "title": "Guardia Brothers FRA",
+              "text": "Casa Guardia (illegale operatie), bij Little Cuba · Gratis"
+            },
+            {
+              "id": "w-star-spangled-556",
+              "title": "Star Spangled 556",
+              "text": "Phil’s Ammu-Nation, Southside · $3.050"
+            },
+            {
+              "id": "w-vice-city-heathen",
+              "title": "Vice City Heathen",
+              "text": "Prestige Firearms, ten noorden van Ocean Beach · $5.150"
+            },
+            {
+              "id": "w-little-cuba-hind",
+              "title": "Little Cuba Hind",
+              "text": "Martez Empeños, Little Cuba · $3.570"
+            },
+            {
+              "id": "w-nightmare-kz-59",
+              "title": "Nightmare KZ-59",
+              "text": "Te koop, winkel nog onbekend · $2.630"
+            }
+          ]
+        },
+        {
+          "id": "smg",
+          "title": "SMG’s",
+          "items": [
+            {
+              "id": "w-scrapper-vf5c",
+              "title": "Scrapper VF5C",
+              "text": "Bovenverdieping van La Cascara Motel, Port Gellhorn · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-kolt-associates-vatra",
+              "title": "Kolt & Associates Vatra",
+              "text": "Stash House / June Warehouse (illegale operatie), Port Gellhorn · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-chromium-w-10",
+              "title": "Chromium W-10",
+              "text": "La Perle Trap House (illegale operatie), koffer in de achterkamer · Gratis"
+            },
+            {
+              "id": "w-little-friend-w-10",
+              "title": "Little Friend W-10",
+              "text": "Tweede verdieping van de Sunlite Motel, Shore Drive, Ocean Beach · Gratis"
+            },
+            {
+              "id": "w-marabunta-grande-type-9",
+              "title": "Marabunta Grande Type 9",
+              "text": "Nova Auto Junkyard / wietkwekerij (illegale operatie), East Lummox County · Gratis"
+            },
+            {
+              "id": "w-conspiracist-type-9",
+              "title": "Conspiracist Type 9",
+              "text": "Wapenkamer onder de trailer met schotelantenne, trailerpark in Balsero. Luik achteraan · Gratis"
+            },
+            {
+              "id": "w-eris-fresh-dsg",
+              "title": "Eris Fresh DSG",
+              "text": "Illegal Goods Store (illegale operatie), noord-Southside · Gratis"
+            },
+            {
+              "id": "w-chronic-vatra",
+              "title": "Chronic Vatra",
+              "text": "Industriële wietkwekerij (illegale operatie), North Mariana County · Gratis"
+            },
+            {
+              "id": "w-double-cross-vatra",
+              "title": "Double Cross Vatra",
+              "text": "Zeebodem onder een bootwrak, ten westen van Bobcat Key · Gratis"
+            },
+            {
+              "id": "w-crabshack-vf5",
+              "title": "Crabshack VF5",
+              "text": "Boothut bij het verlaten onderzoeksstation in Pelican Valley. Stroom aan, wachtwoord CLEAVES, kluiscode 0212 · Gratis"
+            },
+            {
+              "id": "w-guardia-brothers-vf5",
+              "title": "Guardia Brothers VF5",
+              "text": "Casa Guardia bij Little Cuba of Saber Shipping Facility (bronnen verschillen) · Gratis"
+            },
+            {
+              "id": "w-moneymaker-w-10",
+              "title": "Moneymaker W-10",
+              "text": "Tequesta Guns & Ammo · $1.557"
+            },
+            {
+              "id": "w-neon-sunset-type-9",
+              "title": "Neon Sunset Type 9",
+              "text": "Vice City Firearms, Salton · $2.310"
+            },
+            {
+              "id": "w-spangled-vatra",
+              "title": "Spangled Vatra",
+              "text": "Jackson Firearms, zuidoost-Balsero · $2.520"
+            },
+            {
+              "id": "w-dazzler-dw-9",
+              "title": "Dazzler DW-9",
+              "text": "Iron & Oak, Stockyard · $3.680"
+            }
+          ]
+        },
+        {
+          "id": "lmg",
+          "title": "Machinegeweren",
+          "items": [
+            {
+              "id": "w-mercenary-lmg-6",
+              "title": "Mercenary LMG 6",
+              "text": "Scoop-container in de vrachtzone van Port Vice City · Gratis"
+            },
+            {
+              "id": "w-francisco-s-lmg-6",
+              "title": "Francisco’s LMG 6",
+              "text": "VCIA Takedown: raap het op in het laatste vuurgevecht, voor je in het busje stapt · Missie",
+              "chapter": 4,
+              "missable": true
+            }
+          ]
+        },
+        {
+          "id": "shotgun",
+          "title": "Jachtgeweren",
+          "items": [
+            {
+              "id": "w-gutterball-moreland-850",
+              "title": "Gutterball Moreland 850",
+              "text": "Kingpin Bowling, pooltafel in de noordwesthoek, Port Gellhorn · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-hellspawn-comshot-12",
+              "title": "Hellspawn Comshot 12",
+              "text": "Beloning van Circles of Hell, noorden van Port Gellhorn · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-cpd-moreland-850",
+              "title": "CPD Moreland 850",
+              "text": "Capri Cops: rechts in de kofferbak van de politieauto · Missie",
+              "chapter": 2,
+              "missable": true
+            },
+            {
+              "id": "w-basher-gorse-425",
+              "title": "Basher Gorse 425",
+              "text": "Pawn & Gun, ten oosten van Cocaine Flamingo, Port Gellhorn · Te koop",
+              "chapter": 2
+            },
+            {
+              "id": "w-darknite-drifter",
+              "title": "Darknite Drifter",
+              "text": "Wapenwinkel Shrewsbury Drifter, noordwestrand van Port Gellhorn · $2.420",
+              "chapter": 2
+            },
+            {
+              "id": "w-san4san-gorse-425",
+              "title": "San4San Gorse 425",
+              "text": "Safe Parlor Apartments (illegale operatie), ten zuidwesten van Rockridge · Gratis"
+            },
+            {
+              "id": "w-smuggler-gorse-425",
+              "title": "Smuggler Gorse 425",
+              "text": "Smokkelboot op het strand van het noordelijkste eiland van Permit Keys · Gratis"
+            },
+            {
+              "id": "w-dirty-drifter",
+              "title": "Dirty Drifter",
+              "text": "Kofferbak van een blauwe auto in een modderstroom, Bonanza · Gratis"
+            },
+            {
+              "id": "w-final-chapter-shortstraw",
+              "title": "Final Chapter Shortstraw",
+              "text": "Hog Stars Garage (illegale operatie), Ambrosia. Via de ladder naar het dak en door het luik · Gratis"
+            },
+            {
+              "id": "w-throttler-verro",
+              "title": "Throttler Verro",
+              "text": "Farm Fix-methlab (illegale operatie), Belville. Over vrachtwagens en kisten naar het dak, door het dakraam · Gratis"
+            },
+            {
+              "id": "w-hostile-super400",
+              "title": "Hostile Super400",
+              "text": "Mill Station-radarbasis (illegale operatie), Grassrivers · Gratis"
+            },
+            {
+              "id": "w-final-chapter-kvga-12",
+              "title": "Final Chapter KVGA-12",
+              "text": "Irons Building Supply (illegale operatie), Ambrosia, bij Lake Leonida · Gratis"
+            },
+            {
+              "id": "w-unpacked-comshot-12",
+              "title": "Unpacked Comshot 12",
+              "text": "Huis aan de noordwestkust van Key Lento, badkamer boven, achter de deur · Gratis"
+            },
+            {
+              "id": "w-watcher-pro-moreland-850",
+              "title": "Watcher Pro Moreland 850",
+              "text": "Tactical Outlet Guns, west-Belville · $1.470"
+            },
+            {
+              "id": "w-backdoor-hobo",
+              "title": "Backdoor Hobo",
+              "text": "Zenon’s Pawn Shop, La Perle · $2.502"
+            },
+            {
+              "id": "w-woodhatch-longshot",
+              "title": "Woodhatch Longshot",
+              "text": "Woodhatch, Capri · $2.990"
+            },
+            {
+              "id": "w-nitepower-az1200",
+              "title": "Nitepower AZ1200",
+              "text": "Black Eagle, Griffin Shooting Range, Balsero · $4.830"
+            },
+            {
+              "id": "w-bruiser-super400",
+              "title": "Bruiser Super400",
+              "text": "Vice City Gun & Pawn, Rockridge · $5.930"
+            }
+          ]
+        },
+        {
+          "id": "geweren",
+          "title": "Tactische en kleinkalibergeweren",
+          "items": [
+            {
+              "id": "w-black-eagle-import-m306-tmr",
+              "title": "Black Eagle Import M306 TMR",
+              "text": "Magazijn naast Black Eagle, Balsero. Verplaats de kisten met de vorkheftruck. Alleen Lucia · Gratis"
+            },
+            {
+              "id": "w-kingfishers-w-22",
+              "title": "Kingfishers W-22",
+              "text": "Fishing Shacks (illegale operatie), Wetman Bay: verlichte hut aan het water · Gratis"
+            },
+            {
+              "id": "w-redneck-w-22",
+              "title": "Redneck W-22",
+              "text": "Verlaten gele treinwagon, noordoever van de rivier in Moreau · Gratis"
+            },
+            {
+              "id": "w-mossy-mediator",
+              "title": "Mossy Mediator",
+              "text": "Barrage Gun Supply, Southwind · $1.890"
+            }
+          ]
+        },
+        {
+          "id": "sniper",
+          "title": "Sluipschuttersgeweren",
+          "items": [
+            {
+              "id": "w-killtelligence-sm-69",
+              "title": "Killtelligence SM-69",
+              "text": "Van Bret Vogel bij de start van de jachtmissies, als Jason · Missie",
+              "chapter": 2
+            },
+            {
+              "id": "w-island-poacher-ff-50",
+              "title": "Island Poacher FF-50",
+              "text": "Manhunt: neem het van de jager voor je via het boothuis vlucht · Missie",
+              "chapter": 2,
+              "missable": true
+            },
+            {
+              "id": "w-kingfishers-laird-350",
+              "title": "Kingfishers Laird 350",
+              "text": "Manatee Motel (illegale operatie), Gullet Marsh: kamer met de open deur naast de tijger · Gratis"
+            },
+            {
+              "id": "w-twin-s-laird-350",
+              "title": "Twin’s Laird 350",
+              "text": "Onder een jachtplatform ten oosten van Kalaga Reservoir · Gratis"
+            },
+            {
+              "id": "w-cruel-huntsman-s-sm-69",
+              "title": "Cruel Huntsman’s SM-69",
+              "text": "Vlonder van de jagershut in het moeras van Pelican Valley · Gratis"
+            },
+            {
+              "id": "w-fib-sm-69",
+              "title": "FIB SM-69",
+              "text": "Dak van een wolkenkrabber ten noorden van Vice Beach · Gratis"
+            },
+            {
+              "id": "w-iaa-sms-01",
+              "title": "IAA SMS-01",
+              "text": "Dak van Aichi Condominiums, Northside Avenue, Washington Beach · Gratis"
+            },
+            {
+              "id": "w-internal-affairs-ff-sr",
+              "title": "Internal Affairs FF-SR",
+              "text": "Dak van een wolkenkrabber bij het helikopterplatform, ten noorden van Vice Beach · Gratis"
+            },
+            {
+              "id": "w-hunter-s-laird-350",
+              "title": "Hunter’s Laird 350",
+              "text": "Bij twee jagers in de buurt van Hamlet (bronnen verschillen) · Gratis"
+            },
+            {
+              "id": "w-gun-nut-sms-01",
+              "title": "Gun Nut SMS-01",
+              "text": "Gun Nut-huis: op het strand van de Leonida Keys of ten zuiden van het ruimteschiphuis in Ambrosia (bronnen verschillen) · Gratis"
+            },
+            {
+              "id": "w-fincredible-laird-350",
+              "title": "Fincredible Laird 350",
+              "text": "Guns Aplenty!, Watson Bay · $2.000"
+            },
+            {
+              "id": "w-firebreak-sm-69",
+              "title": "Firebreak SM-69",
+              "text": "R. Willis Jr. Supplies, ten noordwesten van Kalaga Reservoir · $3.890"
+            }
+          ]
+        },
+        {
+          "id": "pistool",
+          "title": "Pistolen",
+          "items": [
+            {
+              "id": "w-monty-s-1992",
+              "title": "Monty’s 1992",
+              "text": "The Missing Link: van de vloer van de fotokamer in Sloppy Molly’s · Missie",
+              "chapter": 3,
+              "missable": true
+            },
+            {
+              "id": "w-gil-s-kalinga-50",
+              "title": "Gil’s Kalinga .50",
+              "text": "Safe Word: oefenkluis in Rauls compound · Missie",
+              "chapter": 3,
+              "missable": true
+            },
+            {
+              "id": "w-assassin-nipper-38",
+              "title": "Assassin Nipper .38",
+              "text": "Luik in een scheepswrak op de zuidoostpunt van Permit Keys · Gratis"
+            },
+            {
+              "id": "w-turnt-nipper-38",
+              "title": "Turnt Nipper .38",
+              "text": "Neergestorte paraglider in een boom bij Bobcat Bight. Schiet de touwen kapot · Gratis"
+            },
+            {
+              "id": "w-low-point-nipper-38",
+              "title": "Low Point Nipper .38",
+              "text": "Dak van de Payday Loan Store, Little Cuba. Alleen Lucia · Gratis"
+            },
+            {
+              "id": "w-zodiac-nipper-38",
+              "title": "Zodiac Nipper .38",
+              "text": "Ocean Beach Lab (illegale operatie), Vice Beach · Gratis"
+            },
+            {
+              "id": "w-quarter-mile-es9",
+              "title": "Quarter Mile ES9",
+              "text": "Chatfield Storage & Logistics (illegale operatie), Waxman Island · Gratis"
+            },
+            {
+              "id": "w-the-guardian-es18",
+              "title": "The Guardian ES18",
+              "text": "Saber Shipping Yard (illegale operatie), Little Cuba · Gratis"
+            },
+            {
+              "id": "w-ptt-youngin-k17",
+              "title": "PTT Youngin$ K17",
+              "text": "Kamar Devon Community Center (illegale operatie), Southside · Gratis"
+            },
+            {
+              "id": "w-san4san-k17",
+              "title": "San4San K17",
+              "text": "Sound4Sound Studio (illegale operatie), Stockyard · Gratis"
+            },
+            {
+              "id": "w-stoner-k17-mcd",
+              "title": "Stoner K17 MCD",
+              "text": "Nachtkastje in kamer 115 van de Big Day Motel, Ambrosia · Gratis"
+            },
+            {
+              "id": "w-the-patriarch-drx",
+              "title": "The Patriarch DRX",
+              "text": "In een gezonken auto ten zuidwesten van Kalaga Reservoir, bij een meteorietfragment · Gratis"
+            },
+            {
+              "id": "w-deadringer-1992",
+              "title": "Deadringer 1992",
+              "text": "Stacaravan aan de zuidoever van de Moreau River · Gratis"
+            },
+            {
+              "id": "w-money-bag-1992",
+              "title": "Money Bag 1992",
+              "text": "Zelfde stacaravan: sluit de deur en doorzoek het lichaam in de hoek · Gratis"
+            },
+            {
+              "id": "w-martha-s-1992",
+              "title": "Martha’s 1992",
+              "text": "In de open haard van een verlaten hut in Moreau · Gratis"
+            },
+            {
+              "id": "w-black-eagle-import-kalinga",
+              "title": "Black Eagle Import Kalinga",
+              "text": "Magazijn van Black Eagle, Balsero · Gratis"
+            },
+            {
+              "id": "w-convict-kalinga-50",
+              "title": "Convict Kalinga .50",
+              "text": "Ten noorden van Hoop 48, Kelly County, tegenover Boiled Peanuts · Gratis"
+            },
+            {
+              "id": "w-brainwasher-1992",
+              "title": "Brainwasher 1992",
+              "text": "Brainwashed: bij de tv in de IAA Black Site · Gratis"
+            },
+            {
+              "id": "w-russo-s-1922",
+              "title": "Russo’s 1922",
+              "text": "Presidentiële bunker op Sharktooth Island: deurcode 010317, kluiscode 2975 · Gratis"
+            },
+            {
+              "id": "w-president-russo-s-pistol",
+              "title": "President Russo’s Pistol",
+              "text": "Afgelegen strand ten noordoosten van Waning Sands (verhaalopdracht) · Missie"
+            },
+            {
+              "id": "w-sand-storm-es9",
+              "title": "Sand Storm ES9",
+              "text": "Big Shots, oost-Hamlet · $1.470"
+            },
+            {
+              "id": "w-the-silver-1992",
+              "title": "The Silver 1992",
+              "text": "Big Shots, oost-Hamlet · $2.210"
+            },
+            {
+              "id": "w-nite-raptor-k17",
+              "title": "Nite Raptor K17",
+              "text": "Black Eagle, Balsero · $2.050"
+            },
+            {
+              "id": "w-rogue-alpha-drx",
+              "title": "Rogue Alpha DRX",
+              "text": "Quickscope, Kensinger Tower, Downtown Vice City · $4.410"
+            },
+            {
+              "id": "w-mahi-nipper-38",
+              "title": "Mahi Nipper .38",
+              "text": "Te koop, winkel nog onbekend · $1.160"
+            }
+          ]
+        },
+        {
+          "id": "revolver",
+          "title": "Revolvers",
+          "items": [
+            {
+              "id": "w-donnie-s-h-l-38",
+              "title": "Donnie’s H&L .38",
+              "text": "Don Gone: kofferbak van Donnies auto, voor je hem vernietigt · Missie",
+              "chapter": 1,
+              "missable": true
+            },
+            {
+              "id": "w-couch-potato-mustang-357",
+              "title": "Couch Potato Mustang .357",
+              "text": "Zwevende bank bij een stacaravan aan Tanglewood Lane, Port Gellhorn. Schiet de touwen kapot · Gratis",
+              "chapter": 2
+            },
+            {
+              "id": "w-cargo-h-l-38",
+              "title": "Cargo H&L .38",
+              "text": "Scoop-container in de vrachtzone van Port Vice City · Gratis"
+            },
+            {
+              "id": "w-lyle-s-h-l-38",
+              "title": "Lyle’s H&L .38",
+              "text": "Kofferbak van een auto in een oude schuur langs de weg, Bonanza · Gratis"
+            },
+            {
+              "id": "w-ride-free-h-l-38",
+              "title": "Ride Free H&L .38",
+              "text": "Biker Hideout (illegale operatie), Leonard County · Gratis"
+            },
+            {
+              "id": "w-kingfishers-akulus",
+              "title": "Kingfishers Akulus",
+              "text": "Sunrise RV Park (illegale operatie), ten noorden van Cottonmouth Lake, Key Lento · Gratis"
+            },
+            {
+              "id": "w-swamp-bait-akulus",
+              "title": "Swamp Bait Akulus",
+              "text": "Vloer van een vervallen hut in het moeras ten zuidwesten van Hamlet · Gratis"
+            },
+            {
+              "id": "w-iron-oak-wcr-1",
+              "title": "Iron & Oak WCR-1",
+              "text": "Iron & Oak, Stockyard · $1.260"
+            },
+            {
+              "id": "w-jack-sheepe-h-l-38",
+              "title": "Jack Sheepe H&L .38",
+              "text": "Biff’s Gun Supply, Ambrosia · $2.260"
+            },
+            {
+              "id": "w-honky-tonk-mustang-357",
+              "title": "Honky Tonk Mustang .357",
+              "text": "Phil’s Ammu-Nation, Southside · $3.780"
+            }
+          ]
+        },
+        {
+          "id": "melee",
+          "title": "Slagwapens en messen",
+          "items": [
+            {
+              "id": "w-bae-luxe-s-bat",
+              "title": "Bae-Luxe’s Bat",
+              "text": "Beloning van Cooties · Missie",
+              "chapter": 3
+            },
+            {
+              "id": "w-brontasaurus-bat",
+              "title": "Brontasaurus Bat",
+              "text": "In de slagkooien van Dino Golf, Kelly County · Gratis"
+            },
+            {
+              "id": "w-shark-knife",
+              "title": "Shark Knife",
+              "text": "Bodem van een onderwaterkloof naast een haaienkooi, bij de Saint Attaway Islands · Gratis"
+            },
+            {
+              "id": "w-explorer-s-knife",
+              "title": "Explorer’s Knife",
+              "text": "Ondergrondse ruimte onder de Emerald River, via Selkie Hole · Gratis"
+            },
+            {
+              "id": "w-tallaloko-knife",
+              "title": "Tallaloko Knife",
+              "text": "Tweede verdieping van de Evergreen-hut, westkant van Lake Tallaloko · Gratis"
+            },
+            {
+              "id": "w-soldier-s-combat-knife",
+              "title": "Soldier’s Combat Knife",
+              "text": "In een verroeste gezonken tank aan de westkust tussen Bobcat Bight en Bobcat Key · Gratis"
+            },
+            {
+              "id": "w-donnie-s-knife",
+              "title": "Donnie’s Knife",
+              "text": "Grassrivers, ten zuidwesten van de jachtplek Big Pine · Gratis"
+            }
+          ]
+        },
+        {
+          "id": "edities",
+          "title": "Ultimate Edition",
+          "items": [
+            {
+              "id": "w-duval-signature-es9",
+              "title": "Duval Signature ES9",
+              "text": "Ultimate Edition · Editie"
+            },
+            {
+              "id": "w-hawk-little-morgan",
+              "title": "Hawk & Little Morgan",
+              "text": "Ultimate Edition (revolver) · Editie"
+            },
+            {
+              "id": "w-hawk-little-knife",
+              "title": "Hawk & Little Knife",
+              "text": "Ultimate Edition · Editie"
+            }
+          ]
+        },
+        {
+          "id": "onbekend",
+          "title": "Locatie nog onbekend",
+          "items": [
+            {
+              "id": "w-raul-s-cqb-556",
+              "title": "Raul’s CQB 556",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 3
+            },
+            {
+              "id": "w-raul-s-heist-556",
+              "title": "Raul’s Heist 556",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 3
+            },
+            {
+              "id": "w-raul-s-1922",
+              "title": "Raul’s 1922",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 3
+            },
+            {
+              "id": "w-pete-s-kz-59",
+              "title": "Pete’s KZ-59",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 4
+            },
+            {
+              "id": "w-bae-luxe-s-w-10",
+              "title": "Bae-Luxe’s W-10",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 3
+            },
+            {
+              "id": "w-dwnply-s-k17",
+              "title": "DWNPLY’s K17",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 3
+            },
+            {
+              "id": "w-brian-s-1992",
+              "title": "Brian’s 1992",
+              "text": "Nog niet gevonden · Onbekend",
+              "chapter": 1
+            },
+            {
+              "id": "w-roxy-s-w-10",
+              "title": "Roxy’s W-10",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-tyrone-s-w-10",
+              "title": "Tyrone’s W-10",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-furry-dw-9",
+              "title": "Furry DW-9",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-midlife-crisis-vf5",
+              "title": "Midlife Crisis VF5",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-marabunta-grande-hobo",
+              "title": "Marabunta Grande Hobo",
+              "text": "Mogelijk in een industriegebouw ten zuiden van Hamlet · Onbekend"
+            },
+            {
+              "id": "w-copperheads-w-14",
+              "title": "Copperheads W-14",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-mister-mangrove-laird-350",
+              "title": "Mister Mangrove Laird 350",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-caminos-signature-k17",
+              "title": "Caminos Signature K17",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-ej-s-k17",
+              "title": "EJ’s K17",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-dumpster-k17-mcd",
+              "title": "Dumpster K17 MCD",
+              "text": "Nog niet gevonden · Onbekend"
+            },
+            {
+              "id": "w-cursed-knife",
+              "title": "Cursed Knife",
+              "text": "Nog niet gevonden · Onbekend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dieren",
+      "kind": "rubric",
+      "group": "verzamelen",
+      "title": "Dieren",
+      "subtitle": "Het dierenlogboek: 255 dieren, waarvan je er 100 nodig hebt voor 100%",
+      "goals": [
+        {
+          "label": "Bestudeerd voor 100%",
+          "target": 100,
+          "sections": [
+            "jagen",
+            "vissen",
+            "zoogdieren",
+            "katten-honden",
+            "reptielen",
+            "vogels",
+            "waterdieren",
+            "overig"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "over",
+          "title": "Zo werkt het",
+          "info": true,
+          "items": [
+            {
+              "id": "dr-bestuderen",
+              "title": "Dieren bestuderen",
+              "text": "Kies de verrekijker in je loadout (hou {L1}), zoom in tot ‘Study’ verschijnt en hou {R1} ingedrukt. Je hoeft niet te jagen. Vissen moet je wel vangen."
+            },
+            {
+              "id": "dr-logboek",
+              "title": "Het logboek",
+              "text": "Je vindt alles onder Progress › Animals, in acht tabbladen. Elk ras van hond en kat telt apart. Voor 100% heb je er 100 van de 255 nodig."
+            },
+            {
+              "id": "dr-zeldzaam",
+              "title": "Zeldzame varianten",
+              "text": "Albino-, goud-, zwart- en zilverkleurige varianten tellen als aparte dieren. De ‘Unique’-dieren zijn legendarische exemplaren op vaste plekken en brengen bij Bret het meest op."
+            },
+            {
+              "id": "dr-overig",
+              "title": "Tabblad ‘Overig’",
+              "text": "Dit tabblad telt 23 dieren, maar er zijn er pas tien bekend. De rest vul ik aan zodra ze gevonden zijn."
+            }
+          ]
+        },
+        {
+          "id": "jagen",
+          "title": "Jagen (61)",
+          "items": [
+            {
+              "id": "d-albino-american-alligator",
+              "title": "Albino American Alligator"
+            },
+            {
+              "id": "d-american-alligator",
+              "title": "American Alligator"
+            },
+            {
+              "id": "d-albino-spectacled-caiman",
+              "title": "Albino Spectacled Caiman"
+            },
+            {
+              "id": "d-american-black-bear",
+              "title": "American Black Bear"
+            },
+            {
+              "id": "d-american-crocodile",
+              "title": "American Crocodile"
+            },
+            {
+              "id": "d-american-red-fox",
+              "title": "American Red Fox"
+            },
+            {
+              "id": "d-black-fox",
+              "title": "Black Fox"
+            },
+            {
+              "id": "d-blue-axanthic-iguana",
+              "title": "Blue Axanthic Iguana"
+            },
+            {
+              "id": "d-box-turtle",
+              "title": "Box Turtle"
+            },
+            {
+              "id": "d-canada-goose",
+              "title": "Canada Goose"
+            },
+            {
+              "id": "d-cane-toad",
+              "title": "Cane Toad"
+            },
+            {
+              "id": "d-corn-snake",
+              "title": "Corn Snake"
+            },
+            {
+              "id": "d-eastern-coral-snake",
+              "title": "Eastern Coral Snake"
+            },
+            {
+              "id": "d-eastern-cottontail-rabbit",
+              "title": "Eastern Cottontail Rabbit"
+            },
+            {
+              "id": "d-eastern-diamondback-rattlesnake",
+              "title": "Eastern Diamondback Rattlesnake"
+            },
+            {
+              "id": "d-eastern-gray-squirrel",
+              "title": "Eastern Gray Squirrel"
+            },
+            {
+              "id": "d-eastern-spotted-skunk",
+              "title": "Eastern Spotted Skunk"
+            },
+            {
+              "id": "d-gloriana-opossum",
+              "title": "Gloriana Opossum"
+            },
+            {
+              "id": "d-golden-fox",
+              "title": "Golden Fox"
+            },
+            {
+              "id": "d-gray-fox",
+              "title": "Gray Fox"
+            },
+            {
+              "id": "d-green-iguana",
+              "title": "Green Iguana"
+            },
+            {
+              "id": "d-gulf-coast-box-turtle",
+              "title": "Gulf Coast Box Turtle"
+            },
+            {
+              "id": "d-leonida-black-bobcat",
+              "title": "Leonida Black Bobcat"
+            },
+            {
+              "id": "d-leonida-bobcat",
+              "title": "Leonida Bobcat"
+            },
+            {
+              "id": "d-leonida-black-panther",
+              "title": "Leonida Black Panther"
+            },
+            {
+              "id": "d-leonida-cottonmouth-snake",
+              "title": "Leonida Cottonmouth Snake"
+            },
+            {
+              "id": "d-leonida-kingsnake",
+              "title": "Leonida Kingsnake"
+            },
+            {
+              "id": "d-leonida-panther",
+              "title": "Leonida Panther"
+            },
+            {
+              "id": "d-leonida-wild-hen-and-tom",
+              "title": "Leonida Wild Hen and Tom"
+            },
+            {
+              "id": "d-leonida-wild-white-tom",
+              "title": "Leonida Wild White Tom"
+            },
+            {
+              "id": "d-marsh-rabbit",
+              "title": "Marsh Rabbit"
+            },
+            {
+              "id": "d-mosaic-mottled-duck",
+              "title": "Mosaic Mottled Duck"
+            },
+            {
+              "id": "d-mottled-duck",
+              "title": "Mottled Duck"
+            },
+            {
+              "id": "d-nile-monitor",
+              "title": "Nile Monitor"
+            },
+            {
+              "id": "d-nine-banded-armadillo",
+              "title": "Nine-Banded Armadillo"
+            },
+            {
+              "id": "d-north-american-river-otter",
+              "title": "North American River Otter"
+            },
+            {
+              "id": "d-northern-albino-raccoon",
+              "title": "Northern Albino Raccoon"
+            },
+            {
+              "id": "d-northern-black-coyote",
+              "title": "Northern Black Coyote"
+            },
+            {
+              "id": "d-northern-coyote",
+              "title": "Northern Coyote"
+            },
+            {
+              "id": "d-northern-raccoon",
+              "title": "Northern Raccoon"
+            },
+            {
+              "id": "d-northern-silver-coyote",
+              "title": "Northern Silver Coyote"
+            },
+            {
+              "id": "d-nutria",
+              "title": "Nutria"
+            },
+            {
+              "id": "d-piebald-whitetail-buck",
+              "title": "Piebald Whitetail Buck"
+            },
+            {
+              "id": "d-round-tailed-muskrat",
+              "title": "Round-Tailed Muskrat"
+            },
+            {
+              "id": "d-snapping-turtle",
+              "title": "Snapping Turtle"
+            },
+            {
+              "id": "d-softshell-turtle",
+              "title": "Softshell Turtle"
+            },
+            {
+              "id": "d-soot-spotted-cottontail-rabbit",
+              "title": "Soot-Spotted Cottontail Rabbit"
+            },
+            {
+              "id": "d-spectacled-caiman",
+              "title": "Spectacled Caiman"
+            },
+            {
+              "id": "d-spotted-wild-boar",
+              "title": "Spotted Wild Boar"
+            },
+            {
+              "id": "d-super-red-iguana",
+              "title": "Super Red Iguana"
+            },
+            {
+              "id": "d-north-american-white-river-otter",
+              "title": "North American White River Otter"
+            },
+            {
+              "id": "d-whitetail-deer",
+              "title": "Whitetail Deer"
+            },
+            {
+              "id": "d-wild-boar",
+              "title": "Wild Boar"
+            },
+            {
+              "id": "d-unique-swamp-alligator",
+              "title": "Unique Swamp Alligator"
+            },
+            {
+              "id": "d-unique-black-bear",
+              "title": "Unique Black Bear"
+            },
+            {
+              "id": "d-unique-wild-boar",
+              "title": "Unique Wild Boar"
+            },
+            {
+              "id": "d-unique-coyote",
+              "title": "Unique Coyote"
+            },
+            {
+              "id": "d-unique-crocodile",
+              "title": "Unique Crocodile"
+            },
+            {
+              "id": "d-unique-buck",
+              "title": "Unique Buck"
+            },
+            {
+              "id": "d-unique-white-fox",
+              "title": "Unique White Fox"
+            },
+            {
+              "id": "d-unique-panther",
+              "title": "Unique Panther"
+            }
+          ]
+        },
+        {
+          "id": "vissen",
+          "title": "Vissen (35)",
+          "items": [
+            {
+              "id": "d-american-eel",
+              "title": "American Eel"
+            },
+            {
+              "id": "d-atlantic-spadefish",
+              "title": "Atlantic Spadefish"
+            },
+            {
+              "id": "d-atlantic-spanish-mackerel",
+              "title": "Atlantic Spanish Mackerel"
+            },
+            {
+              "id": "d-atlantic-tarpon",
+              "title": "Atlantic Tarpon"
+            },
+            {
+              "id": "d-atlantic-thread-herring",
+              "title": "Atlantic Thread Herring"
+            },
+            {
+              "id": "d-black-drum",
+              "title": "Black Drum"
+            },
+            {
+              "id": "d-black-grouper",
+              "title": "Black Grouper"
+            },
+            {
+              "id": "d-bluegill",
+              "title": "Bluegill"
+            },
+            {
+              "id": "d-bluestriped-grunt",
+              "title": "Bluestriped Grunt"
+            },
+            {
+              "id": "d-candy-fish",
+              "title": "Candy Fish"
+            },
+            {
+              "id": "d-channel-catfish",
+              "title": "Channel Catfish"
+            },
+            {
+              "id": "d-cobia",
+              "title": "Cobia"
+            },
+            {
+              "id": "d-common-snook",
+              "title": "Common Snook"
+            },
+            {
+              "id": "d-great-barracuda",
+              "title": "Great Barracuda"
+            },
+            {
+              "id": "d-greater-amberjack",
+              "title": "Greater Amberjack"
+            },
+            {
+              "id": "d-green-moray-eel",
+              "title": "Green Moray Eel"
+            },
+            {
+              "id": "d-hogfish",
+              "title": "Hogfish"
+            },
+            {
+              "id": "d-lake-chubsucker",
+              "title": "Lake Chubsucker"
+            },
+            {
+              "id": "d-largemouth-bass",
+              "title": "Largemouth Bass"
+            },
+            {
+              "id": "d-leonida-gar",
+              "title": "Leonida Gar"
+            },
+            {
+              "id": "d-littlehead-porgy",
+              "title": "Littlehead Porgy"
+            },
+            {
+              "id": "d-mahi-mahi",
+              "title": "Mahi-Mahi"
+            },
+            {
+              "id": "d-northern-red-snapper",
+              "title": "Northern Red Snapper"
+            },
+            {
+              "id": "d-permit",
+              "title": "Permit"
+            },
+            {
+              "id": "d-red-lionfish",
+              "title": "Red Lionfish"
+            },
+            {
+              "id": "d-redbreast-sunfish",
+              "title": "Redbreast Sunfish"
+            },
+            {
+              "id": "d-redfin-pickerel",
+              "title": "Redfin Pickerel"
+            },
+            {
+              "id": "d-rock-sea-bass",
+              "title": "Rock Sea Bass"
+            },
+            {
+              "id": "d-salt-fish",
+              "title": "Salt Fish"
+            },
+            {
+              "id": "d-spotted-moray-eel",
+              "title": "Spotted Moray Eel"
+            },
+            {
+              "id": "d-stoplight-parrotfish",
+              "title": "Stoplight Parrotfish"
+            },
+            {
+              "id": "d-striped-bass",
+              "title": "Striped Bass"
+            },
+            {
+              "id": "d-tiger-grouper",
+              "title": "Tiger Grouper"
+            },
+            {
+              "id": "d-yellowfin-tuna",
+              "title": "Yellowfin Tuna"
+            },
+            {
+              "id": "d-yellowtail-snapper",
+              "title": "Yellowtail Snapper"
+            }
+          ]
+        },
+        {
+          "id": "zoogdieren",
+          "title": "Zoogdieren (18)",
+          "items": [
+            {
+              "id": "d-alpine-goat",
+              "title": "Alpine Goat"
+            },
+            {
+              "id": "d-american-quarter-horse",
+              "title": "American Quarter Horse"
+            },
+            {
+              "id": "d-bengal-tiger",
+              "title": "Bengal Tiger"
+            },
+            {
+              "id": "d-big-brown-bat",
+              "title": "Big Brown Bat"
+            },
+            {
+              "id": "d-bottlenose-dolphin",
+              "title": "Bottlenose Dolphin"
+            },
+            {
+              "id": "d-brown-rat",
+              "title": "Brown Rat"
+            },
+            {
+              "id": "d-western-chimpanzee",
+              "title": "Western Chimpanzee"
+            },
+            {
+              "id": "d-gulf-coast-ewe",
+              "title": "Gulf Coast Ewe"
+            },
+            {
+              "id": "d-holstein-cattle",
+              "title": "Holstein Cattle"
+            },
+            {
+              "id": "d-house-mouse",
+              "title": "House Mouse"
+            },
+            {
+              "id": "d-humpback-whale",
+              "title": "Humpback Whale"
+            },
+            {
+              "id": "d-leonida-manatee",
+              "title": "Leonida Manatee"
+            },
+            {
+              "id": "d-orca",
+              "title": "Orca"
+            },
+            {
+              "id": "d-american-yorkshire-pig",
+              "title": "American Yorkshire Pig"
+            },
+            {
+              "id": "d-rhesus-macaque",
+              "title": "Rhesus Macaque"
+            },
+            {
+              "id": "d-short-beaked-common-dolphin",
+              "title": "Short-Beaked Common Dolphin"
+            },
+            {
+              "id": "d-sperm-whale",
+              "title": "Sperm Whale"
+            },
+            {
+              "id": "d-white-headed-capuchin",
+              "title": "White-Headed Capuchin"
+            }
+          ]
+        },
+        {
+          "id": "katten-honden",
+          "title": "Katten en honden (34)",
+          "items": [
+            {
+              "id": "d-american-shorthair",
+              "title": "American Shorthair"
+            },
+            {
+              "id": "d-balinese",
+              "title": "Balinese"
+            },
+            {
+              "id": "d-bengal",
+              "title": "Bengal"
+            },
+            {
+              "id": "d-blotched-tabby",
+              "title": "Blotched Tabby"
+            },
+            {
+              "id": "d-bombay",
+              "title": "Bombay"
+            },
+            {
+              "id": "d-bullworth-longhair",
+              "title": "Bullworth Longhair"
+            },
+            {
+              "id": "d-calico",
+              "title": "Calico"
+            },
+            {
+              "id": "d-chocolate-longhair",
+              "title": "Chocolate Longhair"
+            },
+            {
+              "id": "d-cream-longhair",
+              "title": "Cream Longhair"
+            },
+            {
+              "id": "d-ginger-longhair",
+              "title": "Ginger Longhair"
+            },
+            {
+              "id": "d-ginger-tabby",
+              "title": "Ginger Tabby"
+            },
+            {
+              "id": "d-mackerel-tabby",
+              "title": "Mackerel Tabby"
+            },
+            {
+              "id": "d-persian",
+              "title": "Persian"
+            },
+            {
+              "id": "d-ragdoll",
+              "title": "Ragdoll"
+            },
+            {
+              "id": "d-red-tabby",
+              "title": "Red Tabby"
+            },
+            {
+              "id": "d-russian-blue",
+              "title": "Russian Blue"
+            },
+            {
+              "id": "d-striped-tabby",
+              "title": "Striped Tabby"
+            },
+            {
+              "id": "d-american-pit-bull-terrier",
+              "title": "American Pit Bull Terrier"
+            },
+            {
+              "id": "d-american-foxhound",
+              "title": "American Foxhound"
+            },
+            {
+              "id": "d-australian-shepherd",
+              "title": "Australian Shepherd"
+            },
+            {
+              "id": "d-belgian-malinois",
+              "title": "Belgian Malinois"
+            },
+            {
+              "id": "d-border-collie",
+              "title": "Border Collie"
+            },
+            {
+              "id": "d-boxer",
+              "title": "Boxer"
+            },
+            {
+              "id": "d-catahoula-cur",
+              "title": "Catahoula Cur"
+            },
+            {
+              "id": "d-chihuahua",
+              "title": "Chihuahua"
+            },
+            {
+              "id": "d-doberman-pinscher",
+              "title": "Doberman Pinscher"
+            },
+            {
+              "id": "d-french-bulldog",
+              "title": "French Bulldog"
+            },
+            {
+              "id": "d-german-shepherd",
+              "title": "German Shepherd"
+            },
+            {
+              "id": "d-gloriana-dog",
+              "title": "Gloriana Dog"
+            },
+            {
+              "id": "d-labrador-retriever",
+              "title": "Labrador Retriever"
+            },
+            {
+              "id": "d-maltese-dog",
+              "title": "Maltese Dog"
+            },
+            {
+              "id": "d-rottweiler",
+              "title": "Rottweiler"
+            },
+            {
+              "id": "d-standard-poodle",
+              "title": "Standard Poodle"
+            },
+            {
+              "id": "d-yorkshire-terrier",
+              "title": "Yorkshire Terrier"
+            }
+          ]
+        },
+        {
+          "id": "reptielen",
+          "title": "Reptielen en amfibieën (6)",
+          "items": [
+            {
+              "id": "d-american-bullfrog",
+              "title": "American Bullfrog"
+            },
+            {
+              "id": "d-gopher-tortoise",
+              "title": "Gopher Tortoise"
+            },
+            {
+              "id": "d-green-tree-frog",
+              "title": "Green Tree Frog"
+            },
+            {
+              "id": "d-green-sea-turtle",
+              "title": "Green Sea Turtle"
+            },
+            {
+              "id": "d-southern-leopard-frog",
+              "title": "Southern Leopard Frog"
+            },
+            {
+              "id": "d-southern-toad",
+              "title": "Southern Toad"
+            }
+          ]
+        },
+        {
+          "id": "vogels",
+          "title": "Vogels (60)",
+          "items": [
+            {
+              "id": "d-american-anhinga",
+              "title": "American Anhinga"
+            },
+            {
+              "id": "d-american-barn-owl",
+              "title": "American Barn Owl"
+            },
+            {
+              "id": "d-american-crow",
+              "title": "American Crow"
+            },
+            {
+              "id": "d-american-flamingo",
+              "title": "American Flamingo"
+            },
+            {
+              "id": "d-american-goldfinch",
+              "title": "American Goldfinch"
+            },
+            {
+              "id": "d-american-pekin-duck",
+              "title": "American Pekin Duck"
+            },
+            {
+              "id": "d-american-robin",
+              "title": "American Robin"
+            },
+            {
+              "id": "d-american-white-ibis",
+              "title": "American White Ibis"
+            },
+            {
+              "id": "d-american-white-pelican",
+              "title": "American White Pelican"
+            },
+            {
+              "id": "d-bald-eagle",
+              "title": "Bald Eagle"
+            },
+            {
+              "id": "d-black-capped-chickadee",
+              "title": "Black-Capped Chickadee"
+            },
+            {
+              "id": "d-black-vulture",
+              "title": "Black Vulture"
+            },
+            {
+              "id": "d-blue-jay",
+              "title": "Blue Jay"
+            },
+            {
+              "id": "d-blue-and-yellow-macaw",
+              "title": "Blue-And-Yellow Macaw"
+            },
+            {
+              "id": "d-caspian-tern",
+              "title": "Caspian Tern"
+            },
+            {
+              "id": "d-common-loon",
+              "title": "Common Loon"
+            },
+            {
+              "id": "d-crested-caracara",
+              "title": "Crested Caracara"
+            },
+            {
+              "id": "d-cubalaya-chicken",
+              "title": "Cubalaya Chicken"
+            },
+            {
+              "id": "d-double-crested-cormorant",
+              "title": "Double-Crested Cormorant"
+            },
+            {
+              "id": "d-eastern-brown-pelican",
+              "title": "Eastern Brown Pelican"
+            },
+            {
+              "id": "d-eastern-great-horned-owl",
+              "title": "Eastern Great Horned Owl"
+            },
+            {
+              "id": "d-glossy-ibis",
+              "title": "Glossy Ibis"
+            },
+            {
+              "id": "d-golden-eagle",
+              "title": "Golden Eagle"
+            },
+            {
+              "id": "d-great-blue-heron",
+              "title": "Great Blue Heron"
+            },
+            {
+              "id": "d-great-egret",
+              "title": "Great Egret"
+            },
+            {
+              "id": "d-herring-gull",
+              "title": "Herring Gull"
+            },
+            {
+              "id": "d-house-finch",
+              "title": "House Finch"
+            },
+            {
+              "id": "d-house-sparrow",
+              "title": "House Sparrow"
+            },
+            {
+              "id": "d-indian-peacock",
+              "title": "Indian Peacock"
+            },
+            {
+              "id": "d-killdeer",
+              "title": "Killdeer"
+            },
+            {
+              "id": "d-laughing-gull",
+              "title": "Laughing Gull"
+            },
+            {
+              "id": "d-leghorn-chicken",
+              "title": "Leghorn Chicken"
+            },
+            {
+              "id": "d-magnificent-frigatebird",
+              "title": "Magnificent Frigatebird"
+            },
+            {
+              "id": "d-monk-parakeet",
+              "title": "Monk Parakeet"
+            },
+            {
+              "id": "d-new-world-oriole",
+              "title": "New World Oriole"
+            },
+            {
+              "id": "d-northern-cardinal",
+              "title": "Northern Cardinal"
+            },
+            {
+              "id": "d-northern-gannet",
+              "title": "Northern Gannet"
+            },
+            {
+              "id": "d-northern-mockingbird",
+              "title": "Northern Mockingbird"
+            },
+            {
+              "id": "d-orchard-oriole",
+              "title": "Orchard Oriole"
+            },
+            {
+              "id": "d-peregrine-falcon",
+              "title": "Peregrine Falcon"
+            },
+            {
+              "id": "d-purple-gallinule",
+              "title": "Purple Gallinule"
+            },
+            {
+              "id": "d-red-bellied-woodpecker",
+              "title": "Red-Bellied Woodpecker"
+            },
+            {
+              "id": "d-red-cockaded-woodpecker",
+              "title": "Red-Cockaded Woodpecker"
+            },
+            {
+              "id": "d-red-crowned-parrot",
+              "title": "Red-Crowned Parrot"
+            },
+            {
+              "id": "d-red-shouldered-hawk",
+              "title": "Red-Shouldered Hawk"
+            },
+            {
+              "id": "d-red-tailed-hawk",
+              "title": "Red-Tailed Hawk"
+            },
+            {
+              "id": "d-rock-pigeon",
+              "title": "Rock Pigeon"
+            },
+            {
+              "id": "d-roseate-spoonbill",
+              "title": "Roseate Spoonbill"
+            },
+            {
+              "id": "d-sanderling",
+              "title": "Sanderling"
+            },
+            {
+              "id": "d-scarlet-macaw",
+              "title": "Scarlet Macaw"
+            },
+            {
+              "id": "d-scrub-jay",
+              "title": "Scrub Jay"
+            },
+            {
+              "id": "d-spot-breasted-oriole",
+              "title": "Spot-Breasted Oriole"
+            },
+            {
+              "id": "d-spotted-sandpiper",
+              "title": "Spotted Sandpiper"
+            },
+            {
+              "id": "d-tricolored-heron",
+              "title": "Tricolored Heron"
+            },
+            {
+              "id": "d-trumpeter-swan",
+              "title": "Trumpeter Swan"
+            },
+            {
+              "id": "d-turkey-vulture",
+              "title": "Turkey Vulture"
+            },
+            {
+              "id": "d-western-osprey",
+              "title": "Western Osprey"
+            },
+            {
+              "id": "d-whooping-crane",
+              "title": "Whooping Crane"
+            },
+            {
+              "id": "d-wood-stork",
+              "title": "Wood Stork"
+            },
+            {
+              "id": "d-yellow-crested-cockatoo",
+              "title": "Yellow-Crested Cockatoo"
+            }
+          ]
+        },
+        {
+          "id": "waterdieren",
+          "title": "Waterdieren (18)",
+          "items": [
+            {
+              "id": "d-atlantic-bluefin-tuna",
+              "title": "Atlantic Bluefin Tuna"
+            },
+            {
+              "id": "d-atlantic-goliath-grouper",
+              "title": "Atlantic Goliath Grouper"
+            },
+            {
+              "id": "d-atlantic-sailfish",
+              "title": "Atlantic Sailfish"
+            },
+            {
+              "id": "d-atlantic-stingray",
+              "title": "Atlantic Stingray"
+            },
+            {
+              "id": "d-blacktip-shark",
+              "title": "Blacktip Shark"
+            },
+            {
+              "id": "d-blue-land-crab",
+              "title": "Blue Land Crab"
+            },
+            {
+              "id": "d-bull-shark",
+              "title": "Bull Shark"
+            },
+            {
+              "id": "d-giant-oceanic-manta-ray",
+              "title": "Giant Oceanic Manta Ray"
+            },
+            {
+              "id": "d-great-hammerhead-shark",
+              "title": "Great Hammerhead Shark"
+            },
+            {
+              "id": "d-koi",
+              "title": "Koi"
+            },
+            {
+              "id": "d-leonida-stone-crab",
+              "title": "Leonida Stone Crab"
+            },
+            {
+              "id": "d-moon-jellyfish",
+              "title": "Moon Jellyfish"
+            },
+            {
+              "id": "d-north-atlantic-swordfish",
+              "title": "North Atlantic Swordfish"
+            },
+            {
+              "id": "d-nurse-shark",
+              "title": "Nurse Shark"
+            },
+            {
+              "id": "d-portuguese-man-o-war",
+              "title": "Portuguese Man O’ War"
+            },
+            {
+              "id": "d-spotted-eagle-ray",
+              "title": "Spotted Eagle Ray"
+            },
+            {
+              "id": "d-tiger-shark",
+              "title": "Tiger Shark"
+            },
+            {
+              "id": "d-yellowtail-damselfish",
+              "title": "Yellowtail Damselfish"
+            }
+          ]
+        },
+        {
+          "id": "overig",
+          "title": "Overig (10 van 23 bekend)",
+          "items": [
+            {
+              "id": "d-burmese-python",
+              "title": "Burmese Python"
+            },
+            {
+              "id": "d-karkinos",
+              "title": "Karkinos"
+            },
+            {
+              "id": "d-mutated-american-crocodile",
+              "title": "Mutated American Crocodile"
+            },
+            {
+              "id": "d-mutated-mottled-duck",
+              "title": "Mutated Mottled Duck"
+            },
+            {
+              "id": "d-mutated-eastern-brown-pelican",
+              "title": "Mutated Eastern Brown Pelican"
+            },
+            {
+              "id": "d-mutated-american-herring-gull",
+              "title": "Mutated American Herring Gull"
+            },
+            {
+              "id": "d-polar-bear",
+              "title": "Polar Bear"
+            },
+            {
+              "id": "d-ride-em-chihuahua",
+              "title": "Ride ’em Chihuahua"
+            },
+            {
+              "id": "d-diva-poodle",
+              "title": "Diva Poodle"
+            },
+            {
+              "id": "d-dodo",
+              "title": "Dodo"
+            }
+          ]
+        }
       ]
     },
     {
@@ -3126,7 +4985,8 @@
             }
           ]
         }
-      ]
+      ],
+      "group": "info"
     },
     {
       "id": "tips",
@@ -3270,7 +5130,7 @@
             {
               "id": "eigendom",
               "title": "Gekocht, opgeraapt of uniek",
-              "text": "Lichtblauw icoon: gekocht, altijd terug te halen. Wit: opgeraapt, kwijt als je het verliest. Goud: uniek wapen, na het oprapen beschikbaar in elke wapenkast. Koop dus de wapens waar je echt op rekent."
+              "text": "Lichtblauw icoon: gekocht, altijd terug te halen. Wit: opgeraapt, kwijt als je het verliest. Goud: uniek wapen, blijft voorgoed van jou, ook na sterven of arrestatie. Koop dus de gewone wapens waar je echt op rekent."
             },
             {
               "id": "gedeeld",
@@ -3430,7 +5290,214 @@
             }
           ]
         }
+      ],
+      "group": "info"
+    },
+    {
+      "id": "eastereggs",
+      "kind": "rubric",
+      "group": "info",
+      "spoilerAll": true,
+      "title": "Easter eggs",
+      "subtitle": "Geheimen en verwijzingen in Leonida. Standaard wazig, zodat je zelf kunt kiezen",
+      "sections": [
+        {
+          "id": "over",
+          "title": "Over deze rubriek",
+          "info": true,
+          "items": [
+            {
+              "id": "ee-uitleg",
+              "title": "Alles is wazig",
+              "text": "Easter eggs zijn verrassingen. Tik bovenaan op ‘Spoilers weergeven’ om ze te lezen. Vink af wat je al gevonden hebt."
+            }
+          ]
+        },
+        {
+          "id": "mysterie",
+          "title": "Mysteries en wezens",
+          "items": [
+            {
+              "id": "ee-ufo",
+              "title": "UFO-ontvoering",
+              "text": "’s Nachts (rond 2 uur) bij een auto met knipperende lichten ten oosten van Port Gellhorn. Ontgrendelt de verborgen trofee The Truth Is Out There en leidt later naar een levende alien onder South Point Airfield.",
+              "chapter": 2
+            },
+            {
+              "id": "ee-ufo-dak",
+              "title": "Tweede UFO",
+              "text": "Ga op een stoel op een dak in Ambrosia zitten en wacht.",
+              "chapter": 2
+            },
+            {
+              "id": "ee-youga",
+              "title": "Interdimensionale Youga",
+              "text": "Een beschilderd busje op een verlaten camping op Mount Kalaga. De eigenaar lijkt ontvoerd."
+            },
+            {
+              "id": "ee-skunk-ape",
+              "title": "Skunk Ape (Bigfoot)",
+              "text": "In de moerassen ten zuiden van Cottonmouth Lake. Volg de geluiden. Flyers starten de bijbehorende missiereeks.",
+              "chapter": 1
+            },
+            {
+              "id": "ee-krab",
+              "title": "Reuzenkrab Karkinos",
+              "text": "Verlaten onderzoeksstation in Pelican Valley. De computer- en kluispuzzel levert de Crabshack VF5 op (wachtwoord CLEAVES, code 0212)."
+            },
+            {
+              "id": "ee-kraken",
+              "title": "Kraken-wrak",
+              "text": "Op de zeebodem ten zuidoosten van Gloriana Key."
+            },
+            {
+              "id": "ee-jetski-hond",
+              "title": "Jetskihond en Dog Island",
+              "text": "Een hond op een jetski in Gambit Bay. Strand je op zee, dan brengt hij je naar een eiland vol honden."
+            },
+            {
+              "id": "ee-meteoriet",
+              "title": "Meteoriet en steencirkel",
+              "text": "Op de top van Mount Kalaga, met losse meteorietbrokken in de omgeving."
+            },
+            {
+              "id": "ee-hulk",
+              "title": "Rode ‘Hulk’-boer",
+              "text": "De gemuteerde boer in de reeks van Kyle, Kelly County.",
+              "chapter": 2
+            },
+            {
+              "id": "ee-satan",
+              "title": "Circles of Hell",
+              "text": "Het rood gloeiende huis in het noorden van Port Gellhorn ’s nachts. Zie ook Permanente boosts.",
+              "chapter": 2
+            }
+          ]
+        },
+        {
+          "id": "geheime-plekken",
+          "title": "Geheime plekken en codes",
+          "items": [
+            {
+              "id": "ee-bunker",
+              "title": "Presidentiële bunker",
+              "text": "Sharktooth Island, ten noorden van Waning Sands. Deurcode 010317, kluiscode 2975 voor Russo’s 1922. Leidt verder naar de IAA Black Site (085355)."
+            },
+            {
+              "id": "ee-frampton",
+              "title": "Bunker op de Frampton Islands",
+              "text": "Noordoostkust van East Lummox County, klaviercode 3612."
+            },
+            {
+              "id": "ee-paasei",
+              "title": "Een echt paasei",
+              "text": "Bovenop de hoogste tv-toren van Vice City. Klim naar boven, pak een ei en gooi het."
+            },
+            {
+              "id": "ee-ritueel",
+              "title": "Demonenritueel",
+              "text": "Een niet-gemarkeerd magazijn in het noorden van Capri, bij Tortoise Lake: een pentagram met de omtrek van een lichaam."
+            },
+            {
+              "id": "ee-radio",
+              "title": "Twee geheime radiostations",
+              "text": "Te ontgrendelen via posters in de wereld."
+            },
+            {
+              "id": "ee-tunnel",
+              "title": "Beschilderde tunnelmuur",
+              "text": "Toegangsweg naar de snelweg in het Vice Decor District."
+            },
+            {
+              "id": "ee-noflushers",
+              "title": "#NOFLUSHERS-poster",
+              "text": "Toilet op Corsair Key. Start The Final Flush, zie Permanente boosts."
+            }
+          ]
+        },
+        {
+          "id": "verwijzingen",
+          "title": "Verwijzingen naar films, series en games",
+          "items": [
+            {
+              "id": "ee-silent-hill",
+              "title": "Silent Hill-hotel",
+              "text": "Marbelle Hotel in het zuiden van Crosstown, met vreemde symbolen en gebeurtenissen. Kluiscode volgens een bron: 955214."
+            },
+            {
+              "id": "ee-dexter",
+              "title": "Dexters appartement",
+              "text": "Washington Island, noordoost-Vice City, met een herkenbare boot aan de steiger."
+            },
+            {
+              "id": "ee-toretto",
+              "title": "Toretto’s auto’s",
+              "text": "Een opgeblazen Charger achter een huis in Grayson en een rode Chevelle met strepen in een villagarage."
+            },
+            {
+              "id": "ee-ghostbusters",
+              "title": "Spokenjagerswagen",
+              "text": "Bij het halloweenhuis in Capri."
+            },
+            {
+              "id": "ee-clown",
+              "title": "Clown in de lift",
+              "text": "Hoge flat in het westen van Vice Beach, laat op de avond."
+            },
+            {
+              "id": "ee-mario",
+              "title": "Mario- en Luigi-petten",
+              "text": "Ruïnes van de Lawton Co.-papierfabriek, Lummox County."
+            },
+            {
+              "id": "ee-hyde-island",
+              "title": "Jacht op Hyde Island",
+              "text": "Eiland in de Moreau River, Lummox County, in de stijl van Manhunt en Saw."
+            },
+            {
+              "id": "ee-san-andreas",
+              "title": "Het San Andreas-huis",
+              "text": "Belville, Leonard County: het huis van een mysterieuze foto uit GTA San Andreas. Breek in de garage in."
+            },
+            {
+              "id": "ee-michael-boot",
+              "title": "Michaels boot uit GTA V",
+              "text": "Bij Jasons huis in Key Lento.",
+              "chapter": 1
+            },
+            {
+              "id": "ee-arthur-hoed",
+              "title": "Hoed van Arthur Morgan",
+              "text": "Rommelmarkt in het zuiden van Port Gellhorn, voor $35.",
+              "chapter": 2
+            },
+            {
+              "id": "ee-mandy",
+              "title": "Sporen van een seriemoordenaar",
+              "text": "Aanwijzingen rond Mandy in Key Lento.",
+              "chapter": 1
+            }
+          ]
+        }
       ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "hoofdstukken",
+      "title": "Hoofdstukken"
+    },
+    {
+      "id": "verzamelen",
+      "title": "Verzamelen"
+    },
+    {
+      "id": "info",
+      "title": "Info & tips"
+    },
+    {
+      "id": "voortgang",
+      "title": "Voortgang"
     }
   ]
 }

@@ -6,16 +6,14 @@ Een onofficiële checklist-gids voor GTA VI, in het Nederlands. Per hoofdstuk zi
 
 ## Wat staat erin
 
-- **Hoofdstuk 1 tot en met 5:** alles wat je moet doen voor het point of no return van elk hoofdstuk, met locaties, kluiscodes en tips.
-- **Verzamelobjecten:** elke soort, hoeveel er zijn, wat je nodig hebt voor 100% en een vinkje per kaartset.
-- **Voertuigen:** trackers en registreren uitgelegd, de beste auto’s voor je gratis registratie, gratis auto’s, geld verdienen met auto’s en een afvinklijst van alle 277 voertuigen.
-- **Vechtcombo’s:** alle knopcombinaties voor vuistgevechten, met een schakelaar tussen PlayStation en Xbox.
-- **Tips & tricks:** stats trainen en onderhouden, alle permanente boosts, de beste wapens en hulpstukken, geld, de politie en handige bediening.
-- **Duidelijke markering** van alles wat na een hoofdstuk definitief verdwijnt.
-- **Aparte lijsten** met onbevestigde meldingen en met punten waar bronnen elkaar tegenspreken.
-- **Een link** naar een interactieve kaart met alle locaties.
+De gids is ingedeeld in vier categorieën:
 
-De gids wordt regelmatig aangevuld.
+- **Hoofdstukken:** per hoofdstuk (1 tot en met 5) alles wat je moet doen vóór het point of no return, met locaties, kluiscodes en tips.
+- **Verzamelen:** verzamelobjecten en wat telt voor 100%, alle 277 voertuigen, alle unieke wapens met hun vindplaats en het volledige dierenlogboek.
+- **Info & tips:** vechtcombo’s met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening) en easter eggs.
+- **Voortgang:** je voortgang per hoofdstuk en rubriek in één oogopslag, en een backup van je vinkjes.
+
+Daarnaast duidelijke markeringen voor alles wat na een hoofdstuk definitief verdwijnt, lijsten met onbevestigde meldingen en tegenstrijdige bronnen, en een link naar een interactieve kaart. De gids wordt regelmatig aangevuld.
 
 ## Zo werkt de app
 
@@ -32,11 +30,11 @@ Je hebt geen app store en geen account nodig. In Chrome, Edge en Safari verschij
 
 **iPhone:** open de link in Safari, tik op de deelknop en kies **Zet op beginscherm**.
 
-Je vinkjes worden alleen op je eigen toestel bewaard. Wis je de browsergegevens of verwijder je de app, dan ben je ze kwijt.
+Je vinkjes worden alleen op je eigen toestel bewaard. Maak daarom af en toe een backup via **Voortgang › Backup downloaden**. Met **Backup terugzetten** zet je ze op een ander toestel of na het wissen van je browsergegevens weer terug.
 
 ## Spoilerbescherming
 
-Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint. In de rubrieken Verzamelobjecten, Voertuigen en Tips & tricks zijn tips uit latere hoofdstukken wazig gemaakt. Met de knop **Spoilers weergeven** bovenaan elke rubriek maak je ze leesbaar. Onderaan de app kun je de bescherming terugzetten.
+Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint. In de rubrieken onder Verzamelen en Info & tips zijn tips uit latere hoofdstukken wazig gemaakt, en easter eggs zijn altijd wazig tot je ze wilt zien. Met de knop **Spoilers weergeven** bovenaan elke rubriek maak je ze leesbaar. Onderaan de app kun je de bescherming terugzetten.
 
 ## Bronnen
 
