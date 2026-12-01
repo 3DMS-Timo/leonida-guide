@@ -10,7 +10,7 @@ De gids is ingedeeld in vier categorieën:
 
 - **Hoofdstukken:** per hoofdstuk (1 tot en met 5) alles wat je moet doen vóór het point of no return, met locaties, kluiscodes en tips.
 - **Verzamelen:** verzamelobjecten en wat telt voor 100%, alle 277 voertuigen, alle unieke wapens met hun vindplaats en het volledige dierenlogboek.
-- **Info & tips:** vechtcombo’s met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening) en easter eggs.
+- **Info & tips:** alle bekende kluiscodes, vechtcombo’s met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening) en easter eggs.
 - **Voortgang:** je voortgang per hoofdstuk en rubriek in één oogopslag, en een backup van je vinkjes.
 
 Daarnaast duidelijke markeringen voor alles wat na een hoofdstuk definitief verdwijnt, lijsten met onbevestigde meldingen en tegenstrijdige bronnen, en een link naar een interactieve kaart. De gids wordt regelmatig aangevuld.

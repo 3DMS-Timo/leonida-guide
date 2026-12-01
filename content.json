@@ -43,7 +43,7 @@
             {
               "id": "family-savings",
               "title": "Zet $5.000 op Family Savings",
-              "text": "Via BuckMe. Alleen Family Savings (tot $5.000) gaat zeker mee. Cash op zak gaat verloren zodra Tourist Trap start, en volgens de meeste bronnen ook je gewone BuckMe-saldo.",
+              "text": "Via BuckMe. Alleen Family Savings (tot $5.000) gaat mee. Cash op zak, je gewone BuckMe-saldo en het geld in Jasons huis ben je kwijt.",
               "missable": true
             },
             {
@@ -257,14 +257,9 @@
           "info": true,
           "items": [
             {
-              "id": "buckme-saldo",
-              "title": "BuckMe-saldo",
-              "text": "De meeste bronnen zeggen dat het verloren gaat, één bron zegt dat het meegaat. Hou het veilig: alleen Family Savings telt."
-            },
-            {
               "id": "bergplaats-later",
               "title": "Bergplaats later terughalen?",
-              "text": "Een gids meldt dat je de bergplaats van Jason later in het afgebrande huis kunt terughalen. Leeg hem toch nu."
+              "text": "Shacknews zegt dat het geld in Jasons huis verloren gaat, VGC dat je de bergplaats later in het afgebrande huis kunt terughalen. Leeg hem toch nu."
             },
             {
               "id": "meditatie-trofee",
@@ -337,7 +332,8 @@
             {
               "id": "kaart-vicki",
               "title": "Kaart: Vicki",
-              "text": "Op de vloer naast het toilet in de badkamer van de receptie (Delights Dancers nr. 2). Een tweede exemplaar ligt onder een stoel op het hoogste dak van de appartementen op de hoek van SW 10th Ave en SW 11th St in Southside."
+              "text": "Op de vloer naast het toilet in de badkamer van het motelkantoor (Delights Dancers nr. 1). Sommige spelers konden haar na Hoofdstuk 2 nog oppakken, maar neem haar voor de zekerheid nu.",
+              "missable": true
             },
             {
               "id": "kaart-bryson",
@@ -348,7 +344,8 @@
             {
               "id": "kaart-victor",
               "title": "Kaart: Victor Maravilla",
-              "text": "Op de koelkast in de keuken, die pas open is tijdens of na Coffee Break. Een tweede exemplaar ligt op een bank in een honkbaldugout in het westen van Ambrosia."
+              "text": "Op de koelkast in de keuken, die pas open is tijdens of na Coffee Break. Na Hoofdstuk 2 kun je de keuken niet meer in. Hoort bij de Los Santos Corkers.",
+              "missable": true
             },
             {
               "id": "tijdschrift-help",
@@ -509,7 +506,7 @@
             {
               "id": "gratis-registratie",
               "title": "Gebruik je gratis registratie goed",
-              "text": "Scan auto’s eerst met de app. Moses weigert auto’s met een tracker of auto’s die vlak bij zijn zaak gestolen zijn, en hij werkt met een wachttijd en een daglimiet. Tips: de Gauntlet met nitro in de garage achter Big Joe’s Car Wash in Ambrosia, of de Firebug Dominator bij La Cascara."
+              "text": "Scan auto’s eerst met de app. Moses weigert auto’s met een tracker of auto’s die vlak bij zijn zaak gestolen zijn, en hij werkt met een wachttijd en een daglimiet. Volgens sommige bronnen gebruik je de gratis registratie al in de missie Moses, dus breng daar meteen een goede auto. Tips: de Gauntlet met nitro in de garage achter Big Joe’s Car Wash in Ambrosia, of de Firebug Dominator bij La Cascara."
             },
             {
               "id": "garage",
@@ -530,7 +527,7 @@
             {
               "id": "scooter-bros",
               "title": "Overweeg Scooter Bros Premium",
-              "text": "Eenmalig $12.500: drie gratis leveringen per dag, gerepareerd en volgetankt, ook uit de takeldienst. Alleen als je geld over hebt."
+              "text": "Drie gratis leveringen per dag, gerepareerd en volgetankt, ook uit de takeldienst. De prijs van $12.500 komt uit één video en is niet bevestigd. Met GTA+ krijg je Premium gratis vanaf Hoofdstuk 3."
             },
             {
               "id": "outfit",
@@ -602,7 +599,7 @@
             {
               "id": "dark-knight-drifter",
               "title": "Darknite Drifter",
-              "text": "Dubbelloops jachtgeweer, $2.420, te koop bij de wapenwinkel Shrewsbury Drifter aan de noordwestrand van Port Gellhorn (in de video: Gellhorn Outfitters)."
+              "text": "Dubbelloops jachtgeweer, $2.420, alleen te koop bij de Shrewsbury Drifter Ammu-Nation aan de noordwestrand van Port Gellhorn. Je kunt hem niet aanpassen."
             },
             {
               "id": "la-cascara",
@@ -648,7 +645,7 @@
             {
               "id": "satan",
               "title": "Circles of Hell (Satan-baasgevecht)",
-              "text": "Garage in het noorden van Port Gellhorn, tussen 22 en 4 uur: het huis gloeit rood en de garage staat open. Praat met de twee mannen, stap in het busje en kijk in het kampvuur. Meer gezondheid en het legendarische Hellspawn Comshot 12-jachtgeweer."
+              "text": "Garage in het noorden van Port Gellhorn, ’s nachts (bronnen zeggen 22 tot 4 uur of 0 tot 4 uur, rond middernacht zit je goed). Zoek de rode gloed en de graffiti ‘Welcome to Hellhole’. Praat met de twee mannen, loop naar het kampvuur en kies ‘Stare into the Fire’. Je krijgt meer gezondheid, het Hellspawn Comshot 12-jachtgeweer, een Circles of Hell-shirt en tatoeages."
             },
             {
               "id": "paddenstoelen",
@@ -699,11 +696,6 @@
           "info": true,
           "items": [
             {
-              "id": "code-kingpin",
-              "title": "Kluiscode Kingpin",
-              "text": "0300 is gelezen uit een transcript. Bevestig in het spel."
-            },
-            {
               "id": "namen",
               "title": "Namen",
               "text": "Plaatsnamen komen uit automatische transcripten en kunnen verkeerd gespeld zijn. De wapennamen zijn gecontroleerd."
@@ -732,7 +724,7 @@
             {
               "id": "backup-saves",
               "title": "Maak backup-saves",
-              "text": "Sla apart op vóór Dubious Provenance, Safe Word, The Missing Link en The Cartel Heist. Die eerste drie bevatten een keuze of een uniek wapen.",
+              "text": "Sla apart op vóór Dubious Provenance, Safe Word, The Missing Link en The Cartel Heist. Die eerste drie bevatten een keuze of een uniek wapen. The Cartel Heist heeft ook een beter ‘Perfect Heist’-einde: met een save ervoor kun je het opnieuw proberen.",
               "missable": true
             },
             {
@@ -749,7 +741,7 @@
         },
         {
           "id": "appartement",
-          "title": "Bayside-appartement 201",
+          "title": "Bayside-appartement",
           "items": [
             {
               "id": "growler",
@@ -846,7 +838,7 @@
             {
               "id": "yasmani-codes",
               "title": "Kluiscodes juweliers van Yasmani",
-              "text": "Casa de Empeño: 1680 (doe deze eerst, je krijgt de Snap Gun). Richardson Jewelry: 6815. Donovan Banks & Co.: 0104."
+              "text": "Casa de Empeño: 1680. Richardson Jewelry: 6815. Donovan Banks & Co.: 0104. Na je eerste levering aan Yasmani krijg je de Snap Gun, waarmee je de achterdeuren van de andere twee stiller opent. Doe Casa de Empeño dus eerst."
             },
             {
               "id": "bonussen",
@@ -912,6 +904,11 @@
               "id": "halifax-weigeren",
               "title": "Halifax weigeren",
               "text": "Niet alle gidsen zijn het eens over wat er gebeurt als je zijn bod eerst weigert."
+            },
+            {
+              "id": "wijk-appartement",
+              "title": "Wijk van het appartement",
+              "text": "VGC en PowerPyx noemen het het Bayside-appartement, Shacknews plaatst het in VC Heights."
             }
           ]
         }
@@ -955,7 +952,7 @@
             {
               "id": "bad-driver",
               "title": "Bad Driver! (Felipe)",
-              "text": "Na Party Hard contacteert Andrea je over Felipe. Je vindt hem in een bar in Millport, als Jason of Lucia. Doe dit vóór Power Play, anders is de missie weg. Spaar je Felipe, dan krijg je later zijn auto via Collect Felipe’s Gift. Dood je hem, dan betaalt Andrea $20.000. Sla op voor je kiest.",
+              "text": "Na Party Hard contacteert Andrea je over Felipe. Je vindt hem in een bar in Millport, als Jason of Lucia. Doe dit vóór Power Play, anders is de missie weg. Spaar je Felipe, dan krijg je later zijn auto via Collect Felipe’s Gift. Dood je hem, dan betaalt Andrea $20.000. Sla op voor je kiest. Volgens een database telt deze missie mee voor 100%.",
               "missable": true
             },
             {
@@ -1213,7 +1210,7 @@
             {
               "id": "set-ls-corkers",
               "title": "Los Santos Corkers (24)",
-              "text": "Eén bron telt er 25."
+              "text": "Victor Maravilla in de Starlet Motel hoort hierbij. Eén bron telt 25 kaarten."
             },
             {
               "id": "set-ls-panic",
@@ -1235,7 +1232,7 @@
             {
               "id": "set-delights",
               "title": "Delights Dancers (18)",
-              "text": "Vicki (nr. 2) en Harley zitten in Port Gellhorn."
+              "text": "Vicki (Starlet Motel) en Harley (Delights Cabaret) zitten in Port Gellhorn."
             },
             {
               "id": "set-jack-hearts",
@@ -1328,7 +1325,7 @@
             {
               "id": "moses-uitleg",
               "title": "Moses (Hoofdstuk 2)",
-              "text": "Neemt alleen auto’s zonder tracker. Je eerste registratie is gratis, daarna betaal je per auto.",
+              "text": "Neemt alleen auto’s zonder tracker. Je eerste registratie is gratis, daarna betaal je per auto. Opgelet: volgens VGC registreert Moses in de missie Moses meteen Lucia’s nieuwe auto. Kies de auto die je in die missie brengt dus met zorg.",
               "chapter": 2
             },
             {
@@ -3149,7 +3146,7 @@
             {
               "id": "w-crabshack-vf5",
               "title": "Crabshack VF5",
-              "text": "Boothut bij het verlaten onderzoeksstation in Pelican Valley. Stroom aan, wachtwoord CLEAVES, kluiscode 0212 · Gratis"
+              "text": "Verlaten onderzoeksstation in Pelican Valley. Stroom aan, computerwachtwoord CLEAVES, kluis 0072, en met code 0212 open je het boothuis met het wapen · Gratis"
             },
             {
               "id": "w-guardia-brothers-vf5",
@@ -3479,7 +3476,7 @@
             {
               "id": "w-black-eagle-import-kalinga",
               "title": "Black Eagle Import Kalinga",
-              "text": "Magazijn van Black Eagle, Balsero · Gratis"
+              "text": "Magazijn naast Black Eagle, Balsero. De code van de kantoordeur (789987) staat op een schietschijf, de kluis opent met 031462 · Gratis"
             },
             {
               "id": "w-convict-kalinga-50",
@@ -3489,7 +3486,7 @@
             {
               "id": "w-brainwasher-1992",
               "title": "Brainwasher 1992",
-              "text": "Brainwashed: bij de tv in de IAA Black Site · Gratis"
+              "text": "Brainwashed: bij de tv in de IAA Black Site, na de presidentiële bunker · Gratis"
             },
             {
               "id": "w-russo-s-1922",
@@ -3615,7 +3612,7 @@
             {
               "id": "w-tallaloko-knife",
               "title": "Tallaloko Knife",
-              "text": "Tweede verdieping van de Evergreen-hut, westkant van Lake Tallaloko · Gratis"
+              "text": "Evergreen-hut aan de westkant van Lake Tallaloko. Gaat pas open als je twee e-mails hebt gefotografeerd en Hoofdstuk 2 hebt afgerond · Gratis"
             },
             {
               "id": "w-soldier-s-combat-knife",
@@ -3626,6 +3623,11 @@
               "id": "w-donnie-s-knife",
               "title": "Donnie’s Knife",
               "text": "Grassrivers, ten zuidwesten van de jachtplek Big Pine · Gratis"
+            },
+            {
+              "id": "w-cursed-knife",
+              "title": "Cursed Knife",
+              "text": "Beloning van de Ghost Ship-easter egg bij de vuurtoren op Little Hardin Island · Gratis"
             }
           ]
         },
@@ -3744,11 +3746,6 @@
             {
               "id": "w-dumpster-k17-mcd",
               "title": "Dumpster K17 MCD",
-              "text": "Nog niet gevonden · Onbekend"
-            },
-            {
-              "id": "w-cursed-knife",
-              "title": "Cursed Knife",
               "text": "Nog niet gevonden · Onbekend"
             }
           ]
@@ -4824,6 +4821,250 @@
       ]
     },
     {
+      "id": "kluiscodes",
+      "kind": "rubric",
+      "group": "info",
+      "title": "Kluiscodes",
+      "subtitle": "Alle bekende codes voor kluizen, deuren en computers op één plek",
+      "sections": [
+        {
+          "id": "over",
+          "title": "Zo werkt het",
+          "info": true,
+          "items": [
+            {
+              "id": "k-uitleg",
+              "title": "Vaste en willekeurige codes",
+              "text": "De codes hieronder zijn voor iedereen hetzelfde. Kluizen in gewone winkels en banken hebben een willekeurige code: bedreig een medewerker om die te krijgen. Vergeet de nul vooraan niet."
+            },
+            {
+              "id": "k-opslaan",
+              "title": "Gevonden codes worden onthouden",
+              "text": "Vind je een code in de wereld, dan toont het spel hem voortaan zelf bij de kluis. Je mag een code ook meteen invoeren zonder hem eerst te zoeken."
+            },
+            {
+              "id": "k-springen",
+              "title": "Opblazen kan ook",
+              "text": "Vanaf Hoofdstuk 3 kun je kluizen opblazen met sticky bombs uit de Ammu-Nation. Dat schaadt wel je Criminal Profile."
+            },
+            {
+              "id": "k-zekerheid",
+              "title": "Hoe zeker zijn deze codes?",
+              "text": "De codes van Port Gellhorn, de juweliers, de Growler, het krabbenlab en de presidentiële bunker komen in meerdere bronnen overeen. Codes met ‘(één bron)’ zijn nog niet dubbel gecontroleerd."
+            }
+          ]
+        },
+        {
+          "id": "verhaal",
+          "title": "In het verhaal",
+          "items": [
+            {
+              "id": "k-moonstone",
+              "title": "Moonstone Boutique (Lab Fees): 0420",
+              "text": "Code voor de labruimte.",
+              "chapter": 1
+            },
+            {
+              "id": "k-brian",
+              "title": "Brian’s Lockup (Lab Fees): 7700",
+              "text": "Deurcode.",
+              "chapter": 1
+            },
+            {
+              "id": "k-delights",
+              "title": "Delights Cabaret: 2008",
+              "text": "Kluis in een achterkamer, ook in Afternoon Delight.",
+              "chapter": 2
+            },
+            {
+              "id": "k-casa-empeno",
+              "title": "Casa de Empeño (Yasmani): 1680",
+              "text": "Kluis in het kleine kantoor achteraan. Bevat de ketting met buffelschedel.",
+              "chapter": 3
+            },
+            {
+              "id": "k-richardson",
+              "title": "Richardson Jewelry (Yasmani): 6815",
+              "text": "Kluis in de noordoosthoek van de achterkamer. Bevat de diamanten ring.",
+              "chapter": 3
+            },
+            {
+              "id": "k-donovan",
+              "title": "Donovan Banks & Co. (Yasmani): 0104",
+              "text": "Kluis halverwege de lange gang achteraan. Bevat de amethisten ketting.",
+              "chapter": 3
+            },
+            {
+              "id": "k-growler-laptop",
+              "title": "Laptop in het appartement: MUFFINSQUEEN15",
+              "text": "Wachtwoord van de laptop in de slaapkamer. Leidt naar de Growler.",
+              "chapter": 3
+            },
+            {
+              "id": "k-growler-garage",
+              "title": "Garage van de Growler: 92665",
+              "text": "Grijze garagedeur in La Perle, in een steegje bij Aunt Zola’s Soul Food.",
+              "chapter": 3
+            },
+            {
+              "id": "k-pete",
+              "title": "Hangar van Pilot Pete: 3718",
+              "text": "Sundown Private Airfield, achterkamer achter een rode deur (The Last Mile: Passing the Torch).",
+              "chapter": 4
+            }
+          ]
+        },
+        {
+          "id": "bendes",
+          "title": "Bendes en illegale operaties",
+          "items": [
+            {
+              "id": "k-brooks",
+              "title": "Brooks Boatworks (Port Gellhorn): 6823",
+              "text": "Op een kaart aan de muur hier staan ook de codes van La Cascara en Kingpin Bowling.",
+              "chapter": 2
+            },
+            {
+              "id": "k-la-cascara",
+              "title": "La Cascara Motel (Port Gellhorn): 6969",
+              "text": "Kluis op de bovenverdieping.",
+              "chapter": 2
+            },
+            {
+              "id": "k-kingpin",
+              "title": "Kingpin Bowling (Port Gellhorn): 0300",
+              "text": "Kluis in de personeelsruimte.",
+              "chapter": 2
+            },
+            {
+              "id": "k-sunrise-rv",
+              "title": "Sunrise RV Park (Kingfishers): 6769",
+              "text": "Kluis in het gebouw aan de steiger.",
+              "chapter": 2
+            },
+            {
+              "id": "k-nova",
+              "title": "Nova Auto Junkyard (M7): 7777",
+              "chapter": 2
+            },
+            {
+              "id": "k-farm-fix",
+              "title": "Farm Fix Meth Lab: 2121",
+              "text": "Op de boerderij van McKittrick (één bron)."
+            },
+            {
+              "id": "k-palmer",
+              "title": "Palmer Fishing Warehouse: 1886",
+              "text": "Watson Bay, La Polilla Negra (één bron)."
+            },
+            {
+              "id": "k-janjak",
+              "title": "Janjak’s Garage: 4444",
+              "text": "La Perle (één bron)."
+            },
+            {
+              "id": "k-drip-drops",
+              "title": "Drip Drops (sneakerhandel): 4124",
+              "text": "La Perle (één bron)."
+            },
+            {
+              "id": "k-casa-guardia",
+              "title": "Casa Guardia: 1965",
+              "text": "Little Cuba (één bron)."
+            },
+            {
+              "id": "k-saber",
+              "title": "Saber Shipping Yard: 8046",
+              "text": "Little Cuba (één bron)."
+            },
+            {
+              "id": "k-black-eagle-deur",
+              "title": "Black Eagle-magazijn, kantoordeur: 789987",
+              "text": "Balsero. De code staat op een schietschijf in de winkel."
+            },
+            {
+              "id": "k-black-eagle-kluis",
+              "title": "Black Eagle-magazijn, kluis: 031462",
+              "text": "Bevat de Black Eagle Import Kalinga .50."
+            }
+          ]
+        },
+        {
+          "id": "geheim",
+          "title": "Geheime plekken",
+          "items": [
+            {
+              "id": "k-trailer",
+              "title": "Trailer bij Cottonmouth Lake: 44017",
+              "text": "Kluis in een trailer ten zuiden van de Grassrivers.",
+              "chapter": 1
+            },
+            {
+              "id": "k-party-house",
+              "title": "Garage van het feesthuis in Key Lento: 092319",
+              "text": "(één bron)",
+              "chapter": 1
+            },
+            {
+              "id": "k-crab-pc",
+              "title": "Krabbenlab, computer: CLEAVES",
+              "text": "Verlaten onderzoeksstation in Pelican Valley. Het woord staat gekrast in de vloer van de slaapkamer."
+            },
+            {
+              "id": "k-crab-kluis",
+              "title": "Krabbenlab, kluis: 0072",
+              "text": "Het dubbele van het specimennummer 0036 uit het labrapport."
+            },
+            {
+              "id": "k-crab-boothuis",
+              "title": "Krabbenlab, boothuis: 0212",
+              "text": "Staat in de kluis. Opent het boothuis met de Crabshack VF5."
+            },
+            {
+              "id": "k-bunker-deur",
+              "title": "Presidentiële bunker, deur: 010317",
+              "text": "Noordkust van Sharktooth Island."
+            },
+            {
+              "id": "k-bunker-kluis",
+              "title": "Presidentiële bunker, kluis: 2975",
+              "text": "Bevat Russo’s 1922 en de code voor de tweede bunker."
+            },
+            {
+              "id": "k-iaa",
+              "title": "IAA Black Site: 085355",
+              "text": "Klavier aan een boom in het bos bij Big Pine, North Mariana County."
+            },
+            {
+              "id": "k-frampton",
+              "title": "Bunker op de Frampton Islands: 3612",
+              "text": "Noordoostkust van East Lummox County (één bron)."
+            },
+            {
+              "id": "k-marbelle",
+              "title": "Marbelle Hotel: 955214",
+              "text": "Zuid-Crosstown, het Silent Hill-hotel."
+            },
+            {
+              "id": "k-kalaga-shed",
+              "title": "Brandwachthut Mount Kalaga: 69185",
+              "text": "Deurcode."
+            },
+            {
+              "id": "k-south-point",
+              "title": "South Point Airfield: 2341",
+              "text": "Deurcode, hoort bij de alien-reeks."
+            },
+            {
+              "id": "k-grayson",
+              "title": "Garage met de Declasse Vamos, Grayson: 2727",
+              "text": "Deurcode (één bron)."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "vechten",
       "kind": "rubric",
       "platformSwitch": true,
@@ -5069,7 +5310,7 @@
             {
               "id": "boost-hell",
               "title": "Circles of Hell: gezondheid",
-              "text": "Garage in het noorden van Port Gellhorn, tussen 22 en 4 uur. Zoek de rode gloed en de graffiti ‘Welcome to Hellhole’. Je krijgt ook het legendarische Hellspawn Comshot 12-jachtgeweer.",
+              "text": "Garage in het noorden van Port Gellhorn, ’s nachts (rond middernacht). Zoek de rode gloed en de graffiti ‘Welcome to Hellhole’, praat met de twee mannen en kijk in het kampvuur. Je krijgt ook het legendarische Hellspawn Comshot 12-jachtgeweer, een shirt en tatoeages.",
               "chapter": 2
             },
             {
@@ -5086,7 +5327,7 @@
             {
               "id": "boost-paddenstoel",
               "title": "Paddenstoelenparcours: uithoudingsvermogen",
-              "text": "Container met een ‘???’-interactie op de werf bij Lake Tallaloko, ten noorden van Milliport. Alleen het personage dat het parcours afmaakt, krijgt de boost."
+              "text": "Oranje container met een ‘???’-interactie op de bouwplaats aan de zuidoostoever van Lake Tallaloko, ten noorden van Millport. Alleen het personage dat het parcours afmaakt, krijgt de boost. Je krijgt ook een tatoeage."
             },
             {
               "id": "boost-aardbei",
@@ -5103,7 +5344,7 @@
             {
               "id": "boost-brainwash",
               "title": "Brainwashed: focus",
-              "text": "IAA Black Site in het noorden van Mariana County. Code 085355 op het klavier aan de boom. Herstel de stroom, druk op beide hangarknoppen en ga in de stoel voor de tv zitten. Neem daarna het Brainwasher 1922-pistool bij de tv."
+              "text": "Rond eerst de presidentiële bunker af (zie Kluiscodes). Ga dan naar de IAA Black Site in het noorden van Mariana County, code 085355 op het klavier aan de boom. Herstel de stroom, druk op beide hangarknoppen en ga in de stoel voor de tv zitten. Neem daarna het Brainwasher 1992-pistool bij de tv."
             },
             {
               "id": "boost-griffin",
@@ -5343,7 +5584,7 @@
             {
               "id": "ee-krab",
               "title": "Reuzenkrab Karkinos",
-              "text": "Verlaten onderzoeksstation in Pelican Valley. De computer- en kluispuzzel levert de Crabshack VF5 op (wachtwoord CLEAVES, code 0212)."
+              "text": "Verlaten onderzoeksstation in Pelican Valley, Gullet Marsh. Computerwachtwoord CLEAVES, kluis 0072, boothuis 0212. In het boothuis liggen de Crabshack VF5 en een tas buit van ongeveer $10.000."
             },
             {
               "id": "ee-kraken",
@@ -5371,6 +5612,16 @@
               "title": "Circles of Hell",
               "text": "Het rood gloeiende huis in het noorden van Port Gellhorn ’s nachts. Zie ook Permanente boosts.",
               "chapter": 2
+            },
+            {
+              "id": "ee-ghost-ship",
+              "title": "Ghost Ship",
+              "text": "Bij een afgelegen vuurtoren op Little Hardin Island, best ’s nachts. Levert de Cursed Knife op."
+            },
+            {
+              "id": "ee-tmnt",
+              "title": "Ninja Turtles",
+              "text": "In de riolen van East Lummox County, ten zuiden van Lake Tallaloko en onder de wietkwekerij van M7. Ga na 22 uur om de schildpadden en Splinter te zien."
             }
           ]
         },
@@ -5381,7 +5632,7 @@
             {
               "id": "ee-bunker",
               "title": "Presidentiële bunker",
-              "text": "Sharktooth Island, ten noorden van Waning Sands. Deurcode 010317, kluiscode 2975 voor Russo’s 1922. Leidt verder naar de IAA Black Site (085355)."
+              "text": "Sharktooth Island: de ingang ligt op de noordkust. Deurcode 010317, kluiscode 2975 voor Russo’s 1922. Daarna de IAA Black Site bij Big Pine (085355) voor de Cold War 556 en een Hauners Ridgway-tank. Brainwashed volgt daarna."
             },
             {
               "id": "ee-frampton",
