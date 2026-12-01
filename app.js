@@ -15,7 +15,7 @@
 
   let content = null;
   let progress = load(PROGRESS_KEY, {});
-  let prefs = Object.assign({ chapter: null, onlyMissable: false, hideDone: false, open: {}, showSpoilers: {} }, load(PREFS_KEY, {}));
+  let prefs = Object.assign({ chapter: null, onlyMissable: false, hideDone: false, open: {}, showSpoilers: {}, platform: "ps" }, load(PREFS_KEY, {}));
   if (!prefs.open) prefs.open = {};
   if (!prefs.showSpoilers) prefs.showSpoilers = {};
   delete prefs.closed;
@@ -35,6 +35,31 @@
     const vis = visibleChapters();
     return vis.find((c) => c.id === prefs.chapter) || vis[0];
   };
+
+  // Knoppen: in de inhoud staan PlayStation-namen tussen accolades, bv. {square} of {R2}.
+  const BUTTONS = {
+    ps:   { square: ["□", "Vierkant"], cross: ["✕", "Kruis"], circle: ["○", "Cirkel"], triangle: ["△", "Driehoek"],
+            L1: ["L1"], R1: ["R1"], L2: ["L2"], R2: ["R2"], L3: ["L3"], R3: ["R3"] },
+    xbox: { square: ["X"], cross: ["A"], circle: ["B"], triangle: ["Y"],
+            L1: ["LB"], R1: ["RB"], L2: ["LT"], R2: ["RT"], L3: ["LS"], R3: ["RS"] },
+  };
+  function rich(text) {
+    const frag = document.createDocumentFragment();
+    const platform = prefs.platform === "xbox" ? "xbox" : "ps";
+    let last = 0;
+    for (const m of String(text).matchAll(/\{(square|cross|circle|triangle|L1|R1|L2|R2|L3|R3)\}/g)) {
+      if (m.index > last) frag.append(text.slice(last, m.index));
+      const [label, name] = BUTTONS[platform][m[1]];
+      const kbd = document.createElement("kbd");
+      kbd.className = `btn btn-${platform} btn-${m[1].toLowerCase()}`;
+      kbd.textContent = label;
+      kbd.setAttribute("aria-label", name || label);
+      frag.append(kbd);
+      last = m.index + m[0].length;
+    }
+    if (last < text.length) frag.append(text.slice(last));
+    return frag;
+  }
 
   function el(tag, attrs = {}, children = []) {
     const node = document.createElement(tag);
@@ -101,7 +126,16 @@
     $("chapterSub").textContent = chapter.subtitle || "";
     const rubric = isRubric(chapter);
     $("onlyMissable").hidden = rubric;
-    $("showSpoilers").hidden = !rubric;
+    const hasSpoilerItems = chapter.sections.some((sec) =>
+      typeof sec.chapter === "number" || sec.items.some((i) => typeof i.chapter === "number"));
+    const hasCheckables = chapter.sections.some((sec) => !sec.info && sec.items.length);
+    $("showSpoilers").hidden = !rubric || !hasSpoilerItems;
+    $("hideDone").hidden = !hasCheckables;
+    $("resetChapter").hidden = !hasCheckables;
+    $("platformSwitch").hidden = !chapter.platformSwitch;
+    for (const b of $("platformSwitch").querySelectorAll("button")) {
+      b.setAttribute("aria-checked", String(b.dataset.platform === (prefs.platform === "xbox" ? "xbox" : "ps")));
+    }
     $("showSpoilers").setAttribute("aria-pressed", String(!!prefs.showSpoilers[chapter.id]));
     $("resetChapter").textContent = rubric ? "Vinkjes van deze rubriek wissen" : "Vinkjes van dit hoofdstuk wissen";
     const { total, done } = countChapter(chapter);
@@ -127,8 +161,8 @@
     const hidden = spoiler ? { "aria-hidden": "true" } : {};
     const textBits = [
       spoiler ? el("span", { class: "visually-hidden", text: "Verborgen spoiler." }) : null,
-      el("span", { class: "item-title", text: item.title, ...hidden }),
-      item.text ? el("span", { class: "item-text", text: item.text, ...hidden }) : null,
+      el("span", { class: "item-title", ...hidden }, rich(item.title)),
+      item.text ? el("span", { class: "item-text", ...hidden }, rich(item.text)) : null,
       item.image ? el("img", { src: item.image, alt: spoiler ? "" : (item.imageAlt || ""), loading: "lazy", ...hidden }) : null,
       isRubric(chapter) && typeof fromChapter === "number"
         ? el("span", { class: `item-meta${spoiler ? " is-spoiler" : ""}`, text: spoiler ? `Spoiler · vanaf hoofdstuk ${fromChapter}` : `Vanaf hoofdstuk ${fromChapter}` })
@@ -251,6 +285,14 @@
     };
     bindToggle("onlyMissable", "onlyMissable");
     bindToggle("hideDone", "hideDone");
+
+    for (const b of $("platformSwitch").querySelectorAll("button")) {
+      b.addEventListener("click", () => {
+        prefs.platform = b.dataset.platform;
+        save(PREFS_KEY, prefs);
+        render();
+      });
+    }
 
     $("showSpoilers").addEventListener("click", () => {
       if (!content) return;

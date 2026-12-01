@@ -8,7 +8,8 @@ Een onofficiële checklist-gids voor GTA VI, in het Nederlands. Per hoofdstuk zi
 
 - **Hoofdstuk 1 tot en met 5:** alles wat je moet doen voor het point of no return van elk hoofdstuk, met locaties, kluiscodes en tips.
 - **Verzamelobjecten:** elke soort, hoeveel er zijn, wat je nodig hebt voor 100% en een vinkje per kaartset.
-- **Voertuigen:** trackers en registreren uitgelegd, de beste auto’s voor je gratis registratie, gratis auto’s en geld verdienen met auto’s.
+- **Voertuigen:** trackers en registreren uitgelegd, de beste auto’s voor je gratis registratie, gratis auto’s, geld verdienen met auto’s en een afvinklijst van alle 277 voertuigen.
+- **Vechtcombo’s:** alle knopcombinaties voor vuistgevechten, met een schakelaar tussen PlayStation en Xbox.
 - **Tips & tricks:** stats trainen en onderhouden, alle permanente boosts, de beste wapens en hulpstukken, geld, de politie en handige bediening.
 - **Duidelijke markering** van alles wat na een hoofdstuk definitief verdwijnt.
 - **Aparte lijsten** met onbevestigde meldingen en met punten waar bronnen elkaar tegenspreken.

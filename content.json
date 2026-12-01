@@ -2965,6 +2965,170 @@
       ]
     },
     {
+      "id": "vechten",
+      "kind": "rubric",
+      "platformSwitch": true,
+      "title": "Vechtcombo’s",
+      "subtitle": "Alle knopcombinaties voor vuistgevechten, met het standaard besturingsschema",
+      "sections": [
+        {
+          "id": "basis",
+          "title": "Basis",
+          "info": true,
+          "items": [
+            {
+              "id": "aanval",
+              "title": "Aanval",
+              "text": "Druk {square} voor een stoot of trap."
+            },
+            {
+              "id": "zware-aanval",
+              "title": "Zware aanval",
+              "text": "Hou {square} ingedrukt voor een tragere, hardere klap."
+            },
+            {
+              "id": "vastzetten",
+              "title": "Vastzetten en cirkelen",
+              "text": "Hou {L2} ingedrukt om een tegenstander te viseren en rond hem te bewegen. Bij meerdere tegenstanders kun je het loslaten."
+            },
+            {
+              "id": "blokkeren",
+              "title": "Blokkeren",
+              "text": "Hou {cross} ingedrukt."
+            },
+            {
+              "id": "ontwijken",
+              "title": "Ontwijken",
+              "text": "Tik {cross} vlak voor de klap aankomt. Te vroeg drukken geeft geen ontwijking."
+            },
+            {
+              "id": "counter",
+              "title": "Counter",
+              "text": "Ontwijk met {cross} vlak voor de klap en druk meteen {square}."
+            },
+            {
+              "id": "ontwapenen",
+              "title": "Ontwapenen",
+              "text": "Kom dicht bij iemand met een vuurwapen en druk {square} om het wapen weg te slaan."
+            }
+          ]
+        },
+        {
+          "id": "grepen",
+          "title": "Grepen en worpen",
+          "info": true,
+          "items": [
+            {
+              "id": "grijpen",
+              "title": "Grijpen",
+              "text": "Hou {R2} ingedrukt. De meeste speciale moves beginnen met een greep."
+            },
+            {
+              "id": "vervolgaanval",
+              "title": "Vervolgaanval",
+              "text": "Druk {square} terwijl je iemand vasthoudt."
+            },
+            {
+              "id": "kwetsbaar",
+              "title": "Kwetsbare positie",
+              "text": "Hou {square} ingedrukt terwijl je iemand vasthoudt, bijvoorbeeld een wurggreep van achteren. Klaar voor een vervolgmove."
+            },
+            {
+              "id": "werpen",
+              "title": "Werpen",
+              "text": "Hou {R2} om te grijpen, duw de linkerstick in een richting en druk opnieuw {R2}."
+            },
+            {
+              "id": "wurggreep",
+              "title": "Wurggreep",
+              "text": "Hou {R2} om te grijpen, hou {square} ingedrukt en druk daarna snel herhaaldelijk {square} tot de tegenstander bewusteloos is."
+            },
+            {
+              "id": "takedown",
+              "title": "Stille takedown",
+              "text": "Sluip achter een nietsvermoedende vijand, hou {R2} ingedrukt en druk herhaaldelijk {square}."
+            }
+          ]
+        },
+        {
+          "id": "aanloop",
+          "title": "Aanloopaanvallen",
+          "info": true,
+          "items": [
+            {
+              "id": "spear",
+              "title": "Spear (Jason en Lucia)",
+              "text": "Klik {L3} om naar een vijand te sprinten en hou {square} ingedrukt als je hem bereikt. Een tackle die hem tegen de grond werkt."
+            },
+            {
+              "id": "dropkick",
+              "title": "Dropkick (alleen Jason)",
+              "text": "Hou {L3} ingedrukt om te lopen (niet aanklikken) en druk {square} als je de vijand bereikt."
+            },
+            {
+              "id": "flying-kick",
+              "title": "Vliegende trap (alleen Lucia)",
+              "text": "Hou {L3} ingedrukt om te lopen (niet aanklikken) en druk {square} als je de vijand bereikt. Lucia’s versie is een draaiende trap met één been."
+            }
+          ]
+        },
+        {
+          "id": "speciaal",
+          "title": "Speciale moves",
+          "info": true,
+          "items": [
+            {
+              "id": "suplex",
+              "title": "German suplex (alleen Jason)",
+              "text": "Grijp van achteren met {R2}, hou {square} kort ingedrukt en laat los, trek de linkerstick naar achteren en druk opnieuw {square}."
+            },
+            {
+              "id": "triangle-choke",
+              "title": "Flying triangle choke (alleen Lucia)",
+              "text": "Hou {R2} om van voren te grijpen, trek de linkerstick recht naar beneden, tik {square} en druk daarna snel herhaaldelijk {square}."
+            }
+          ]
+        },
+        {
+          "id": "tips-vechten",
+          "title": "Tips",
+          "info": true,
+          "items": [
+            {
+              "id": "classic",
+              "title": "Classic-besturing",
+              "text": "Speel je met het Classic-schema, dan zit aanvallen op {circle} en ontwijken en blokkeren op {square}. Alle combo’s hierboven gebruiken het standaardschema."
+            },
+            {
+              "id": "varianten",
+              "title": "Moves veranderen",
+              "text": "Welke aanval je krijgt, hangt af van de afstand, hoe snel je aanloopt en of je de knop tikt of vasthoudt."
+            },
+            {
+              "id": "uithouding",
+              "title": "Vechten kost uithoudingsvermogen",
+              "text": "Hou je uithoudingsvermogen in het oog tijdens lange gevechten."
+            },
+            {
+              "id": "profiel",
+              "title": "Goed voor je Criminal Profile",
+              "text": "Vuistgevechten zijn zelden dodelijk. Ze zijn de veiligste manier om iemand uit te schakelen zonder je Criminal Profile te beschadigen."
+            },
+            {
+              "id": "slagwapens",
+              "title": "Slagwapens",
+              "text": "Kies een honkbalknuppel, mes of boksbeugel in je loadout (hou {L1}) en vecht met dezelfde knoppen als met je vuisten."
+            },
+            {
+              "id": "challenge-trofee",
+              "title": "Challenge en trofee",
+              "text": "De challenge Melee Combat vraagt vijf kills of knock-outs op rij met slagwapens zonder te sterven (knock-outs tellen). Voor de trofee Ten Pin sla je binnen een minuut tien voetgangers omver vanop een fiets: rij over een druk voetpad en druk {square} bij elke voorbijganger."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "tips",
       "kind": "rubric",
       "title": "Tips & tricks",

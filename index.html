@@ -45,6 +45,10 @@
         <input type="search" id="search" placeholder="Zoek in de hele gids" autocomplete="off">
       </label>
       <div class="toggles">
+        <div class="platform" id="platformSwitch" role="radiogroup" aria-label="Controller" hidden>
+          <button type="button" role="radio" data-platform="ps" aria-checked="true">PlayStation</button>
+          <button type="button" role="radio" data-platform="xbox" aria-checked="false">Xbox</button>
+        </div>
         <button type="button" class="toggle" id="onlyMissable" aria-pressed="false">Verdwijnt na hoofdstuk</button>
         <button type="button" class="toggle" id="showSpoilers" aria-pressed="false" hidden>Spoilers weergeven</button>
         <button type="button" class="toggle" id="hideDone" aria-pressed="false">Verberg afgevinkt</button>
