@@ -2193,8 +2193,8 @@
                 "en": "Unique playlists: both"
               },
               "text": {
-                "nl": "Twee verborgen radioplaylists.",
-                "en": "Two hidden radio playlists."
+                "nl": "Twee verborgen playlists: The Sniper of La Perle en The Vault Radio. Hoe je ze vrijspeelt, staat in de rubriek Radio.",
+                "en": "Two hidden playlists: The Sniper of La Perle and The Vault Radio. How to unlock them is in the Radio section."
               }
             },
             {
@@ -9222,6 +9222,343 @@
         }
       ],
       "group": "info"
+    },
+    {
+      "id": "radio",
+      "kind": "rubric",
+      "group": "info",
+      "title": "Radio",
+      "subtitle": {
+        "nl": "Welke zender kies je voor welk muziekgenre?",
+        "en": "Which station to pick for which music genre?"
+      },
+      "sections": [
+        {
+          "id": "over",
+          "title": {
+            "nl": "Zo werkt de radio",
+            "en": "How the radio works"
+          },
+          "items": [
+            {
+              "id": "r-bediening",
+              "title": {
+                "nl": "Zender kiezen",
+                "en": "Picking a station"
+              },
+              "text": {
+                "nl": "Hou de D-pad naar links ingedrukt in een voertuig of bij een radio, en wissel van zender met L1/LB en R1/RB. Te voet luister je via de koptelefoon of oortjes van je smartphone.",
+                "en": "Hold left on the D-pad in a vehicle or at a radio, and switch stations with L1/LB and R1/RB. On foot you can listen through your smartphone’s headphones or earbuds."
+              }
+            },
+            {
+              "id": "r-aantal",
+              "title": {
+                "nl": "22 zenders en 2 extra playlists",
+                "en": "22 stations and 2 extra playlists"
+              },
+              "text": {
+                "nl": "Het spel heeft 22 vaste radiozenders, waarvan twee praatzenders. Daarnaast zijn er twee playlists die je eerst moet vrijspelen (zie onderaan). In het On Demand-menu vind je ook podcasts.",
+                "en": "The game has 22 regular radio stations, two of them talk stations. There are also two playlists you have to unlock first (see the bottom of this page). The On Demand menu also has podcasts."
+              }
+            },
+            {
+              "id": "r-tip-posters",
+              "title": {
+                "nl": "Tip: hou zelf bij welke posters je scande",
+                "en": "Tip: keep track of which posters you scanned"
+              },
+              "text": {
+                "nl": "Het spel toont niet welke van de vier posters voor The Sniper of La Perle je al hebt gescand. Je voortgang staat onder Progress › Collections › Exploration › Unique Playlists.",
+                "en": "The game doesn’t show which of the four Sniper of La Perle posters you’ve already scanned. Your progress is under Progress › Collections › Exploration › Unique Playlists."
+              },
+              "chapter": 3
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "pop",
+          "title": {
+            "nl": "Pop en jaren 80",
+            "en": "Pop and the ’80s"
+          },
+          "items": [
+            {
+              "id": "r-flash",
+              "title": "Flash FM",
+              "text": {
+                "nl": "Hedendaagse pop. Onder meer Charli xcx, Dua Lipa, Kylie Minogue en MGMT.",
+                "en": "Modern pop. Includes Charli xcx, Dua Lipa, Kylie Minogue and MGMT."
+              }
+            },
+            {
+              "id": "r-vicecity",
+              "title": "Vice City FM",
+              "text": {
+                "nl": "Pop en new wave uit de jaren 80. Onder meer Depeche Mode, Simple Minds, Tears for Fears en Tina Turner.",
+                "en": "’80s pop and new wave. Includes Depeche Mode, Simple Minds, Tears for Fears and Tina Turner."
+              }
+            },
+            {
+              "id": "r-emotion",
+              "title": "Emotion 98.3",
+              "text": {
+                "nl": "Powerballads en softrock. Onder meer Phil Collins, Roxette, Genesis en George Michael.",
+                "en": "Power ballads and soft rock. Includes Phil Collins, Roxette, Genesis and George Michael."
+              }
+            },
+            {
+              "id": "r-kaleidoscope",
+              "title": "Kaleidoscope FM",
+              "text": {
+                "nl": "Synthpop en eclectische dance uit alle hoeken van de wereld. Onder meer Laibach, Sylvie Vartan, Touré Kunda en Marianne Rosenberg.",
+                "en": "Synth-pop and eclectic dance from around the world. Includes Laibach, Sylvie Vartan, Touré Kunda and Marianne Rosenberg."
+              }
+            },
+            {
+              "id": "r-stockyard",
+              "title": "Stockyard FM",
+              "text": {
+                "nl": "Indie, dance-pop en electronica. Onder meer LCD Soundsystem, Caribou, Hot Chip en Måneskin.",
+                "en": "Indie, dance-pop and electronica. Includes LCD Soundsystem, Caribou, Hot Chip and Måneskin."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "hiphop",
+          "title": {
+            "nl": "Hiphop en R&B",
+            "en": "Hip-hop and R&B"
+          },
+          "items": [
+            {
+              "id": "r-vcrr",
+              "title": "VCRR",
+              "text": {
+                "nl": "Hedendaagse hiphop en trap. Onder meer Drake, Migos, Pop Smoke en Travis Scott.",
+                "en": "Modern hip-hop and trap. Includes Drake, Migos, Pop Smoke and Travis Scott."
+              }
+            },
+            {
+              "id": "r-dirtysouth",
+              "title": "Dirty South Classics",
+              "text": {
+                "nl": "Southern hiphop uit de jaren 90 en 2000. Onder meer OutKast, Lil Wayne, Gucci Mane en Rick Ross.",
+                "en": "’90s and ’00s Southern hip-hop. Includes OutKast, Lil Wayne, Gucci Mane and Rick Ross."
+              }
+            },
+            {
+              "id": "r-honey",
+              "title": "Honey FM",
+              "text": {
+                "nl": "R&B en soul. Onder meer D’Angelo, Mariah Carey, TLC en Rick James.",
+                "en": "R&B and soul. Includes D’Angelo, Mariah Carey, TLC and Rick James."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "rock",
+          "title": {
+            "nl": "Rock en metal",
+            "en": "Rock and metal"
+          },
+          "items": [
+            {
+              "id": "r-vrock",
+              "title": "V-Rock",
+              "text": {
+                "nl": "Klassieke rock en hardrock. Onder meer Queen, Bon Jovi, Def Leppard en Tom Petty.",
+                "en": "Classic rock and hard rock. Includes Queen, Bon Jovi, Def Leppard and Tom Petty."
+              }
+            },
+            {
+              "id": "r-chamber",
+              "title": "The Chamber 106.6",
+              "text": {
+                "nl": "Metal. Onder meer Black Sabbath, Metallica, Slayer en Megadeth.",
+                "en": "Metal. Includes Black Sabbath, Metallica, Slayer and Megadeth."
+              }
+            },
+            {
+              "id": "r-thrillbilly",
+              "title": "Thrillbilly Mud Club Radio",
+              "text": {
+                "nl": "Rock en nu-metal. Onder meer Linkin Park en Korn. Vermeld door één bron, mogelijk alleen te horen bij de Mud Club.",
+                "en": "Rock and nu-metal. Includes Linkin Park and Korn. Listed by one source, possibly only heard at the Mud Club."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "dance",
+          "title": {
+            "nl": "Dance en elektronisch",
+            "en": "Dance and electronic"
+          },
+          "items": [
+            {
+              "id": "r-circoloco",
+              "title": "CircoLoco Records Radio",
+              "text": {
+                "nl": "House en techno van het Ibiza-label. Onder meer Skream, Chris Stussy, Seth Troxler en Prospa.",
+                "en": "House and techno from the Ibiza label. Includes Skream, Chris Stussy, Seth Troxler and Prospa."
+              }
+            },
+            {
+              "id": "r-worldwide",
+              "title": "Worldwide FM",
+              "text": {
+                "nl": "House, jazz en worldbeat. Onder meer Jamiroquai, Floating Points, Roberta Flack en Digable Planets.",
+                "en": "House, jazz and worldbeat. Includes Jamiroquai, Floating Points, Roberta Flack and Digable Planets."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "latin",
+          "title": {
+            "nl": "Latin, Afro en reggae",
+            "en": "Latin, Afro and reggae"
+          },
+          "items": [
+            {
+              "id": "r-cocoteo",
+              "title": "Cocoteo FM",
+              "text": {
+                "nl": "Reggaeton en Latin pop. Onder meer Bad Bunny, Rosalía, Romeo Santos en Farruko.",
+                "en": "Reggaeton and Latin pop. Includes Bad Bunny, Rosalía, Romeo Santos and Farruko."
+              }
+            },
+            {
+              "id": "r-laola",
+              "title": "Radio La Ola",
+              "text": {
+                "nl": "Salsa. Onder meer Celia Cruz, Héctor Lavoe, Willie Colón & Rubén Blades en Oscar D’León.",
+                "en": "Salsa. Includes Celia Cruz, Héctor Lavoe, Willie Colón & Rubén Blades and Oscar D’León."
+              }
+            },
+            {
+              "id": "r-afrobank",
+              "title": "AfroBank FM",
+              "text": {
+                "nl": "Afrobeats en Afrikaanse klassiekers. Onder meer Burna Boy, Hugh Masekela, Manu Dibango en Oumou Sangaré.",
+                "en": "Afrobeats and African classics. Includes Burna Boy, Hugh Masekela, Manu Dibango and Oumou Sangaré."
+              }
+            },
+            {
+              "id": "r-onu",
+              "title": "Radio On-U",
+              "text": {
+                "nl": "Reggae en dub. Onder meer Horace Andy, Gregory Isaacs, King Jammy en Augustus Pablo.",
+                "en": "Reggae and dub. Includes Horace Andy, Gregory Isaacs, King Jammy and Augustus Pablo."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "roots",
+          "title": {
+            "nl": "Country, blues, jazz en klassiek",
+            "en": "Country, blues, jazz and classical"
+          },
+          "items": [
+            {
+              "id": "r-backcountry",
+              "title": "Back Country Radio",
+              "text": {
+                "nl": "Country en southern rock. Onder meer Waylon Jennings, Hank Williams Jr., George Strait en Tammy Wynette.",
+                "en": "Country and Southern rock. Includes Waylon Jennings, Hank Williams Jr., George Strait and Tammy Wynette."
+              }
+            },
+            {
+              "id": "r-gloriana",
+              "title": "Gloriana Blues Radio",
+              "text": {
+                "nl": "Blues. Onder meer Muddy Waters, Howlin’ Wolf, B.B. King en John Lee Hooker.",
+                "en": "Blues. Includes Muddy Waters, Howlin’ Wolf, B.B. King and John Lee Hooker."
+              }
+            },
+            {
+              "id": "r-jazz",
+              "title": "Leonida Jazz Radio",
+              "text": {
+                "nl": "Jazz en fusion. Onder meer Miles Davis, Weather Report, Return to Forever en Stanley Clarke.",
+                "en": "Jazz and fusion. Includes Miles Davis, Weather Report, Return to Forever and Stanley Clarke."
+              }
+            },
+            {
+              "id": "r-symphony",
+              "title": "Symphony FM",
+              "text": {
+                "nl": "Klassieke muziek. Onder meer Beethoven, Mahler, Tsjaikovski en Sibelius.",
+                "en": "Classical music. Includes Beethoven, Mahler, Tsjaikovski and Sibelius."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "praat",
+          "title": {
+            "nl": "Praatradio",
+            "en": "Talk radio"
+          },
+          "items": [
+            {
+              "id": "r-wipe",
+              "title": "The Wipe",
+              "text": {
+                "nl": "Praatprogramma’s en discussie, met de bekende satirische reclames.",
+                "en": "Talk shows and discussion, with the usual satirical ads."
+              }
+            },
+            {
+              "id": "r-wktt",
+              "title": "WKTT",
+              "text": {
+                "nl": "Commentaar en praatradio in de stijl van de vroegere GTA-praatzenders.",
+                "en": "Commentary and talk radio in the style of earlier GTA talk stations."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "playlists",
+          "title": {
+            "nl": "Extra playlists om vrij te spelen",
+            "en": "Extra playlists to unlock"
+          },
+          "items": [
+            {
+              "id": "r-sniper",
+              "title": "The Sniper of La Perle",
+              "chapter": 3,
+              "text": {
+                "nl": "Haïtiaanse kompa en hiphop, onder meer Wyclef Jean, Kodak Black, Emeline Michel en Barikad Crew. Scan met WAiNK vier posters: bij de kassa van Aunt Zola’s Soul Food, op de tafel naast de ingang van Twa Ponya Tattoo en op de toonbank van Drip Drops (alle drie in La Perle), en op een kist in de oostelijke opnamecabine op de tweede verdieping van Jack of Hearts in Crosstown. Daarna te beluisteren via On Demand. Telt mee voor 100%.",
+                "en": "Haitian kompa and hip-hop, including Wyclef Jean, Kodak Black, Emeline Michel and Barikad Crew. Scan four posters with WAiNK: by the cashier at Aunt Zola’s Soul Food, on the table by the entrance of Twa Ponya Tattoo and on the counter at Drip Drops (all three in La Perle), and on a crate in the eastern recording booth on the second floor of Jack of Hearts in Crosstown. Then listen via On Demand. Counts towards 100%."
+              }
+            },
+            {
+              "id": "r-vault",
+              "title": "The Vault Radio",
+              "chapter": 3,
+              "text": {
+                "nl": "House en techno, onder meer DJ Koze, Bob Moses en Róisín Murphy. Scan met WAiNK de rode poster net binnen de ingang van nachtclub The Vault in Downtown Vice City. Daarna staat de zender gewoon tussen de andere. Telt mee voor 100%.",
+                "en": "House and techno, including DJ Koze, Bob Moses and Róisín Murphy. Scan the red poster just inside the entrance of The Vault nightclub in Downtown Vice City with WAiNK. The station then appears among the others. Counts towards 100%."
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "eastereggs",
