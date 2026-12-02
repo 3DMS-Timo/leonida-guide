@@ -17,7 +17,7 @@
   let content = null;
   let progress = load(PROGRESS_KEY, {});
   let prefs = Object.assign(
-    { group: null, chapter: null, lastByGroup: {}, onlyMissable: false, hideDone: false, open: {}, showSpoilers: {}, platform: "ps" },
+    { group: null, chapter: null, lastByGroup: {}, onlyMissable: false, hideDone: false, open: {}, showSpoilers: {}, platform: "ps", scheme: "default" },
     load(PREFS_KEY, {})
   );
   for (const k of ["open", "showSpoilers", "lastByGroup"]) if (!prefs[k]) prefs[k] = {};
@@ -58,6 +58,7 @@
       loadFail: (m) => `The guide couldn’t be loaded (${m}). Check that content.json is valid JSON and reload the page.`,
       relockConfirm: "Only show Chapter 1 again? Your ticks are kept.", resetConfirm: (t) => `Clear all ticks for ${t}?`,
       btnNames: { square: "Square", cross: "Cross", circle: "Circle", triangle: "Triangle" }, locale: "en-GB",
+      scheme: "Control scheme", leftStick: "left stick", rightStick: "right stick",
     },
     nl: {
       appName: "Leonida Gids", banner: "Deze gids kan spoilers bevatten", loading: "Gids laden…",
@@ -90,6 +91,7 @@
       loadFail: (m) => `De gids kon niet geladen worden (${m}). Controleer of content.json geldige JSON is en herlaad de pagina.`,
       relockConfirm: "Alleen Hoofdstuk 1 nog tonen? Je vinkjes blijven bewaard.", resetConfirm: (t) => `Alle vinkjes van ${t} wissen?`,
       btnNames: { square: "Vierkant", cross: "Kruis", circle: "Cirkel", triangle: "Driehoek" }, locale: "nl-BE",
+      scheme: "Besturingsschema", leftStick: "linkerstick", rightStick: "rechterstick",
     },
   };
   const T = () => STR[prefs.lang];
@@ -100,11 +102,94 @@
     const t = T();
     document.documentElement.lang = prefs.lang;
     document.title = t.appName;
+    renderTitle(t.appName);
     for (const node of document.querySelectorAll("[data-i18n]")) node.textContent = t[node.dataset.i18n];
     for (const node of document.querySelectorAll("[data-i18n-ph]")) node.setAttribute("placeholder", t[node.dataset.i18nPh]);
     for (const node of document.querySelectorAll("[data-i18n-aria]")) node.setAttribute("aria-label", t[node.dataset.i18nAria]);
     for (const b of document.querySelectorAll("#langSwitch button")) b.setAttribute("aria-checked", String(b.dataset.lang === prefs.lang));
   }
+
+  // ---------- Neontitel ----------
+  // De titel bestaat uit losse letters, zodat ook één "kapotte buis" kan flikkeren.
+  const titleEl = document.querySelector("h1");
+  function renderTitle(name) {
+    if (titleEl.dataset.name === name) return;
+    titleEl.dataset.name = name;
+    const sr = document.createElement("span");
+    sr.className = "visually-hidden";
+    sr.textContent = name;
+    const neon = document.createElement("span");
+    neon.className = "neon";
+    neon.setAttribute("aria-hidden", "true");
+    let i = 0;
+    name.split(" ").forEach((word, wi) => {
+      if (wi) neon.append(" ");
+      const w = document.createElement("span");
+      w.className = "w";
+      for (const ch of word) {
+        const l = document.createElement("span");
+        l.className = "l";
+        l.style.setProperty("--i", i++);
+        l.textContent = ch;
+        w.append(l);
+      }
+      neon.append(w);
+    });
+    titleEl.replaceChildren(sr, neon);
+  }
+
+  // Af en toe een andere neonstoring, nooit twee keer na elkaar dezelfde.
+  const NEON_FX = ["stutter", "buzz", "buzz2", "surge", "wave", "dropout"];
+  let neonTimer = null, lastFx = null;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const pick = (list) => list[Math.floor(Math.random() * list.length)];
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  function runNeonFx(name) {
+    const neon = titleEl.querySelector(".neon");
+    if (!neon) return;
+    const letters = [...neon.querySelectorAll(".l")].filter((l) => l.textContent.trim());
+    const words = [...neon.querySelectorAll(".w")];
+    let targets = [], cls = `fx-${name}`, dur = 1000;
+    if (name === "stutter") {
+      targets = [neon]; dur = 900;
+    } else if (name === "surge") {
+      neon.style.setProperty("--surge", pick(["var(--orange)", "var(--yellow)", "var(--pink)"]));
+      targets = [neon]; dur = 2200;
+    } else if (name === "buzz") {
+      targets = [pick(letters)]; dur = 1800;
+    } else if (name === "buzz2") {
+      const a = pick(letters);
+      const b = pick(letters.filter((l) => l !== a));
+      a.classList.add("fx-buzz");
+      targets = [b]; cls = "fx-buzz-alt"; dur = 1800;
+      setTimeout(() => a.classList.remove("fx-buzz"), dur + 200);
+    } else if (name === "wave") {
+      const n = letters.length, reverse = Math.random() < 0.5;
+      neon.style.setProperty("--step", `${Math.round(rnd(45, 85))}ms`);
+      letters.forEach((l, i) => l.style.setProperty("--d", reverse ? n - 1 - i : i));
+      targets = letters; dur = 600 + n * 90;
+    } else if (name === "dropout") {
+      targets = [pick(words)]; dur = 2000;
+    }
+    for (const t of targets) t.classList.add(cls);
+    setTimeout(() => { for (const t of targets) t.classList.remove(cls); }, dur + 200);
+  }
+
+  function scheduleNeon(first) {
+    clearTimeout(neonTimer);
+    neonTimer = setTimeout(() => {
+      if (!document.hidden && !reduceMotion.matches) {
+        const name = pick(NEON_FX.filter((f) => f !== lastFx));
+        lastFx = name;
+        runNeonFx(name);
+      }
+      scheduleNeon(false);
+    }, first ? rnd(7000, 14000) : rnd(9000, 28000));
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) clearTimeout(neonTimer); else scheduleNeon(false);
+  });
 
   // ---------- Hulpfuncties ----------
   const keyFor = (chapter, item) => `${chapter.id}:${item.id}`;
@@ -136,21 +221,31 @@
     xbox: { square: ["X"], cross: ["A"], circle: ["B"], triangle: ["Y"],
             L1: ["LB"], R1: ["RB"], L2: ["LT"], R2: ["RT"], L3: ["LS"], R3: ["RS"] },
   };
+  // Vechtacties per besturingsschema, uitgedrukt in PlayStation-knoppen.
+  const SCHEMES = {
+    default:  { attack: "square", dodge: "cross",  lock: "L2", grab: "R2", run: "L3",    loadout: "L1", move: "leftStick" },
+    classic:  { attack: "circle", dodge: "square", lock: "L2", grab: "R2", run: "cross", loadout: "L1", move: "leftStick" },
+    lefthand: { attack: "square", dodge: "cross",  lock: "R2", grab: "L2", run: "R3",    loadout: "R1", move: "rightStick" },
+  };
   function rich(value) {
     const text = L(value);
     const frag = document.createDocumentFragment();
     const platform = prefs.platform === "xbox" ? "xbox" : "ps";
     let last = 0;
-    for (const m of String(text).matchAll(/\{(square|cross|circle|triangle|L1|R1|L2|R2|L3|R3)\}/g)) {
+    const scheme = SCHEMES[prefs.scheme] || SCHEMES.default;
+    for (const m of String(text).matchAll(/\{(square|cross|circle|triangle|L1|R1|L2|R2|L3|R3|attack|dodge|lock|grab|run|loadout|move)\}/g)) {
       if (m.index > last) frag.append(text.slice(last, m.index));
-      const [label] = BUTTONS[platform][m[1]];
-      const name = platform === "ps" ? T().btnNames[m[1]] : null;
+      last = m.index + m[0].length;
+      let key = m[1];
+      if (scheme[key]) key = scheme[key];
+      if (key === "leftStick" || key === "rightStick") { frag.append(T()[key]); continue; }
+      const [label] = BUTTONS[platform][key];
+      const name = platform === "ps" ? T().btnNames[key] : null;
       const kbd = document.createElement("kbd");
-      kbd.className = `btn btn-${platform} btn-${m[1].toLowerCase()}`;
+      kbd.className = `btn btn-${platform} btn-${key.toLowerCase()}`;
       kbd.textContent = label;
       kbd.setAttribute("aria-label", name || label);
       frag.append(kbd);
-      last = m.index + m[0].length;
     }
     if (last < text.length) frag.append(text.slice(last));
     return frag;
@@ -277,7 +372,12 @@
     $("hideDone").hidden = !hasCheckables;
     $("resetChapter").hidden = !hasCheckables;
     $("resetChapter").textContent = rubric ? T().resetRubric : T().resetChapter;
-    $("platformSwitch").hidden = overview || !chapter.platformSwitch;
+    const controls = !overview && !!(chapter.controlSwitch || chapter.platformSwitch);
+    $("platformSwitch").hidden = !controls;
+    $("schemeSwitch").hidden = !controls;
+    for (const b of $("schemeSwitch").querySelectorAll("button")) {
+      b.setAttribute("aria-checked", String(b.dataset.scheme === (SCHEMES[prefs.scheme] ? prefs.scheme : "default")));
+    }
     for (const b of $("platformSwitch").querySelectorAll("button")) {
       b.setAttribute("aria-checked", String(b.dataset.platform === (prefs.platform === "xbox" ? "xbox" : "ps")));
     }
@@ -536,6 +636,14 @@
       });
     }
 
+    for (const b of $("schemeSwitch").querySelectorAll("button")) {
+      b.addEventListener("click", () => {
+        prefs.scheme = b.dataset.scheme;
+        save(PREFS_KEY, prefs);
+        render();
+      });
+    }
+
     $("showSpoilers").addEventListener("click", () => {
       const chapter = currentChapter();
       if (!content || !chapter) return;
@@ -642,6 +750,7 @@
   }
 
   applyStatic();
+  scheduleNeon(true);
   setupInstall();
   setupControls();
   loadContent();

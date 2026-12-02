@@ -36,7 +36,7 @@
           <button type="button" role="radio" data-lang="nl" aria-checked="false">NL</button>
         </div>
       </div>
-      <h1 data-i18n="appName">Leonida Guide</h1>
+      <h1>Leonida Guide</h1>
       <nav class="top-links" id="topLinks" data-i18n-aria="navLinks" aria-label="External links" hidden></nav>
       <nav class="groups" id="groupTabs" data-i18n-aria="navGroups" aria-label="Categories"></nav>
       <nav class="chapters" id="chapterTabs" data-i18n-aria="navParts" aria-label="Sections"></nav>
@@ -55,6 +55,11 @@
         <div class="platform" id="platformSwitch" role="radiogroup" data-i18n-aria="controller" aria-label="Controller" hidden>
           <button type="button" role="radio" data-platform="ps" aria-checked="true">PlayStation</button>
           <button type="button" role="radio" data-platform="xbox" aria-checked="false">Xbox</button>
+        </div>
+        <div class="platform scheme" id="schemeSwitch" role="radiogroup" data-i18n-aria="scheme" aria-label="Control scheme" hidden>
+          <button type="button" role="radio" data-scheme="default" aria-checked="true">Default</button>
+          <button type="button" role="radio" data-scheme="classic" aria-checked="false">Classic</button>
+          <button type="button" role="radio" data-scheme="lefthand" aria-checked="false">Left-Handed</button>
         </div>
         <button type="button" class="toggle" id="onlyMissable" aria-pressed="false" data-i18n="onlyMissable">Missable before chapter ends</button>
         <button type="button" class="toggle" id="showSpoilers" aria-pressed="false" hidden data-i18n="showSpoilers">Show spoilers</button>

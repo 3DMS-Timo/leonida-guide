@@ -193,6 +193,54 @@ h1 {
   32%  { opacity: 1; }
 }
 
+/* Af en toe een neonstoring in de titel */
+h1 .neon, h1 .w { display: inline; }
+h1 .w { white-space: nowrap; }
+.fx-stutter { animation: fx-stutter .9s steps(1, end); }
+.fx-surge { animation: fx-surge 2.2s ease-in-out; }
+.fx-buzz { animation: fx-buzz 1.8s steps(1, end); }
+.fx-buzz-alt { animation: fx-buzz-alt 1.8s steps(1, end) .25s; }
+.fx-wave { animation: fx-wave .5s steps(1, end) calc(var(--d, 0) * var(--step, 60ms)); }
+.fx-dropout { animation: fx-dropout 2s steps(1, end); }
+@keyframes fx-stutter {
+  10% { opacity: .2; text-shadow: none; }
+  18% { opacity: 1; }
+  30% { opacity: .35; text-shadow: none; }
+  36% { opacity: 1; }
+}
+@keyframes fx-surge {
+  45% {
+    color: #FFF8EE;
+    text-shadow: 0 0 3px #fff, 0 0 12px var(--surge, var(--orange)), 0 0 28px var(--surge, var(--orange)), 0 0 60px var(--glow-magenta);
+  }
+}
+@keyframes fx-buzz {
+  8%  { opacity: .15; text-shadow: none; }
+  14% { opacity: 1; }
+  20% { opacity: .15; text-shadow: none; }
+  24% { opacity: .8; }
+  30% { opacity: .15; text-shadow: none; }
+  56% { opacity: 1; }
+  62% { opacity: .3; text-shadow: none; }
+  66% { opacity: 1; }
+}
+@keyframes fx-buzz-alt {
+  12% { opacity: .2; text-shadow: none; }
+  40% { opacity: 1; }
+  44% { opacity: .2; text-shadow: none; }
+  48% { opacity: 1; }
+}
+@keyframes fx-wave {
+  0%  { opacity: .25; text-shadow: none; }
+  60% { opacity: 1; }
+}
+@keyframes fx-dropout {
+  5%  { opacity: .12; text-shadow: none; }
+  70% { opacity: 1; }
+  74% { opacity: .3; text-shadow: none; }
+  80% { opacity: 1; }
+}
+
 .top-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: 0 0 1rem; }
 .top-links[hidden] { display: none; }
 .top-links a {
@@ -627,6 +675,6 @@ kbd.btn-ps.btn-square, kbd.btn-ps.btn-cross, kbd.btn-ps.btn-circle, kbd.btn-ps.b
   .search { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  h1 { animation: none; }
+  h1, h1 .neon, h1 .l, h1 .w { animation: none !important; }
   .horizon-fill, .item input, .chapters button, .search input { transition: none; }
 }

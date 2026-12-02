@@ -10,7 +10,7 @@ The guide is split into four categories:
 
 - **Chapters:** for chapters 1 to 5, everything to do before each point of no return, with locations, safe codes and tips.
 - **Collect:** collectibles and what counts for 100%, all 277 vehicles, every unique weapon and where to find it, and the full animal log.
-- **Info & tips:** every known safe code, fight combos with a PlayStation/Xbox switch, tips & tricks (stats, permanent boosts, weapons, money, police, controls) and easter eggs.
+- **Info & tips:** every known safe code, fight combos for every control scheme (Default, Classic, Left-Handed) with a PlayStation/Xbox switch, tips & tricks (stats, permanent boosts, weapons, money, police, controls) and easter eggs.
 - **Progress:** your progress per chapter and section at a glance, plus a backup of your ticks.
 
 You’ll also find clear markers for everything that disappears after a chapter, lists of unconfirmed reports and conflicting sources, and a link to an interactive map. The guide is updated regularly.

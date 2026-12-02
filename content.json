@@ -7920,14 +7920,13 @@
     {
       "id": "vechten",
       "kind": "rubric",
-      "platformSwitch": true,
       "title": {
         "nl": "Vechtcombo’s",
         "en": "Fight combos"
       },
       "subtitle": {
-        "nl": "Alle knopcombinaties voor vuistgevechten, met het standaard besturingsschema",
-        "en": "Every button combination for fist fights, using the default control scheme"
+        "nl": "Alle knopcombinaties voor vuistgevechten, voor elk besturingsschema",
+        "en": "Every button combination for fist fights, for every control scheme"
       },
       "sections": [
         {
@@ -7945,8 +7944,8 @@
                 "en": "Attack"
               },
               "text": {
-                "nl": "Druk {square} voor een stoot of trap.",
-                "en": "Press {square} for a punch or kick."
+                "nl": "Druk {attack} voor een stoot of trap.",
+                "en": "Press {attack} for a punch or kick."
               }
             },
             {
@@ -7956,8 +7955,8 @@
                 "en": "Heavy attack"
               },
               "text": {
-                "nl": "Hou {square} ingedrukt voor een tragere, hardere klap.",
-                "en": "Hold {square} for a slower, harder hit."
+                "nl": "Hou {attack} ingedrukt voor een tragere, hardere klap.",
+                "en": "Hold {attack} for a slower, harder hit."
               }
             },
             {
@@ -7967,8 +7966,8 @@
                 "en": "Lock on and strafe"
               },
               "text": {
-                "nl": "Hou {L2} ingedrukt om een tegenstander te viseren en rond hem te bewegen. Bij meerdere tegenstanders kun je het loslaten.",
-                "en": "Hold {L2} to target an opponent and circle around them. Against several opponents you can let go."
+                "nl": "Hou {lock} ingedrukt om een tegenstander te viseren en rond hem te bewegen. Bij meerdere tegenstanders kun je het loslaten.",
+                "en": "Hold {lock} to target an opponent and circle around them. Against several opponents you can let go."
               }
             },
             {
@@ -7978,8 +7977,8 @@
                 "en": "Block"
               },
               "text": {
-                "nl": "Hou {cross} ingedrukt.",
-                "en": "Hold {cross}."
+                "nl": "Hou {dodge} ingedrukt.",
+                "en": "Hold {dodge}."
               }
             },
             {
@@ -7989,16 +7988,16 @@
                 "en": "Dodge"
               },
               "text": {
-                "nl": "Tik {cross} vlak voor de klap aankomt. Te vroeg drukken geeft geen ontwijking.",
-                "en": "Tap {cross} just before the hit lands. Pressing too early doesn’t dodge."
+                "nl": "Tik {dodge} vlak voor de klap aankomt. Te vroeg drukken geeft geen ontwijking.",
+                "en": "Tap {dodge} just before the hit lands. Pressing too early doesn’t dodge."
               }
             },
             {
               "id": "counter",
               "title": "Counter",
               "text": {
-                "nl": "Ontwijk met {cross} vlak voor de klap en druk meteen {square}.",
-                "en": "Dodge with {cross} just before the hit and press {square} right away."
+                "nl": "Ontwijk met {dodge} vlak voor de klap en druk meteen {attack}.",
+                "en": "Dodge with {dodge} just before the hit and press {attack} right away."
               }
             },
             {
@@ -8008,8 +8007,8 @@
                 "en": "Disarm"
               },
               "text": {
-                "nl": "Kom dicht bij iemand met een vuurwapen en druk {square} om het wapen weg te slaan.",
-                "en": "Get close to someone holding a gun and press {square} to knock it away."
+                "nl": "Kom dicht bij iemand met een vuurwapen en druk {attack} om het wapen weg te slaan.",
+                "en": "Get close to someone holding a gun and press {attack} to knock it away."
               }
             }
           ]
@@ -8029,8 +8028,8 @@
                 "en": "Grapple"
               },
               "text": {
-                "nl": "Hou {R2} ingedrukt. De meeste speciale moves beginnen met een greep.",
-                "en": "Hold {R2}. Most special moves start with a grapple."
+                "nl": "Hou {grab} ingedrukt. De meeste speciale moves beginnen met een greep.",
+                "en": "Hold {grab}. Most special moves start with a grapple."
               }
             },
             {
@@ -8040,8 +8039,8 @@
                 "en": "Follow-up attack"
               },
               "text": {
-                "nl": "Druk {square} terwijl je iemand vasthoudt.",
-                "en": "Press {square} while holding someone."
+                "nl": "Druk {attack} terwijl je iemand vasthoudt.",
+                "en": "Press {attack} while holding someone."
               }
             },
             {
@@ -8051,8 +8050,8 @@
                 "en": "Vulnerable position"
               },
               "text": {
-                "nl": "Hou {square} ingedrukt terwijl je iemand vasthoudt, bijvoorbeeld een wurggreep van achteren. Klaar voor een vervolgmove.",
-                "en": "Hold {square} while holding someone, for example a chokehold from behind. Ready for a follow-up move."
+                "nl": "Hou {attack} ingedrukt terwijl je iemand vasthoudt, bijvoorbeeld een wurggreep van achteren. Klaar voor een vervolgmove.",
+                "en": "Hold {attack} while holding someone, for example a chokehold from behind. Ready for a follow-up move."
               }
             },
             {
@@ -8062,8 +8061,8 @@
                 "en": "Throw"
               },
               "text": {
-                "nl": "Hou {R2} om te grijpen, duw de linkerstick in een richting en druk opnieuw {R2}.",
-                "en": "Hold {R2} to grab, flick the left stick in a direction and press {R2} again."
+                "nl": "Hou {grab} om te grijpen, duw de {move} in een richting en druk opnieuw {grab}.",
+                "en": "Hold {grab} to grab, flick the {move} in a direction and press {grab} again."
               }
             },
             {
@@ -8073,8 +8072,8 @@
                 "en": "Chokehold"
               },
               "text": {
-                "nl": "Hou {R2} om te grijpen, hou {square} ingedrukt en druk daarna snel herhaaldelijk {square} tot de tegenstander bewusteloos is.",
-                "en": "Hold {R2} to grab, hold {square}, then press {square} repeatedly until the opponent passes out."
+                "nl": "Hou {grab} om te grijpen, hou {attack} ingedrukt en druk daarna snel herhaaldelijk {attack} tot de tegenstander bewusteloos is.",
+                "en": "Hold {grab} to grab, hold {attack}, then press {attack} repeatedly until the opponent passes out."
               }
             },
             {
@@ -8084,8 +8083,8 @@
                 "en": "Stealth takedown"
               },
               "text": {
-                "nl": "Sluip achter een nietsvermoedende vijand, hou {R2} ingedrukt en druk herhaaldelijk {square}.",
-                "en": "Sneak up behind an unaware enemy, hold {R2} and press {square} repeatedly."
+                "nl": "Sluip achter een nietsvermoedende vijand, hou {grab} ingedrukt en druk herhaaldelijk {attack}.",
+                "en": "Sneak up behind an unaware enemy, hold {grab} and press {attack} repeatedly."
               }
             }
           ]
@@ -8105,8 +8104,8 @@
                 "en": "Spear (Jason and Lucia)"
               },
               "text": {
-                "nl": "Klik {L3} om naar een vijand te sprinten en hou {square} ingedrukt als je hem bereikt. Een tackle die hem tegen de grond werkt.",
-                "en": "Click {L3} to sprint at an enemy and hold {square} as you reach them. A tackle that takes them to the ground."
+                "nl": "Sprint met {run} naar een vijand en hou {attack} ingedrukt als je hem bereikt. Een tackle die hem tegen de grond werkt.",
+                "en": "Sprint at an enemy with {run} and hold {attack} as you reach them. A tackle that takes them to the ground."
               }
             },
             {
@@ -8116,8 +8115,8 @@
                 "en": "Dropkick (Jason only)"
               },
               "text": {
-                "nl": "Hou {L3} ingedrukt om te lopen (niet aanklikken) en druk {square} als je de vijand bereikt.",
-                "en": "Hold {L3} to run (don’t click it) and press {square} as you reach the enemy."
+                "nl": "Ren met {run} naar een vijand en druk {attack} als je hem bereikt.",
+                "en": "Run at an enemy with {run} and press {attack} as you reach them."
               }
             },
             {
@@ -8127,8 +8126,8 @@
                 "en": "Flying kick (Lucia only)"
               },
               "text": {
-                "nl": "Hou {L3} ingedrukt om te lopen (niet aanklikken) en druk {square} als je de vijand bereikt. Lucia’s versie is een draaiende trap met één been.",
-                "en": "Hold {L3} to run (don’t click it) and press {square} as you reach the enemy. Lucia’s version is a spinning single-leg kick."
+                "nl": "Ren met {run} naar een vijand en druk {attack} als je hem bereikt. Lucia’s versie is een draaiende trap met één been.",
+                "en": "Run at an enemy with {run} and press {attack} as you reach them. Lucia’s version is a spinning single-leg kick."
               }
             }
           ]
@@ -8148,8 +8147,8 @@
                 "en": "German suplex (Jason only)"
               },
               "text": {
-                "nl": "Grijp van achteren met {R2}, hou {square} kort ingedrukt en laat los, trek de linkerstick naar achteren en druk opnieuw {square}.",
-                "en": "Grab from behind with {R2}, hold {square} briefly and let go, pull the left stick back and press {square} again."
+                "nl": "Grijp van achteren met {grab}, hou {attack} kort ingedrukt en laat los, trek de {move} naar achteren en druk opnieuw {attack}.",
+                "en": "Grab from behind with {grab}, hold {attack} briefly and let go, pull the {move} back and press {attack} again."
               }
             },
             {
@@ -8159,8 +8158,8 @@
                 "en": "Flying triangle choke (Lucia only)"
               },
               "text": {
-                "nl": "Hou {R2} om van voren te grijpen, trek de linkerstick recht naar beneden, tik {square} en druk daarna snel herhaaldelijk {square}.",
-                "en": "Hold {R2} to grab from the front, pull the left stick straight down, tap {square}, then mash {square}."
+                "nl": "Hou {grab} om van voren te grijpen, trek de {move} recht naar beneden, tik {attack} en druk daarna snel herhaaldelijk {attack}.",
+                "en": "Hold {grab} to grab from the front, pull the {move} straight down, tap {attack}, then mash {attack}."
               }
             }
           ]
@@ -8171,14 +8170,14 @@
           "info": true,
           "items": [
             {
-              "id": "classic",
+              "id": "schemas",
               "title": {
-                "nl": "Classic-besturing",
-                "en": "Classic controls"
+                "nl": "Welk schema gebruik je?",
+                "en": "Which scheme do you use?"
               },
               "text": {
-                "nl": "Speel je met het Classic-schema, dan zit aanvallen op {circle} en ontwijken en blokkeren op {square}. Alle combo’s hierboven gebruiken het standaardschema.",
-                "en": "On the Classic scheme, attack is on {circle} and dodge and block are on {square}. All combos above use the default scheme."
+                "nl": "Kies bovenaan hetzelfde schema als in het spel (Settings › Control Scheme). Default: je rent door de linkerstick in te klikken. Classic: de indeling van GTA V, met rennen op {cross}, vechten op {circle} en blokkeren of ontwijken op {square}. Left-Handed: sticks, schouderknoppen en triggers wisselen van kant, de gezichtsknoppen blijven gelijk.",
+                "en": "Pick the same scheme as in the game at the top (Settings › Control Scheme). Default: you run by clicking the left stick. Classic: the GTA V layout, with run on {cross}, attacks on {circle} and block or dodge on {square}. Left-Handed: the sticks, shoulder buttons and triggers swap sides, while the face buttons stay the same."
               }
             },
             {
@@ -8221,8 +8220,8 @@
                 "en": "Melee weapons"
               },
               "text": {
-                "nl": "Kies een honkbalknuppel, mes of boksbeugel in je loadout (hou {L1}) en vecht met dezelfde knoppen als met je vuisten.",
-                "en": "Pick a baseball bat, knife or brass knuckles from your loadout (hold {L1}) and fight with the same buttons as with your fists."
+                "nl": "Kies een honkbalknuppel, mes of boksbeugel in je loadout (hou {loadout}) en vecht met dezelfde knoppen als met je vuisten.",
+                "en": "Pick a baseball bat, knife or brass knuckles from your loadout (hold {loadout}) and fight with the same buttons as with your fists."
               }
             },
             {
@@ -8232,14 +8231,15 @@
                 "en": "Challenge and trophy"
               },
               "text": {
-                "nl": "De challenge Melee Combat vraagt vijf kills of knock-outs op rij met slagwapens zonder te sterven (knock-outs tellen). Voor de trofee Ten Pin sla je binnen een minuut tien voetgangers omver vanop een fiets: rij over een druk voetpad en druk {square} bij elke voorbijganger.",
-                "en": "The Melee Combat challenge asks for five kills or knockouts in a row with melee weapons without dying (knockouts count). For the Ten Pin trophy, knock over ten pedestrians from a bike within a minute: ride along a busy sidewalk and press {square} as you pass each one."
+                "nl": "De challenge Melee Combat vraagt vijf kills of knock-outs op rij met slagwapens zonder te sterven (knock-outs tellen). Voor de trofee Ten Pin sla je binnen een minuut tien voetgangers omver vanop een fiets: rij over een druk voetpad en druk {attack} bij elke voorbijganger.",
+                "en": "The Melee Combat challenge asks for five kills or knockouts in a row with melee weapons without dying (knockouts count). For the Ten Pin trophy, knock over ten pedestrians from a bike within a minute: ride along a busy sidewalk and press {attack} as you pass each one."
               }
             }
           ]
         }
       ],
-      "group": "info"
+      "group": "info",
+      "controlSwitch": true
     },
     {
       "id": "tips",
