@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "links": [
     {
       "label": {
@@ -233,12 +233,12 @@
             {
               "id": "ue-voertuigen",
               "title": {
-                "nl": "Ultimate Edition: Enduro en kajak",
-                "en": "Ultimate Edition: Enduro and kayak"
+                "nl": "Ultimate Edition: Enduro, kajak en Ganado",
+                "en": "Ultimate Edition: Enduro, kayak and Ganado"
               },
               "text": {
-                "nl": "De Dinka Enduro en de Crest Kayak bij het huis verdwijnen met het huis. Gebruik ze nu als je ze wilt proberen.",
-                "en": "The Dinka Enduro and the Crest Kayak at the house disappear with the house. Use them now if you want to try them."
+                "nl": "De Dinka Enduro en de Crest Kayak bij het huis en de Ganado Retro Build werken alleen in Hoofdstuk 1. Gebruik ze nu als je ze wilt proberen.",
+                "en": "The Dinka Enduro and the Crest Kayak at the house and the Ganado Retro Build only work in Chapter 1. Use them now if you want to try them."
               },
               "missable": true
             },
@@ -1642,8 +1642,8 @@
                 "en": "Claim your pre-order and GTA+ bonuses"
               },
               "text": {
-                "nl": "Vanaf dit hoofdstuk: de ’55 Vapid Stanier met garage aan het Ocean View Hotel (pre-order) en de garage in Crosstown met de Elegy (GTA+).",
-                "en": "From this chapter: the ’55 Vapid Stanier with a garage at the Ocean View Hotel (pre-order) and the Crosstown garage with the Elegy (GTA+)."
+                "nl": "Vanaf dit hoofdstuk: de ’55 Vapid Stanier met de Shore Court Garage bij Ocean Beach (Vintage Vice City Pack) en de garage in Crosstown met de Elegy (GTA+). Zie ook de rubriek Ultimate Edition.",
+                "en": "From this chapter: the ’55 Vapid Stanier with the Shore Court Garage near Ocean Beach (Vintage Vice City Pack) and the Crosstown garage with the Elegy (GTA+). See also the Ultimate Edition section."
               }
             }
           ]
@@ -6177,24 +6177,33 @@
               "id": "w-duval-signature-es9",
               "title": "Duval Signature ES9",
               "text": {
-                "nl": "Ultimate Edition · Editie",
-                "en": "Ultimate Edition · Edition"
+                "nl": "Jasons pistool (Girardi ES9): Variants in elke wapenkast, vanaf Hoofdstuk 1 · Ultimate Edition",
+                "en": "Jason’s pistol (Girardi ES9): Variants in any weapon locker, from Chapter 1 · Ultimate Edition"
               }
+            },
+            {
+              "id": "w-caminos-signature-k17",
+              "title": "Caminos Signature K17",
+              "text": {
+                "nl": "Lucia’s pistool (Klose K17): Variants in elke wapenkast, vanaf Hoofdstuk 2 · Ultimate Edition",
+                "en": "Lucia’s pistol (Klose K17): Variants in any weapon locker, from Chapter 2 · Ultimate Edition"
+              },
+              "chapter": 2
             },
             {
               "id": "w-hawk-little-morgan",
               "title": "Hawk & Little Morgan",
               "text": {
-                "nl": "Ultimate Edition (revolver) · Editie",
-                "en": "Ultimate Edition (revolver) · Edition"
+                "nl": "Revolver voor Jason en Lucia, bij Ammu-Nation vanaf Hoofdstuk 2 · Ultimate Edition",
+                "en": "Revolver for Jason and Lucia, at Ammu-Nation from Chapter 2 · Ultimate Edition"
               }
             },
             {
               "id": "w-hawk-little-knife",
               "title": "Hawk & Little Knife",
               "text": {
-                "nl": "Ultimate Edition · Editie",
-                "en": "Ultimate Edition · Edition"
+                "nl": "Vermeld in een wapenlijst, niet in de officiële inhoud van de editie · Onbevestigd",
+                "en": "Listed in a weapon database, not in the edition’s official contents · Unconfirmed"
               }
             }
           ]
@@ -6320,14 +6329,6 @@
             {
               "id": "w-mister-mangrove-laird-350",
               "title": "Mister Mangrove Laird 350",
-              "text": {
-                "nl": "Nog niet gevonden · Onbekend",
-                "en": "Not found yet · Unknown"
-              }
-            },
-            {
-              "id": "w-caminos-signature-k17",
-              "title": "Caminos Signature K17",
               "text": {
                 "nl": "Nog niet gevonden · Onbekend",
                 "en": "Not found yet · Unknown"
@@ -7478,6 +7479,367 @@
               "title": "Dodo"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "ultimate",
+      "kind": "rubric",
+      "group": "verzamelen",
+      "title": "Ultimate Edition",
+      "subtitle": {
+        "nl": "Alles uit de Ultimate Edition: waar en wanneer je het krijgt, en wat je kunt missen",
+        "en": "Everything in the Ultimate Edition: where and when you get it, and what you can miss"
+      },
+      "sections": [
+        {
+          "id": "over",
+          "title": {
+            "nl": "Zo werkt het",
+            "en": "How it works"
+          },
+          "items": [
+            {
+              "id": "ue-geleidelijk",
+              "title": {
+                "nl": "Komt vrij per hoofdstuk",
+                "en": "Unlocks chapter by chapter"
+              },
+              "text": {
+                "nl": "De extra’s komen geleidelijk vrij naarmate het verhaal vordert. In de proloog krijg je nog niets. Het spel meldt het wanneer iets beschikbaar wordt, en de meeste taken verschijnen in de index van je kaart onder Exploration of Personal.",
+                "en": "The extras unlock gradually as the story progresses. Nothing unlocks during the prologue. The game notifies you when something becomes available, and most tasks appear in your map index under Exploration or Personal."
+              }
+            },
+            {
+              "id": "ue-missen",
+              "title": {
+                "nl": "Drie dingen kun je echt missen",
+                "en": "Three things you can really miss"
+              },
+              "text": {
+                "nl": "De Dinka Enduro, de Crest Kayak en de Ganado Retro Build werken alleen in Hoofdstuk 1. De Shitzu Squalo is alleen in Hoofdstuk 4 te halen. Alles anders blijft beschikbaar zodra het vrijkomt. Ze staan hieronder met een markering ‘Kun je missen’.",
+                "en": "The Dinka Enduro, the Crest Kayak and the Ganado Retro Build only work in Chapter 1. The Shitzu Squalo can only be collected in Chapter 4. Everything else stays available once it unlocks. They’re marked ‘Missable’ below."
+              }
+            },
+            {
+              "id": "ue-ontbreekt",
+              "title": {
+                "nl": "Zie je iets niet?",
+                "en": "Something missing?"
+              },
+              "text": {
+                "nl": "De inhoud hoort bij het account waarmee je het spel kocht. Controleer onder ‘Inhoud beheren’ van je console of het pakket gedownload is. Ontbreekt een item nog in het juiste hoofdstuk, neem dan contact op met Rockstar Support.",
+                "en": "The content is tied to the account that bought the game. Check under your console’s ‘Manage content’ that the pack is downloaded. If an item is still missing in the right chapter, contact Rockstar Support."
+              }
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "voertuigen",
+          "title": {
+            "nl": "Voertuigen",
+            "en": "Vehicles"
+          },
+          "items": [
+            {
+              "id": "ue-enduro-kayak",
+              "title": {
+                "nl": "Dinka Enduro en Crest Kayak",
+                "en": "Dinka Enduro and Crest Kayak"
+              },
+              "text": {
+                "nl": "Hoofdstuk 1: bij Jasons huis in Key Lento, na de eerste missie. Je kunt ze alleen in Hoofdstuk 1 gebruiken: ze verdwijnen met het huis.",
+                "en": "Chapter 1: at Jason’s house in Key Lento, after the first mission. You can only use them in Chapter 1: they disappear with the house."
+              },
+              "chapter": 1,
+              "missable": true
+            },
+            {
+              "id": "ue-ganado",
+              "title": "Ganado Retro Build",
+              "text": {
+                "nl": "Hoofdstuk 1, na Just a Scratch: bij Coastal Auto Care in Key Lento, onder Pro Builds / Full Kits in het tuningmenu. Werkt het daar niet, probeer dan een andere Pay ’n’ Spray. Gratis, maar je verliest de auto samen met Jasons andere voertuigen aan het einde van Hoofdstuk 1.",
+                "en": "Chapter 1, after Just a Scratch: at Coastal Auto Care in Key Lento, under Pro Builds / Full Kits in the mod menu. If it doesn’t show there, try another Pay ’n’ Spray. Free, but you lose the car along with Jason’s other vehicles at the end of Chapter 1."
+              },
+              "chapter": 1,
+              "missable": true
+            },
+            {
+              "id": "ue-buggy",
+              "title": "’67 Vapid Dominator Buggy",
+              "text": {
+                "nl": "Hoofdstuk 2: help Wyman op de parking van de Starlet Motel en ga met hem naar de Mud Club. Ongeveer een speldag na Thrillbillies verschijnt een paars icoon bij een garage in Grassrivers. Hij wordt bewaard in Paradise Garage in Watson Bay. Een video meldt dat de opdracht van Wyman kan verdwijnen als je ze in Hoofdstuk 2 laat liggen.",
+                "en": "Chapter 2: help Wyman in the Starlet Motel parking lot and go to the Mud Club with him. About an in-game day after Thrillbillies, a purple icon appears at a garage in Grassrivers. It’s stored at Paradise Garage in Watson Bay. One video reports that Wyman’s prompt can disappear if you leave it in Chapter 2."
+              },
+              "chapter": 2,
+              "missable": true
+            },
+            {
+              "id": "ue-klassiekers",
+              "title": {
+                "nl": "Klassieke autocollectie",
+                "en": "Classic Car Collection"
+              },
+              "text": {
+                "nl": "Hoofdstuk 2, nadat je de buggy hebt: Wyman stuurt je een bericht in WhatUp om verlaten klassiekers op te knappen. Volgens PowerPyx gaat het om vijf auto’s: ’67 Transgressor, ’70 Riata, ’64 Mamba GT, Reynolds Kit Car en ’72 Deviant. Ze tellen als optionele taken voor 100%.",
+                "en": "Chapter 2, once you have the buggy: Wyman messages you on WhatUp to restore abandoned classics. According to PowerPyx there are five: ’67 Transgressor, ’70 Riata, ’64 Mamba GT, Reynolds Kit Car and ’72 Deviant. They count as optional tasks towards 100%."
+              },
+              "chapter": 2
+            },
+            {
+              "id": "ue-squalo",
+              "title": "Shitzu Squalo",
+              "text": {
+                "nl": "Hoofdstuk 4: speedboot aan de steiger in het kanaal van Washington Beach, met een wapenkist vol explosieven aan boord. Staat onder Personal in de index van je kaart. Alleen in Hoofdstuk 4 te halen: neem boot én kist voor Sunset.",
+                "en": "Chapter 4: speedboat at the canal dock in Washington Beach, with a weapons crate full of explosives on board. Listed under Personal in your map index. Only available in Chapter 4: take the boat and the crate before Sunset."
+              },
+              "chapter": 4,
+              "missable": true
+            },
+            {
+              "id": "ue-cheetah",
+              "title": "’95 Grotti Cheetah",
+              "text": {
+                "nl": "Hoofdstuk 5, na Honest Abe: in de ondergrondse parking van Pegassi Residences in Tequesta Retreat. Rij de garage in links van de lobby-ingang. Er verschijnt een paars icoon.",
+                "en": "Chapter 5, after Honest Abe: in the underground parking of Pegassi Residences in Tequesta Retreat. Drive into the garage to the left of the lobby entrance. A purple icon appears."
+              },
+              "chapter": 5
+            }
+          ]
+        },
+        {
+          "id": "wapens",
+          "title": {
+            "nl": "Wapens",
+            "en": "Weapons"
+          },
+          "items": [
+            {
+              "id": "ue-duval",
+              "title": "Duval Signature ES9 (Jason)",
+              "text": {
+                "nl": "Hoofdstuk 1: Jasons persoonlijke versie van de Girardi ES9. Haal hem gratis bij Variants in de wapenkast van elke Ammu-Nation. Een uniek wapen dat je nooit kwijtraakt.",
+                "en": "Chapter 1: Jason’s personal version of the Girardi ES9. Get it free from Variants in the weapon locker at any Ammu-Nation. A unique weapon you never lose."
+              },
+              "chapter": 1
+            },
+            {
+              "id": "ue-caminos",
+              "title": "Caminos Signature K17 (Lucia)",
+              "text": {
+                "nl": "Hoofdstuk 2, zodra je Lucia volledig bestuurt: haar persoonlijke versie van de Klose K17, ook bij Variants in de wapenkast.",
+                "en": "Chapter 2, once you fully control Lucia: her personal version of the Klose K17, also under Variants in the weapon locker."
+              },
+              "chapter": 2
+            },
+            {
+              "id": "ue-morgan",
+              "title": {
+                "nl": "Hawk & Little Morgan-revolvers",
+                "en": "Hawk & Little Morgan revolvers"
+              },
+              "text": {
+                "nl": "Hoofdstuk 2: één revolver voor Jason en één voor Lucia, bij elke Ammu-Nation. Bronnen verschillen: volgens PowerPyx koop je ze aan de toonbank, volgens andere gidsen haal je ze gratis uit de wapenkast.",
+                "en": "Chapter 2: one revolver for Jason and one for Lucia, at any Ammu-Nation. Sources differ: PowerPyx says you buy them from the clerk, other guides say you take them free from the weapon locker."
+              },
+              "chapter": 2
+            }
+          ]
+        },
+        {
+          "id": "winkels",
+          "title": {
+            "nl": "Winkels en diensten",
+            "en": "Shops and services"
+          },
+          "items": [
+            {
+              "id": "ue-rideout",
+              "title": "Rideout Customs",
+              "text": {
+                "nl": "Hoofdstuk 1: tuningzaak met donk-velgen, gedetailleerde interieurs en donk-styling. Staat onder Vehicles › Mod Shops in de index van je kaart.",
+                "en": "Chapter 1: mod shop with donk rims, detailed interiors and donk styling. Listed under Vehicles › Mod Shops in your map index."
+              },
+              "chapter": 1
+            },
+            {
+              "id": "ue-willie",
+              "title": "One-Eyed Willie’s Auto Shop",
+              "text": {
+                "nl": "Hoofdstuk 1: offroad-tuningzaak aan Lake Leonida, met handgeschilderde designs.",
+                "en": "Chapter 1: off-road mod shop at Lake Leonida, with hand-painted designs."
+              },
+              "chapter": 1
+            },
+            {
+              "id": "ue-stock305",
+              "title": "Stock 305",
+              "text": {
+                "nl": "Hoofdstuk 1: kledingwinkel in Stockyard met exclusieve looks voor Jason en Lucia.",
+                "en": "Chapter 1: clothing store in Stockyard with exclusive looks for Jason and Lucia."
+              },
+              "chapter": 1
+            },
+            {
+              "id": "ue-electric-fang",
+              "title": "Electric Fang Tattoo",
+              "text": {
+                "nl": "Hoofdstuk 1: tattooshop in Stockyard met meer dan 50 tatoeages voor beide personages, ontworpen door FAILE.",
+                "en": "Chapter 1: tattoo shop in Stockyard with over 50 tattoos for both characters, designed by FAILE."
+              },
+              "chapter": 1
+            },
+            {
+              "id": "ue-sara",
+              "title": "Sara’s Unisex Salon",
+              "text": {
+                "nl": "Hoofdstuk 1: kapsalon in Hamlet met kapsels, baarden voor Jason en make-up en nagels voor Lucia. De Signature Looks komen vanaf Hoofdstuk 2, met extra’s in Hoofdstuk 4.",
+                "en": "Chapter 1: salon in Hamlet with hairstyles, facial hair for Jason and makeup and nails for Lucia. Signature Looks arrive from Chapter 2, with more in Chapter 4."
+              },
+              "chapter": 1
+            },
+            {
+              "id": "ue-merch",
+              "title": {
+                "nl": "Vice City-merch",
+                "en": "Vice City merch"
+              },
+              "text": {
+                "nl": "Hoofdstuk 1: op de paspoppen van The Wonder Whale in Key Lento, onder Souvenir & Swimwear.",
+                "en": "Chapter 1: on the mannequins at The Wonder Whale in Key Lento, under Souvenir & Swimwear."
+              },
+              "chapter": 1
+            }
+          ]
+        },
+        {
+          "id": "kleding",
+          "title": {
+            "nl": "Outfits en tatoeages",
+            "en": "Outfits and tattoos"
+          },
+          "items": [
+            {
+              "id": "ue-good-time",
+              "title": "Good Time Gear",
+              "text": {
+                "nl": "In je garderobe, volgens de meeste bronnen vanaf Hoofdstuk 4. Jason: Hawaïhemd, tanktop en broek. Lucia: denim co-ord, bikini en laarzen.",
+                "en": "In your wardrobe, from Chapter 4 according to most sources. Jason: Hawaiian shirt, tank top and trousers. Lucia: denim co-ord, bikini and boots."
+              },
+              "chapter": 4
+            },
+            {
+              "id": "ue-vc-style",
+              "title": {
+                "nl": "Vice City Style-outfits",
+                "en": "Vice City Style outfits"
+              },
+              "text": {
+                "nl": "In je garderobe vanaf Hoofdstuk 4 of 5 (bronnen verschillen). Jason: pastel linnen pak met instappers. Lucia: minijurk met pailletten en stilettohakken.",
+                "en": "In your wardrobe from Chapter 4 or 5 (sources differ). Jason: pastel linen suit with slip-ons. Lucia: sequin mini dress and stilettos."
+              },
+              "chapter": 4
+            },
+            {
+              "id": "ue-vc-tattoos",
+              "title": {
+                "nl": "Vice City Style-tatoeages",
+                "en": "Vice City Style tattoos"
+              },
+              "text": {
+                "nl": "Hoofdstuk 4: in het onderdeel Special van de meeste tattooshops.",
+                "en": "Chapter 4: in the Special section of most tattoo parlours."
+              },
+              "chapter": 4
+            }
+          ]
+        },
+        {
+          "id": "overval",
+          "title": {
+            "nl": "Overval",
+            "en": "Robbery"
+          },
+          "items": [
+            {
+              "id": "ue-ptt",
+              "title": "PTT Youngin$ Compound",
+              "text": {
+                "nl": "Een extra bendeoverval in Southside, met speciale buit en smokkelwaar. Rij erlangs zonder in te grijpen en hij komt op je kaart onder Robberies / Illegal Operations. Volgens de meeste bronnen vanaf Hoofdstuk 1, volgens PowerPyx pas in Hoofdstuk 3. Hier ligt ook de unieke PTT Youngin$ K17.",
+                "en": "An extra gang robbery in Southside, with special loot and contraband. Drive past without engaging and it’s added to your map under Robberies / Illegal Operations. From Chapter 1 according to most sources, only in Chapter 3 according to PowerPyx. The unique PTT Youngin$ K17 is here too."
+              },
+              "chapter": 1
+            }
+          ]
+        },
+        {
+          "id": "niet-ue",
+          "title": {
+            "nl": "Niet in de Ultimate Edition",
+            "en": "Not in the Ultimate Edition"
+          },
+          "items": [
+            {
+              "id": "ue-vintage",
+              "title": "Vintage Vice City Pack",
+              "text": {
+                "nl": "De pre-orderbonus voor wie vóór 20 november bestelde, nu ook los te koop. Bevat de ’55 Vapid Stanier, de Shore Court Garage bij Ocean Beach, Vice City-outfits en -kapsels en een tropisch wapenpatroon geïnspireerd op Tommy Vercetti. De taak verschijnt vanaf Hoofdstuk 3 onder Exploration.",
+                "en": "The pre-order bonus for anyone who ordered before 20 November, now also sold separately. Includes the ’55 Vapid Stanier, the Shore Court Garage near Ocean Beach, Vice City outfits and hairstyles, and a tropical weapon finish inspired by Tommy Vercetti. The task appears from Chapter 3 under Exploration."
+              },
+              "chapter": 3
+            },
+            {
+              "id": "ue-gtaplus",
+              "title": "GTA+",
+              "text": {
+                "nl": "Abonnees krijgen onder meer een garage in Crosstown met een Elegy en gratis Scooter Bros Premium, beide vanaf Hoofdstuk 3.",
+                "en": "Subscribers get, among other things, a garage in Crosstown with an Elegy and free Scooter Bros Premium, both from Chapter 3."
+              },
+              "chapter": 3
+            }
+          ],
+          "info": true
+        },
+        {
+          "id": "na-te-kijken",
+          "title": {
+            "nl": "Nog na te kijken",
+            "en": "Still to verify"
+          },
+          "items": [
+            {
+              "id": "ue-c-buggy",
+              "title": {
+                "nl": "Start van de buggy",
+                "en": "Buggy trigger"
+              },
+              "text": {
+                "nl": "Sommige gidsen zeggen dat je de buggy krijgt door Wyman te helpen op de parking, andere pas na het bezoek aan de Mud Club.",
+                "en": "Some guides say you get the buggy by helping Wyman in the parking lot, others only after the Mud Club visit."
+              }
+            },
+            {
+              "id": "ue-c-cheetah",
+              "title": {
+                "nl": "Locatie van de Cheetah",
+                "en": "Cheetah location"
+              },
+              "text": {
+                "nl": "VGC spreekt van ‘het safehouse in Hoofdstuk 5’, de andere bronnen van de parking van Pegassi Residences.",
+                "en": "VGC mentions ‘the Chapter 5 safehouse’; the other sources say the Pegassi Residences parking garage."
+              }
+            },
+            {
+              "id": "ue-c-good-time",
+              "title": "Good Time Gear",
+              "text": {
+                "nl": "Eén bron meldt de outfits al vanaf Hoofdstuk 1, de meeste vanaf Hoofdstuk 4.",
+                "en": "One source reports the outfits from Chapter 1; most say Chapter 4."
+              }
+            }
+          ],
+          "info": true
         }
       ]
     },

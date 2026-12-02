@@ -9,7 +9,7 @@ An unofficial checklist guide for GTA VI, in English and Dutch. For every chapte
 The guide is split into four categories:
 
 - **Chapters:** for chapters 1 to 5, everything to do before each point of no return, with locations, safe codes and tips.
-- **Collect:** collectibles and what counts for 100%, all 277 vehicles, every unique weapon and where to find it, and the full animal log.
+- **Collect:** collectibles and what counts for 100%, all 277 vehicles, every unique weapon and where to find it, the full animal log, and everything in the Ultimate Edition.
 - **Info & tips:** every known safe code, fight combos for every control scheme (Default, Classic, Left-Handed) with a PlayStation/Xbox switch, tips & tricks (stats, permanent boosts, weapons, money, police, controls) and easter eggs.
 - **Progress:** your progress per chapter and section at a glance, plus a backup of your ticks.
 
