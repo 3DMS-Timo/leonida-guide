@@ -1,52 +1,43 @@
-# Leonida Guide
+# Leonida Gids
 
-An unofficial checklist guide for GTA VI, in English and Dutch. For every chapter it shows what to do before the story moves on, so you don’t miss collectibles, unique weapons, vehicles or side missions.
+Een onofficiële checklist-gids voor GTA VI. Per hoofdstuk zie je wat je moet doen voor het verhaal verdergaat, zodat je geen verzamelobjecten, unieke wapens, voertuigen of zijmissies mist.
 
-**[Open the app](https://3DMS-Timo.github.io/leonida-guide/)**
+**[Open de app](https://3DMS-Timo.github.io/leonida-guide/)**
 
-## What’s inside
+## Wat staat erin
 
-The guide is split into four categories:
+De gids is ingedeeld in vier categorieën:
 
-- **Chapters:** for chapters 1 to 5, everything to do before each point of no return, with locations, safe codes and tips.
-- **Collect:** collectibles and what counts for 100%, all 277 vehicles, every unique weapon and where to find it, the full animal log, and everything in the Ultimate Edition.
-- **Info & tips:** every known safe code, fight combos for every control scheme (Default, Classic, Left-Handed) with a PlayStation/Xbox switch, tips & tricks (stats, permanent boosts, weapons, money, police, controls), a radio guide by music genre, and easter eggs.
-- **Progress:** your progress per chapter and section at a glance, plus a backup of your ticks.
+- **Hoofdstukken:** per hoofdstuk (1 tot en met 5) alles wat je moet doen vóór het point of no return, met locaties, kluiscodes en tips.
+- **Verzamelen:** verzamelobjecten en wat telt voor 100%, alle 277 voertuigen, alle unieke wapens met hun vindplaats, het volledige dierenlogboek en alles uit de Ultimate Edition.
+- **Info & tips:** alle bekende kluiscodes, vechtcombo’s voor elk besturingsschema (Default, Classic, Left-Handed) met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening), een radiogids per muziekgenre en easter eggs.
+- **Voortgang:** je voortgang per hoofdstuk en rubriek in één oogopslag, en een backup van je vinkjes.
 
-You’ll also find clear markers for everything that disappears after a chapter, lists of unconfirmed reports and conflicting sources, and a link to an interactive map. The guide is updated regularly.
+## Zo werkt de app
 
-## How the app works
+- Vink af wat je gedaan hebt. Je voortgang wordt per hoofdstuk en rubriek bijgehouden.
+- Toon alleen wat na het hoofdstuk verdwijnt, of verberg wat je al afvinkte.
+- Zoek op een naam, een plaats of een missie, in de hele gids tegelijk.
+- Na de eerste keer openen werkt de gids ook offline.
 
-- Tick off what you’ve done. Your progress is tracked per chapter and section.
-- Show only what disappears after the chapter, or hide what you’ve already ticked.
-- Search by name, place or mission, across the whole guide.
-- Switch between English and Dutch at the top of the page.
-- After the first visit, the guide also works offline.
+## Installeren op je telefoon
 
-## Install it on your phone
+Je hebt geen app store en geen account nodig. In Chrome, Edge en Safari verschijnt bovenaan de app een knop **Installeer als app**. Zie je die niet, volg dan deze stappen:
 
-No app store and no account needed. In Chrome, Edge and Safari an **Install as app** button appears at the top of the page. Don’t see it? Follow these steps:
+**Android:** open de link in Chrome, tik op het menu (⋮) en kies **App installeren** of **Toevoegen aan startscherm**.
 
-**Android:** open the link in Chrome, tap the menu (⋮) and choose **Install app** or **Add to Home screen**.
+**iPhone:** open de link in Safari, tik op de deelknop en kies **Zet op beginscherm**.
 
-**iPhone:** open the link in Safari, tap the share button and choose **Add to Home Screen**.
+Je vinkjes worden alleen op je eigen toestel bewaard. Maak daarom af en toe een backup via **Voortgang › Backup downloaden**. Met **Backup terugzetten** zet je ze op een ander toestel of na het wissen van je browsergegevens weer terug.
 
-Your ticks are only stored on your own device. So make a backup now and then via **Progress › Download backup**. Use **Restore backup** to bring them back on another device or after clearing your browser data.
+## Spoilerbescherming
 
-## Spoiler protection
+Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint. In de rubrieken onder Verzamelen en Info & tips zijn tips uit latere hoofdstukken wazig gemaakt, en easter eggs zijn altijd wazig tot je ze wilt zien. Met de knop **Spoilers weergeven** bovenaan elke rubriek maak je ze leesbaar. Onderaan de app kun je de bescherming terugzetten.
 
-On your first visit you only see Chapter 1. You unlock the next chapters yourself when you reach them. In the Collect and Info & tips sections, tips from later chapters are blurred, and easter eggs are always blurred until you choose to see them. Use the **Show spoilers** button at the top of each section to reveal them. You can reset the protection at the bottom of the app.
+## Bronnen
 
-## Sources
-
-The content is compiled from guides, wikis, videos and player reports, and key details such as safe codes and missables have been cross-checked against several sources. Something wrong in your game, or something missing? Let me know by opening an issue on this page.
+De inhoud is samengesteld uit gidsen, wiki’s, video’s en meldingen van spelers. Belangrijke gegevens zoals kluiscodes en missables zijn tegen meerdere bronnen gecontroleerd.
 
 ## Disclaimer
 
-This is a fan project. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.
-
----
-
-### Nederlands
-
-De Leonida Gids is ook volledig in het Nederlands beschikbaar. Kies bovenaan de app **NL** om van taal te wisselen. De app onthoudt je keuze.
+Dit is een fanproject voor persoonlijk gebruik. Het is niet verbonden aan, goedgekeurd door of gesponsord door Rockstar Games of Take-Two Interactive. Grand Theft Auto en GTA zijn handelsmerken van Take-Two Interactive.

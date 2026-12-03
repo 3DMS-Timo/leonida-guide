@@ -1,6 +1,6 @@
 // Netwerk eerst (zonder browsercache), cache als terugval:
 // elke opening met internet haalt de nieuwste bestanden op, offline werkt de laatste versie.
-const CACHE = "leonida-v2";
+const CACHE = "leonida-v3";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "content.json", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png"];
 
@@ -19,6 +19,8 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET") return;
+  // Afbeeldingen van de bronsite niet in de app-cache bewaren: de browser cachet ze zelf.
+  if (new URL(req.url).hostname === "gameta.gg") return;
   const sameOrigin = new URL(req.url).origin === self.location.origin;
   const network = sameOrigin
     ? fetch(req.url, { cache: "no-cache", credentials: "same-origin" })

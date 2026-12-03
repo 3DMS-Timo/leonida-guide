@@ -23,43 +23,10 @@
   for (const k of ["open", "showSpoilers", "lastByGroup"]) if (!prefs[k]) prefs[k] = {};
   delete prefs.closed;
   let query = "";
-  if (prefs.lang !== "nl" && prefs.lang !== "en") prefs.lang = "en";
+  delete prefs.lang;
 
-  // ---------- Talen ----------
+  // ---------- Teksten ----------
   const STR = {
-    en: {
-      appName: "Leonida Guide", banner: "This guide may contain spoilers", loading: "Loading guide…",
-      installText: "Add the guide to your home screen. It then works like an app, even offline.",
-      installBtn: "Install as app", installClose: "Don’t show again",
-      installIOS: "Tap the share button (the square with the arrow pointing up) and choose ‘Add to Home Screen’.",
-      search: "Search", searchPh: "Search the whole guide", onlyMissable: "Missable before chapter ends",
-      showSpoilers: "Show spoilers", hideDone: "Hide ticked", offline: "You’re offline. You’re seeing the last loaded version of the guide.",
-      resetChapter: "Clear ticks for this chapter", resetRubric: "Clear ticks for this section", relock: "Reset",
-      footer: "Unofficial fan guide. Not affiliated with Rockstar Games.", updated: (d) => `Content updated on ${d}`,
-      navGroups: "Categories", navParts: "Sections", navLinks: "External links", controller: "Controller", language: "Language",
-      unlockConfirm: (t) => `Have you already started ${t}?\n\nThis chapter will then become visible, with mission names and details that may spoil the story.`,
-      overviewSub: "Your progress across the whole guide, and a backup of your ticks.",
-      progress: (d, t, all) => `${d} of ${t} ticked${all ? " in total" : ""}`,
-      spoilerAll: (n) => `Spoiler protection: chapters 1 to ${n} visible.`, spoilerOne: "Spoiler protection: only Chapter 1 visible.",
-      metaSpoilerCh: (n) => `Spoiler · from chapter ${n}`, metaSpoiler: "Spoiler", metaFrom: (n) => `From chapter ${n}`,
-      hiddenSpoiler: "Hidden spoiler.", tagRubric: "Missable", tagChapter: "Missable before chapter ends",
-      lockedNote: "Later chapters are still locked. You unlock them under Chapters.",
-      goal: (l, d, t) => `${l}: ${d} of ${t}`, target: (t) => `Goal: ${t}`,
-      bkTitle: "Backup of your ticks",
-      bkText: (n) => `Your ${n} ticks are only stored in the browser on this device. Download a backup now and then, so you don’t lose them when you switch phones or clear your browser data.`,
-      bkLast: (d, old) => `Last backup: ${d}${old ? ". Time for a new one." : "."}`, bkNone: "You haven’t made a backup yet.",
-      bkExport: "Download backup", bkImport: "Restore backup",
-      bkHint: "Restoring adds the ticks from the backup to what you already have. Nothing gets lost.",
-      importDone: (n) => n ? `${n} ticks restored.` : "Everything in this backup was already ticked.",
-      importFail: (m) => `This file couldn’t be read (${m}).`, importBad: "not a Leonida Guide backup",
-      emptySearch: (q) => `Nothing found for “${q}” in the whole guide. Try another word.`,
-      emptyDone: "Everything here is ticked. Turn off “Hide ticked” to see everything again.",
-      emptyRubric: "This section has no content yet.", emptyChapter: "This chapter has no content yet.",
-      loadFail: (m) => `The guide couldn’t be loaded (${m}). Check that content.json is valid JSON and reload the page.`,
-      relockConfirm: "Only show Chapter 1 again? Your ticks are kept.", resetConfirm: (t) => `Clear all ticks for ${t}?`,
-      btnNames: { square: "Square", cross: "Cross", circle: "Circle", triangle: "Triangle" }, locale: "en-GB",
-      scheme: "Control scheme", leftStick: "left stick", rightStick: "right stick",
-    },
     nl: {
       appName: "Leonida Gids", banner: "Deze gids kan spoilers bevatten", loading: "Gids laden…",
       installText: "Zet de gids op je startscherm. Hij werkt dan als een app, ook offline.",
@@ -92,21 +59,21 @@
       relockConfirm: "Alleen Hoofdstuk 1 nog tonen? Je vinkjes blijven bewaard.", resetConfirm: (t) => `Alle vinkjes van ${t} wissen?`,
       btnNames: { square: "Vierkant", cross: "Kruis", circle: "Cirkel", triangle: "Driehoek" }, locale: "nl-BE",
       scheme: "Besturingsschema", leftStick: "linkerstick", rightStick: "rechterstick",
+      imgOpen: (t) => `Afbeelding van ${t} vergroten`, imgCredit: "Afbeelding:", imgFooter: "Afbeeldingen:",
     },
   };
-  const T = () => STR[prefs.lang];
-  // Inhoud kan een gewone tekst zijn of { nl, en }.
-  const L = (v) => (v && typeof v === "object" ? (v[prefs.lang] ?? v.en ?? v.nl ?? "") : (v ?? ""));
+  const T = () => STR.nl;
+  // Inhoud is een gewone tekst (oudere bestanden kunnen nog { nl, en } bevatten).
+  const L = (v) => (v && typeof v === "object" ? (v.nl ?? "") : (v ?? ""));
 
   function applyStatic() {
     const t = T();
-    document.documentElement.lang = prefs.lang;
+    document.documentElement.lang = "nl";
     document.title = t.appName;
     renderTitle(t.appName);
     for (const node of document.querySelectorAll("[data-i18n]")) node.textContent = t[node.dataset.i18n];
     for (const node of document.querySelectorAll("[data-i18n-ph]")) node.setAttribute("placeholder", t[node.dataset.i18nPh]);
     for (const node of document.querySelectorAll("[data-i18n-aria]")) node.setAttribute("aria-label", t[node.dataset.i18nAria]);
-    for (const b of document.querySelectorAll("#langSwitch button")) b.setAttribute("aria-checked", String(b.dataset.lang === prefs.lang));
   }
 
   // ---------- Neontitel ----------
@@ -408,17 +375,19 @@
       spoiler ? el("span", { class: "visually-hidden", text: T().hiddenSpoiler }) : null,
       el("span", { class: "item-title", ...hidden }, rich(item.title)),
       item.text ? el("span", { class: "item-text", ...hidden }, rich(item.text)) : null,
-      item.image ? el("img", { src: item.image, alt: spoiler ? "" : L(item.imageAlt), loading: "lazy", ...hidden }) : null,
       meta,
       item.missable && !section.info && !spoiler ? el("span", { class: "item-tag", text: isRubric(chapter) ? T().tagRubric : T().tagChapter }) : null,
     ];
 
-    if (section.info) return el("li", { class: `item${spoiler ? " spoiler" : ""}` }, el("div", {}, textBits));
+    const thumb = item.image ? renderThumb(item, spoiler) : null;
+    const imgCls = thumb ? ` has-img${item.imageShape === "portrait" ? " img-portrait" : ""}` : "";
+
+    if (section.info) return el("li", { class: `item${spoiler ? " spoiler" : ""}${imgCls}` }, el("div", {}, [el("span", {}, textBits), thumb]));
 
     const box = el("input", { type: "checkbox", disabled: spoiler, "aria-label": spoiler ? T().hiddenSpoiler : null });
     box.checked = done;
-    const li = el("li", { class: `item${item.missable && !spoiler ? " missable" : ""}${done ? " done" : ""}${spoiler ? " spoiler" : ""}` },
-      el("label", {}, [box, el("span", {}, textBits)]));
+    const li = el("li", { class: `item${item.missable && !spoiler ? " missable" : ""}${done ? " done" : ""}${spoiler ? " spoiler" : ""}${imgCls}` },
+      el("label", {}, [box, el("span", {}, textBits), thumb]));
     box.addEventListener("change", () => {
       const k = keyFor(chapter, item);
       if (box.checked) progress[k] = true; else delete progress[k];
@@ -607,6 +576,42 @@
     updateCounts();
   }
 
+  // ---------- Afbeeldingen ----------
+  // Afbeeldingen worden rechtstreeks van de bronsite geladen (niet gekopieerd naar deze site).
+  function renderThumb(item, spoiler) {
+    const img = el("img", { src: item.image, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+    const btn = el("button", { type: "button", class: "thumb", disabled: spoiler,
+      "aria-label": spoiler ? T().hiddenSpoiler : T().imgOpen(L(item.title)), "aria-hidden": spoiler ? "true" : null }, img);
+    img.addEventListener("error", () => btn.remove(), { once: true });
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      openLightbox(item);
+    });
+    return btn;
+  }
+
+  function openLightbox(item) {
+    const dlg = $("lightbox");
+    const img = $("lightboxImg");
+    img.src = item.imageLarge || item.image;
+    img.alt = L(item.title);
+    dlg.classList.toggle("portrait", item.imageShape === "portrait");
+    $("lightboxTitle").textContent = L(item.title);
+    const credit = content && content.imageCredit;
+    const cap = $("lightboxCredit");
+    cap.replaceChildren(...(credit ? [T().imgCredit, " ", el("a", { href: credit.url, target: "_blank", rel: "noopener", text: credit.label })] : []));
+    if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+  }
+
+  function setupLightbox() {
+    const dlg = $("lightbox");
+    const close = () => { if (dlg.open) dlg.close(); };
+    $("lightboxClose").addEventListener("click", close);
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) close(); });
+    dlg.addEventListener("close", () => { $("lightboxImg").removeAttribute("src"); });
+  }
+
   function renderLinks() {
     const nav = $("topLinks");
     const links = Array.isArray(content.links) ? content.links.filter((l) => l && l.url && l.label) : [];
@@ -674,19 +679,6 @@
       render();
     });
 
-    for (const b of $("langSwitch").querySelectorAll("button")) {
-      b.addEventListener("click", () => {
-        prefs.lang = b.dataset.lang;
-        save(PREFS_KEY, prefs);
-        applyStatic();
-        if (content) {
-          if (content.updated) $("updated").textContent = T().updated(content.updated);
-          renderLinks();
-          render();
-        }
-      });
-    }
-
     $("importFile").addEventListener("change", (e) => {
       const file = e.target.files && e.target.files[0];
       if (file) importBackup(file);
@@ -706,6 +698,9 @@
       content = await res.json();
       if (!Array.isArray(content.chapters) || !content.chapters.length) throw new Error("no chapters");
       if (content.updated) $("updated").textContent = T().updated(content.updated);
+      if (content.imageCredit) {
+        $("imgCredit").replaceChildren(T().imgFooter, " ", el("a", { href: content.imageCredit.url, target: "_blank", rel: "noopener", text: content.imageCredit.label }));
+      }
       initState();
       renderLinks();
       render();
@@ -750,6 +745,7 @@
   }
 
   applyStatic();
+  setupLightbox();
   scheduleNeon(true);
   setupInstall();
   setupControls();

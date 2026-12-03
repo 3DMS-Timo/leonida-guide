@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Leonida Guide</title>
-  <meta name="description" content="Unofficial checklist guide for GTA VI, in English and Dutch">
+  <title>Leonida Gids</title>
+  <meta name="description" content="Onofficiële checklist-gids voor GTA VI">
   <meta name="theme-color" content="#160628">
   <meta name="color-scheme" content="dark">
   <link rel="manifest" href="manifest.webmanifest">
@@ -22,24 +22,20 @@
     </div>
     <div class="top-inner">
       <div class="install" id="installBox" hidden>
-        <p class="install-text" data-i18n="installText">Add the guide to your home screen. It then works like an app, even offline.</p>
+        <p class="install-text" data-i18n="installText">Zet de gids op je startscherm. Hij werkt dan als een app, ook offline.</p>
         <div class="install-actions">
-          <button type="button" class="install-btn" id="installBtn" data-i18n="installBtn">Install as app</button>
-          <button type="button" class="install-close" id="installClose" data-i18n-aria="installClose" aria-label="Don’t show again">×</button>
+          <button type="button" class="install-btn" id="installBtn" data-i18n="installBtn">Installeer als app</button>
+          <button type="button" class="install-close" id="installClose" data-i18n-aria="installClose" aria-label="Niet meer tonen">×</button>
         </div>
         <p class="install-help" id="installHelp" hidden></p>
       </div>
       <div class="topbar">
-        <p class="spoiler-banner" data-i18n="banner">This guide may contain spoilers</p>
-        <div class="lang" id="langSwitch" role="radiogroup" data-i18n-aria="language" aria-label="Language">
-          <button type="button" role="radio" data-lang="en" aria-checked="true">EN</button>
-          <button type="button" role="radio" data-lang="nl" aria-checked="false">NL</button>
-        </div>
+        <p class="spoiler-banner" data-i18n="banner">Deze gids kan spoilers bevatten</p>
       </div>
-      <h1>Leonida Guide</h1>
-      <nav class="top-links" id="topLinks" data-i18n-aria="navLinks" aria-label="External links" hidden></nav>
-      <nav class="groups" id="groupTabs" data-i18n-aria="navGroups" aria-label="Categories"></nav>
-      <nav class="chapters" id="chapterTabs" data-i18n-aria="navParts" aria-label="Sections"></nav>
+      <h1>Leonida Gids</h1>
+      <nav class="top-links" id="topLinks" data-i18n-aria="navLinks" aria-label="Externe links" hidden></nav>
+      <nav class="groups" id="groupTabs" data-i18n-aria="navGroups" aria-label="Categorieën"></nav>
+      <nav class="chapters" id="chapterTabs" data-i18n-aria="navParts" aria-label="Onderdelen"></nav>
       <p class="chapter-sub" id="chapterSub"></p>
       <p class="progress-text" id="progressText" aria-live="polite"></p>
     </div>
@@ -48,38 +44,46 @@
   <div class="toolbar">
     <div class="toolbar-inner">
       <label class="search">
-        <span class="visually-hidden" data-i18n="search">Search</span>
-        <input type="search" id="search" data-i18n-ph="searchPh" placeholder="Search the whole guide" autocomplete="off">
+        <span class="visually-hidden" data-i18n="search">Zoeken</span>
+        <input type="search" id="search" data-i18n-ph="searchPh" placeholder="Zoek in de hele gids" autocomplete="off">
       </label>
       <div class="toggles">
         <div class="platform" id="platformSwitch" role="radiogroup" data-i18n-aria="controller" aria-label="Controller" hidden>
           <button type="button" role="radio" data-platform="ps" aria-checked="true">PlayStation</button>
           <button type="button" role="radio" data-platform="xbox" aria-checked="false">Xbox</button>
         </div>
-        <div class="platform scheme" id="schemeSwitch" role="radiogroup" data-i18n-aria="scheme" aria-label="Control scheme" hidden>
+        <div class="platform scheme" id="schemeSwitch" role="radiogroup" data-i18n-aria="scheme" aria-label="Besturingsschema" hidden>
           <button type="button" role="radio" data-scheme="default" aria-checked="true">Default</button>
           <button type="button" role="radio" data-scheme="classic" aria-checked="false">Classic</button>
           <button type="button" role="radio" data-scheme="lefthand" aria-checked="false">Left-Handed</button>
         </div>
-        <button type="button" class="toggle" id="onlyMissable" aria-pressed="false" data-i18n="onlyMissable">Missable before chapter ends</button>
-        <button type="button" class="toggle" id="showSpoilers" aria-pressed="false" hidden data-i18n="showSpoilers">Show spoilers</button>
-        <button type="button" class="toggle" id="hideDone" aria-pressed="false" data-i18n="hideDone">Hide ticked</button>
+        <button type="button" class="toggle" id="onlyMissable" aria-pressed="false" data-i18n="onlyMissable">Verdwijnt na hoofdstuk</button>
+        <button type="button" class="toggle" id="showSpoilers" aria-pressed="false" hidden data-i18n="showSpoilers">Spoilers weergeven</button>
+        <button type="button" class="toggle" id="hideDone" aria-pressed="false" data-i18n="hideDone">Verberg afgevinkt</button>
       </div>
     </div>
   </div>
 
-  <div class="offline" id="offlineNote" hidden data-i18n="offline">You’re offline. You’re seeing the last loaded version of the guide.</div>
+  <div class="offline" id="offlineNote" hidden data-i18n="offline">Je bent offline. Je ziet de laatst geladen versie van de gids.</div>
 
   <main id="main">
-    <p class="state" data-i18n="loading">Loading guide…</p>
+    <p class="state" data-i18n="loading">Gids laden…</p>
   </main>
 
   <footer class="foot">
-    <button type="button" class="reset" id="resetChapter">Clear ticks for this chapter</button>
-    <p class="spoiler"><span id="spoilerNote"></span> <button type="button" class="reset inline" id="relock" hidden data-i18n="relock">Reset</button></p>
-    <p data-i18n="footer">Unofficial fan guide. Not affiliated with Rockstar Games.</p>
+    <button type="button" class="reset" id="resetChapter">Vinkjes van dit hoofdstuk wissen</button>
+    <p class="spoiler"><span id="spoilerNote"></span> <button type="button" class="reset inline" id="relock" hidden data-i18n="relock">Terugzetten</button></p>
+    <p data-i18n="footer">Onofficiële fangids. Niet verbonden aan Rockstar Games.</p>
+    <p id="imgCredit"></p>
     <p id="updated"></p>
   </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxTitle">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Sluiten">×</button>
+    <img id="lightboxImg" alt="" referrerpolicy="no-referrer">
+    <p class="lightbox-title" id="lightboxTitle"></p>
+    <p class="lightbox-credit" id="lightboxCredit"></p>
+  </dialog>
 
   <input type="file" id="importFile" accept="application/json,.json" hidden>
   <script src="app.js"></script>
