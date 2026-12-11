@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "links": [
     {
       "label": "Interactieve kaart met alles (MapGenie)",
@@ -54,8 +54,8 @@
             },
             {
               "id": "rest-uitgeven",
-              "title": "Geef de rest uit aan wapens en kleren",
-              "text": "Gekochte wapens, kleren en tatoeages hou je. Unieke wapens die je hebt opgeraapt raak je nooit kwijt."
+              "title": "Geef de rest uit aan wapens",
+              "text": "Gekochte wapens en tatoeages hou je. Unieke wapens die je hebt opgeraapt raak je nooit kwijt. Over kleren zijn de bronnen het oneens: volgens sommige gidsen ben je de kleren die je in Hoofdstuk 1 koopt later kwijt. Geef er dus niet te veel aan uit."
             },
             {
               "id": "geen-auto-upgrades",
@@ -128,7 +128,7 @@
             {
               "id": "kenton",
               "title": "Start alvast met Kentons scheepswrakken",
-              "text": "Niet missable: Kenton stopt na dit hoofdstuk tijdelijk en komt later terug. Vroeg beginnen geeft wel een voorsprong."
+              "text": "Niet missable: Kenton stopt na dit hoofdstuk tijdelijk en komt later terug. Vroeg beginnen geeft wel een voorsprong. Tip voor later: in Island Dreams schiet je de haai neer om Dobbs te redden."
             }
           ]
         },
@@ -186,6 +186,12 @@
               "id": "swamped-keuze",
               "title": "Wees eerlijk tegen Lucia na Swamped",
               "text": "Zwijg je over Brians pensioen, dan krijg je ruzie in Recalibration en daalt je relatie met Lucia."
+            },
+            {
+              "id": "hey-arnold",
+              "title": "Spaar Arnold in Hey Arnold!",
+              "text": "Je kiest zelf wat er met Arnold gebeurt. Spaar je hem, dan volgt later een scène met Brian en krijg je volgens Shacknews en meowdb ongeveer $10.000 in Hoofdstuk 4. Sla op voor je kiest.",
+              "missable": true
             }
           ]
         },
@@ -193,6 +199,12 @@
           "id": "tijdens-missies",
           "title": "Tijdens missies",
           "items": [
+            {
+              "id": "seashark-proloog",
+              "title": "Vlucht met een Seashark in de proloog",
+              "text": "Ontsnap je in de proloog met een Seashark-jetski, dan krijg je later een uniek gesprek bij de therapeut (één bron).",
+              "missable": true
+            },
             {
               "id": "sigaren",
               "title": "Sigaren van Mandy (Pipework)",
@@ -227,7 +239,7 @@
             {
               "id": "jas-andy",
               "title": "Andy’s jas (Home Sweet Home)",
-              "text": "Bel Andy voor een lift terwijl Lucia ontsnapt en bereik haar auto zonder gezien te worden."
+              "text": "Bel Andy voor een lift terwijl Lucia ontsnapt en bereik haar auto zonder gezien te worden. Bewaar de jas Don’t Trip daarna als eigen outfit: na een tussenfilmpje in het motel in Hoofdstuk 2 kan hij verdwijnen."
             }
           ]
         },
@@ -261,12 +273,12 @@
             {
               "id": "bergplaats-later",
               "title": "Bergplaats later terughalen?",
-              "text": "Shacknews zegt dat het geld in Jasons huis verloren gaat, VGC dat je de bergplaats later in het afgebrande huis kunt terughalen. Leeg hem toch nu."
+              "text": "Shacknews zegt dat het geld in Jasons huis verloren gaat. Andere bronnen zeggen dat het kistje met $5.000 onder de vloerplanken de brand overleeft en dat je het later in het afgebrande huis terugvindt. Leeg het toch nu."
             },
             {
               "id": "meditatie-trofee",
               "title": "Meditatie en trofee",
-              "text": "Volgens updates telt de balkonmeditatie niet mee voor Positive Mental Attitude, of komt er later een vervanger. Niet alle gidsen zijn het eens."
+              "text": "Volgens VGC zijn er 9 meditatieplekken per personage, 18 in totaal. Ze worden vrijgespeeld in Down to Earth (op de steiger bij Jasons huis) of in Hoofdstuk 2 na Coffee Break. De negende plek, Ascent, opent pas als je de andere acht hebt gedaan. Volgens meowdb kan de balkonmeditatie alleen in Hoofdstuk 1, en niet alle gidsen tellen ze mee voor Positive Mental Attitude."
             },
             {
               "id": "deadlines",
@@ -402,8 +414,7 @@
             {
               "id": "vermiste-personen",
               "title": "Rond de zaak van de vermiste personen af",
-              "text": "Bekijk de poster aan de receptie, bel de tiplijn en ga naar het verlaten magazijn bij de garage van Moses. Wacht tot na Coffee Break, zodat je vrij kunt wisselen van personage. Rond de laatste ontmoeting af vóór Checking Out: spelers melden een bug waarbij je vastzit als Lucia en er geen hoofdmissies meer verschijnen. Zit je al in Hoofdstuk 3, maak dan eerst een nieuwe save.",
-              "missable": true
+              "text": "Bekijk de poster aan de receptie, bel de tiplijn en ga naar het verlaten magazijn bij de garage van Moses. Wacht tot na Coffee Break, zodat je vrij kunt wisselen van personage. De bug waarbij je vastzat als Lucia, is opgelost in update 1.0.3.0 (30 november). Je kunt de zaak nu ook na de verhuis nog afronden."
             },
             {
               "id": "wyman",
@@ -462,6 +473,11 @@
               "id": "kyle-vliegtuig",
               "title": "Laat Kyle niet sterven",
               "text": "Sterft Kyle of crasht het vliegtuig in Check Out McKittrick Farm, dan loopt zijn reeks vast. Oplossing: steel het vliegtuig op de boerderij. Dood Kyle ook niet in Buddy...? als je de Hulk-easter-egg wilt zien."
+            },
+            {
+              "id": "buddy-keuze",
+              "title": "Kies in Buddy...?",
+              "text": "Dood je de gemuteerde Kyle, dan krijg je $5.000. Spaar je hem, dan is het methlab later ontruimd. Wil je de Hulk-easter-egg zien, dood hem dan niet."
             }
           ]
         },
@@ -506,8 +522,8 @@
             },
             {
               "id": "geldfarm",
-              "title": "Geldfarm in het magazijn",
-              "text": "In het ongemarkeerde magazijn in het zuiden: loot uit twee busjes en de kluis, ongeveer $3.600 per ronde. Rij over de brug en keer om alles te laten herverschijnen."
+              "title": "Geldfarm in Apollo Aggregates",
+              "text": "De rode schuur van Apollo Aggregates, ten noordoosten van Hamlet (South Vice-Dale County). Loot de twee busjes en de kluis. Volgens meowdb levert de eerste ronde ongeveer $11.000 op en elke volgende $4.000 tot $8.600. Rij een halve mijl weg (bijvoorbeeld over de brug) en keer terug, of sla op en laad opnieuw, om alles te laten herverschijnen. Werkt nog na de patch van 8 december."
             }
           ]
         },
@@ -764,8 +780,8 @@
             },
             {
               "id": "vermiste-personen-h3",
-              "title": "Opgelet met de zaak van de vermiste personen",
-              "text": "Heb je die zaak niet afgerond in Hoofdstuk 2? Spelers melden dat het verhaal kan vastlopen als je ze afrondt terwijl je in Hoofdstuk 3 niet vrij kunt wisselen van personage. Wacht tot wisselen weer vrij kan en maak eerst een save."
+              "title": "Zaak van de vermiste personen: bug opgelost",
+              "text": "Sinds update 1.0.3.0 (30 november) loopt het verhaal niet meer vast als je de zaak in Hoofdstuk 3 afrondt. Speel je nog een oudere versie, update dan eerst."
             }
           ]
         },
@@ -841,6 +857,12 @@
               "text": "Beloning voor Cooties: rond de opnames af, ontsnap aan de bende en breng de auto terug naar de studio.",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/bae-luxes-bat.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/bae-luxes-bat.webp"
+            },
+            {
+              "id": "nicole",
+              "title": "Red Nicole (The Cartel Heist)",
+              "text": "Nicole overleeft alleen als je de kluis leeghaalt voor de timer afloopt.",
+              "missable": true
             }
           ]
         },
@@ -857,7 +879,7 @@
             {
               "id": "halifax",
               "title": "Halifax en het beeld (Dubious Provenance)",
-              "text": "Start bij Evelyn Andrews Antiques in Capri. Aanvaard je Halifax’ bod, dan geeft hij zijn horloge als onderpand. Weiger je, bel hem dan later terug vóór het einde van het hoofdstuk, anders verdwijnen deel 2 en 3. Vertrouw hem in het motel in deel 2. In deel 3 ligt in een opslagcontainer ongeveer $2.500 aan cash en juwelen plus een ’32 Hustler. Spaar hem op het einde: zelfde buit, geen schade aan je Criminal Profile.",
+              "text": "Start bij Evelyn Andrews Antiques in Capri. Aanvaard je Halifax’ bod, dan geeft hij zijn horloge als onderpand. Weiger je, bel hem dan later terug vóór het einde van het hoofdstuk, anders verdwijnen deel 2 en 3. Vertrouw hem in het motel in deel 2. In deel 3 ligt in een opslagcontainer ongeveer $2.500 aan cash en juwelen plus een ’32 Hustler. Spaar hem op het einde: zelfde buit, geen schade aan je Criminal Profile. Bug: Lucia kan na Dubious Provenance geboeid blijven. Daar is nog geen oplossing voor, dus maak vooraf een save.",
               "missable": true
             },
             {
@@ -880,6 +902,14 @@
               "id": "bonussen",
               "title": "Claim je pre-order- en GTA+-bonussen",
               "text": "Vanaf dit hoofdstuk: de ’55 Vapid Stanier met de Shore Court Garage bij Ocean Beach (Vintage Vice City Pack) en de garage in Crosstown met de Elegy (GTA+). Zie ook de rubriek Ultimate Edition."
+            },
+            {
+              "id": "snapmatic-garage",
+              "title": "1010-muurschilderingen: garage en 1010 Cheetah",
+              "text": "Bij de start van Hoofdstuk 3 post @1010 een Snapmatic-bericht. Fotografeer de vijf muurschilderingen met de camera van je telefoon, staand op de zwart-witte markering: Crosstown (tegenover het treinstation), Rockridge (dak van San4San Parlor Apartments, via de noordelijke lift), Downtown (dak van Flavor’s Bar, vanaf New Quay Plaza), Downtown (dak van Mamma Cita’s Café, via het Piker Financial Center: deur openbreken, lift en de ladder van de antenne) en Ocean Beach (hoek van Hit ’n’ Run VC). Beloning: de garage Southside Storage (SW 6th Street in Salton, bij Slator Towing, code 1010), een custom ’95 Grotti Cheetah en de livery Artist 1010. Het bericht verschijnt niet meer vanaf ongeveer 46 tot 55% verhaalvoortgang.",
+              "missable": true,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/1010-cheetah.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/1010-cheetah.webp"
             }
           ]
         },
@@ -909,11 +939,6 @@
           "id": "onbevestigd",
           "title": "Onbevestigde meldingen",
           "items": [
-            {
-              "id": "snapmatic-garage",
-              "title": "Snapmatic-aanbod: garage met 1010 Cheetah",
-              "text": "Een bron meldt een tijdelijk Snapmatic-bericht met een gratis garage en een 1010 Cheetah. Een andere bron zegt dat je die garage krijgt door de vijf 1010-muurschilderingen te vinden. Kijk geregeld op je telefoon."
-            },
             {
               "id": "gil-later",
               "title": "Kluis van Gil later nog open?",
@@ -978,6 +1003,11 @@
               "id": "abe-75000",
               "title": "Hou $75.000 klaar voor Abe",
               "text": "Na Party Hard moet je $75.000 naar Abe Gonzalez sturen via BuckMe om het verhaal verder te zetten."
+            },
+            {
+              "id": "rekening-bevroren",
+              "title": "Zet je geld vóór Sunset op Family Savings",
+              "text": "Na Sunset (volgens sommige bronnen bij de start van Hoofdstuk 5) wordt je betaalrekening bevroren tot na Operation Savage Glory. Zet wat je wilt sparen vooraf op Family Savings."
             }
           ]
         },
@@ -988,7 +1018,7 @@
             {
               "id": "bad-driver",
               "title": "Bad Driver! (Felipe)",
-              "text": "Na Party Hard contacteert Andrea je over Felipe. Je vindt hem in een bar in Millport, als Jason of Lucia. Doe dit vóór Power Play, anders is de missie weg. Spaar je Felipe, dan krijg je later zijn auto via Collect Felipe’s Gift. Dood je hem, dan betaalt Andrea $20.000. Sla op voor je kiest. Volgens een database telt deze missie mee voor 100%.",
+              "text": "Na Party Hard contacteert Andrea je over Felipe. Je vindt hem in een bar in Millport, als Jason of Lucia. Doe dit vóór Power Play, anders is de missie weg. Spaar je Felipe, dan krijg je later zijn ’80 Declasse Impaler via Collect Felipe’s Gift. Registreer die ($1.050), anders ben je hem kwijt. Dood je hem, dan betaalt Andrea $20.000. Sla op voor je kiest. Volgens een database telt deze missie mee voor 100%.",
               "missable": true
             },
             {
@@ -1012,6 +1042,18 @@
               "missable": true,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/typhoon-squalo.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/typhoon-squalo.webp"
+            },
+            {
+              "id": "making-gainz",
+              "title": "Steroïden in Making Gainz (Lucia)",
+              "text": "Neemt Lucia de injectie, dan haalt ze Strength 5/5. Weigert ze, dan blijft haar maximum 4. Dat kan alleen tijdens de missie: na VCIA Takedown sluit de gym.",
+              "missable": true
+            },
+            {
+              "id": "pete-kz59",
+              "title": "Pete’s KZ-59 en de kluis van Pete",
+              "text": "In de hangar van Pilot Pete op Sundown Private Airfield (Waning Sands), tijdens The Last Mile: achterkamer achter de rode deur, code 3718. Pak het wapen op de tafel en open de kluis vóór je aan boord gaat. Alleen Jason.",
+              "missable": true
             }
           ]
         },
@@ -1019,6 +1061,11 @@
           "id": "tips-h4",
           "title": "Handig in dit hoofdstuk",
           "items": [
+            {
+              "id": "company-cars",
+              "title": "Company Cars: een gratis auto",
+              "text": "Na Pool Day spreek je Santino aan aan de receptie van het Y Hotel. Bij Status Auto Imports kies je uit de Pfister Comet S2, de ’88 Pfister Comet, de Canis Kamacho, de Gallivanter Baller ST-D en de Grotti Carbonizzare. Je houdt de auto. Volgens meowdb krijg je via de conciërge ook gratis de Thompson Court Garage."
+            },
             {
               "id": "y-hotel-autos-h4",
               "title": "Auto’s aan het Y Hotel",
@@ -1033,6 +1080,22 @@
               "id": "advanced-tracker",
               "title": "Ontgrendel het verwijderen van Advanced Trackers",
               "text": "Na Photo/Shoot: lever genoeg auto’s van Randy’s Wish List tot hij vraagt naar een ’64 Declasse Mamba GT (¡Dale Mamba!). Daarna kun je bij elke Pay ’n’ Spray auto’s met een Advanced Tracker registreren of verkopen."
+            },
+            {
+              "id": "apart",
+              "title": "Jason en Lucia apart",
+              "text": "Van Making Gainz tot VCIA Takedown zijn Jason en Lucia gescheiden. Doe wat je samen wilt doen dus vóór Making Gainz."
+            }
+          ]
+        },
+        {
+          "id": "onbevestigd",
+          "title": "Onbevestigde meldingen",
+          "items": [
+            {
+              "id": "draquon",
+              "title": "Draquon’s Nagasaki SFB 1000",
+              "text": "In de steeg achter de carrosseriewerkplaats van La Perle. Volgens één bron alleen tot het einde van Hoofdstuk 4."
             }
           ]
         },
@@ -1073,13 +1136,24 @@
           "items": [
             {
               "id": "geen-missables",
-              "title": "Niets definitief te missen",
-              "text": "Er is in dit hoofdstuk geen inhoud gevonden die je definitief kunt missen. Na de aftiteling kom je terug in free roam, net vóór Meet Abe."
+              "title": "Weinig definitief te missen",
+              "text": "Behalve de keuzes hieronder is er geen inhoud gevonden die je definitief kunt missen. Na de aftiteling kom je terug in free roam, net vóór Meet Abe."
             },
             {
               "id": "vrij-rondrijden",
               "title": "Free roam komt terug na Operation Savage Glory",
-              "text": "Tot dan zit je vast aan een reeks missies met een vast wantedniveau van vijf sterren."
+              "text": "Tot dan zit je vast aan een reeks missies met een vast wantedniveau van vijf sterren. Daarna werkt je betaalrekening weer en wordt Giorgio’s penthouse, met de Sky Garage, je nieuwe woning."
+            },
+            {
+              "id": "kledingkast-bug",
+              "title": "Bug: lege kledingkast in Bird in the Hand",
+              "text": "In Giorgio’s penthouse moet je je omkleden voor de gym, maar soms toont de kast alleen Exit. Maak daarom een manuele save vóór Sunset. Oplossing: verlaat de kast, wissel van personage en terug, of sluit het spel helemaal af en start opnieuw (niet via rustmodus)."
+            },
+            {
+              "id": "vc-baby",
+              "title": "Help Mattia in VC Baby",
+              "text": "Na Taking Liberties zitten Mattia en Kat in Giorgio’s penthouse en gaat Kat bevallen. Help je Mattia, dan speel je de missie. Weiger je, dan springt hij van het balkon en is de missie meteen voorbij. De keuze verandert een scène tijdens de aftiteling. Sla op voor je kiest.",
+              "missable": true
             },
             {
               "id": "abe-150000",
@@ -1089,7 +1163,7 @@
             {
               "id": "einde-factoren",
               "title": "Je einde hangt af van drie dingen",
-              "text": "Je Family Savings, je Criminal Profile en je relatie tussen Jason en Lucia op het moment dat je Protective Custody start. Zet overtollig geld op Family Savings vóór je naar Abe gaat.",
+              "text": "Je Family Savings, je Criminal Profile en je relatie tussen Jason en Lucia op het moment dat je Protective Custody start. Voor een van de eindes heb je volgens meerdere bronnen minstens $2 miljoen op Family Savings nodig. Zet overtollig geld op Family Savings vóór je naar Abe gaat.",
               "missable": true
             },
             {
@@ -1116,6 +1190,11 @@
           "title": "Na de aftiteling",
           "info": true,
           "items": [
+            {
+              "id": "mcclane",
+              "title": "McClane Garage: Jasons Ganado en Brian’s 1922",
+              "text": "East Hamlet, naast Big Shots: til de rolpoort op. Binnen staan Jasons ’70 Ganado met de upgrades uit Hoofdstuk 1 en Brian’s 1922-pistool. Volgens PowerPyx kun je hier al in Hoofdstuk 2 binnen."
+            },
             {
               "id": "na-cheats",
               "title": "Cheats en 100%",
@@ -1169,7 +1248,7 @@
             {
               "id": "v-meditatie",
               "title": "Meditatieplekken: 15 van 18",
-              "text": "Voor de trofee Positive Mental Attitude heb je alle 18 nodig."
+              "text": "Voor de trofee Positive Mental Attitude heb je alle 18 nodig: 9 per personage. De negende, Ascent, opent pas als je de andere acht hebt gedaan."
             },
             {
               "id": "v-styles",
@@ -1447,6 +1526,11 @@
               "id": "unieke-naam",
               "title": "Registreren wist de naam",
               "text": "Registreer je een unieke auto, dan verliest hij zijn speciale naam."
+            },
+            {
+              "id": "standouts-garage",
+              "title": "Zet speciale auto’s in een garage",
+              "text": "Speciale auto’s (standouts) kunnen verdwijnen als je een save herlaadt of na een missie. Zet ze in een garage voor je opslaat."
             }
           ]
         },
@@ -1525,10 +1609,12 @@
             },
             {
               "id": "felipe-auto",
-              "title": "Felipe’s auto",
-              "text": "Als je Felipe spaart in Bad Driver!. Zie Hoofdstuk 4.",
+              "title": "Felipe’s ’80 Declasse Impaler",
+              "text": "Als je Felipe spaart in Bad Driver!. Registreer hem ($1.050), anders ben je hem kwijt. Zie Hoofdstuk 4.",
               "missable": true,
-              "chapter": 4
+              "chapter": 4,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/declasse-80-impaler.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/declasse-80-impaler.webp"
             },
             {
               "id": "thrax",
@@ -1537,6 +1623,52 @@
               "chapter": 3,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/andrew-nodes-thrax.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/andrew-nodes-thrax.webp"
+            },
+            {
+              "id": "v1010-cheetah",
+              "title": "1010 Cheetah",
+              "text": "Custom ’95 Grotti Cheetah voor wie de vijf 1010-muurschilderingen fotografeert, samen met de garage Southside Storage. Het bericht verdwijnt als je te lang wacht. Zie Hoofdstuk 3.",
+              "chapter": 3,
+              "missable": true,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/1010-cheetah.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/1010-cheetah.webp"
+            },
+            {
+              "id": "tempesta-domestic",
+              "title": "Pegassi Tempesta (Domestic Timbers)",
+              "text": "Na Randy’s missie Delivery Day krijg je de garage Domestic Timbers in Balsero, met een Pegassi Tempesta.",
+              "chapter": 3,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/pegassi-tempesta.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/pegassi-tempesta.webp"
+            },
+            {
+              "id": "company-car",
+              "title": "Company Cars (Y Hotel)",
+              "text": "Na Pool Day kies je bij Status Auto Imports een Comet S2, ’88 Comet, Kamacho, Baller ST-D of Carbonizzare. Zie Hoofdstuk 4.",
+              "chapter": 4
+            },
+            {
+              "id": "jason-ganado",
+              "title": "Jasons ’70 Ganado (McClane Garage)",
+              "text": "East Hamlet, naast Big Shots, met de upgrades die je in Hoofdstuk 1 deed. Na het verhaal, of volgens PowerPyx al in Hoofdstuk 2. Zie Hoofdstuk 5.",
+              "chapter": 2,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/vapid-ganado.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/vapid-ganado.webp"
+            },
+            {
+              "id": "freddies-dubsta",
+              "title": "Freddie’s Dubsta",
+              "text": "Custom Benefactor Dubsta, de beloning van de bunker van Freddie Gibbs in North Leonard County. Zie Easter eggs.",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/freddies-dubsta.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/freddies-dubsta.webp"
+            },
+            {
+              "id": "draquon-sfb",
+              "title": "Draquon’s Nagasaki SFB 1000",
+              "text": "In de steeg achter de carrosseriewerkplaats van La Perle. Volgens één bron alleen tot het einde van Hoofdstuk 4.",
+              "chapter": 4,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/nagasaki-sfb-1000.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/nagasaki-sfb-1000.webp"
             }
           ]
         },
@@ -1566,7 +1698,7 @@
             {
               "id": "tracker-truc",
               "title": "Truc voor Advanced Trackers",
-              "text": "Laat Jason de gestolen auto rijden terwijl Lucia hem in een andere auto voorgaat naar Randy. Zolang Jason rijdt, gaat de tracker niet af. Dit is een glitch die later gepatcht kan worden.",
+              "text": "Laat Jason de gestolen auto rijden terwijl Lucia hem in een andere auto voorgaat naar Randy. Zolang Jason rijdt, gaat de tracker niet af. Dit is een glitch die later gepatcht kan worden. Of het na de updates van december nog werkt, is niet bevestigd.",
               "chapter": 3
             }
           ]
@@ -3667,6 +3799,11 @@
               "id": "uw-namen",
               "title": "Namen",
               "text": "Bronnen schrijven sommige pistolen als ‘1922’ en andere als ‘1992’. Kijk in het spel naar de juiste naam."
+            },
+            {
+              "id": "uw-herstart",
+              "title": "Opgelet bij een herstart",
+              "text": "Raap je tijdens een missie een uniek wapen op en herstart je daarna de missie, dan ben je het wapen kwijt."
             }
           ]
         },
@@ -3780,6 +3917,22 @@
               "text": "Te koop, winkel nog onbekend · $2.630",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/nightmare-kz-59.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/nightmare-kz-59.webp"
+            },
+            {
+              "id": "w-marabunta-grande-kz-59",
+              "title": "Marabunta Grande KZ-59",
+              "text": "Open container op de Nova Auto Junkyard, Hamlet (M7) · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/marabunta-grande-kz-59.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/marabunta-grande-kz-59.webp"
+            },
+            {
+              "id": "w-pete-s-kz-59",
+              "title": "Pete’s KZ-59",
+              "text": "Hangar van Pilot Pete op Sundown Private Airfield, Waning Sands: tafel achter de rode deur (code 3718), tijdens The Last Mile. Alleen Jason · Missie",
+              "chapter": 4,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/petes-kz-59.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/petes-kz-59.webp",
+              "missable": true
             }
           ]
         },
@@ -3893,6 +4046,50 @@
               "text": "Iron & Oak, Stockyard · $3.680",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/dazzler-dw-9.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/dazzler-dw-9.webp"
+            },
+            {
+              "id": "w-pocketblast-dsg",
+              "title": "Pocketblast DSG",
+              "text": "Griffin Shooting Range. Met demper en burst fire · $2.840",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/pocketblast-dsg.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/pocketblast-dsg.webp"
+            },
+            {
+              "id": "w-bae-luxe-s-w-10",
+              "title": "Bae-Luxe’s W-10",
+              "text": "Videoclip van Real Dimez in een hoge flat in Tequesta. Waarschijnlijk op te rapen tijdens die missie · Missie",
+              "chapter": 3,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/bae-luxes-w-10.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/bae-luxes-w-10.webp"
+            },
+            {
+              "id": "w-roxy-s-w-10",
+              "title": "Roxy’s W-10",
+              "text": "Videoclip van Real Dimez in een hoge flat in Tequesta. Waarschijnlijk op te rapen tijdens die missie · Missie",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/roxys-w-10.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/roxys-w-10.webp",
+              "chapter": 3
+            },
+            {
+              "id": "w-tyrone-s-w-10",
+              "title": "Tyrone’s W-10",
+              "text": "Beloning van Tyrone als je helpt een rivaliserende operatie uit te schakelen · Missie",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/tyrones-w-10.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/tyrones-w-10.webp"
+            },
+            {
+              "id": "w-furry-dw-9",
+              "title": "Furry DW-9",
+              "text": "Geschenk van een groep furries als je ze helpt ontsnappen aan de politie (Lucia, ’s nachts in een busje) · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/furry-dw-9.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/furry-dw-9.webp"
+            },
+            {
+              "id": "w-midlife-crisis-vf5",
+              "title": "Midlife Crisis VF5",
+              "text": "Smokkeloperatie op een landingsbaan in Kelly County · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/midlife-crisis-vf5.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/midlife-crisis-vf5.webp"
             }
           ]
         },
@@ -4051,6 +4248,13 @@
               "text": "Vice City Gun & Pawn, Rockridge · $5.930",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/bruiser-super400.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/bruiser-super400.webp"
+            },
+            {
+              "id": "w-marabunta-grande-hobo",
+              "title": "Marabunta Grande Hobo",
+              "text": "Opslagplaats achter de pandjeszaak van Hamlet: volg het geroep, twee M7-leden, open wapenkist · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/marabunta-grande-hobo.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/marabunta-grande-hobo.webp"
             }
           ]
         },
@@ -4085,6 +4289,20 @@
               "text": "Barrage Gun Supply, Southwind · $1.890",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/mossy-mediator.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/mossy-mediator.webp"
+            },
+            {
+              "id": "w-shack-attack-w-14",
+              "title": "Shack Attack W-14",
+              "text": "Richardson Hunting Supplies · $2.940",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/shack-attack-w-14.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/shack-attack-w-14.webp"
+            },
+            {
+              "id": "w-copperheads-w-14",
+              "title": "Copperheads W-14",
+              "text": "Zeecontainer vol sportartikelen in Millport (Ambrosia) · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/copperheads-w-14.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/copperheads-w-14.webp"
             }
           ]
         },
@@ -4361,6 +4579,36 @@
               "text": "Te koop, winkel nog onbekend · $1.160",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/mahi-nipper-38.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/mahi-nipper-38.webp"
+            },
+            {
+              "id": "w-brian-s-1992",
+              "title": "Brian’s 1922",
+              "text": "McClane Garage in East Hamlet, naast Big Shots: achteraan in het ventilatiebedrijf, til de rolpoort op. Na het verhaal, of volgens PowerPyx al in Hoofdstuk 2 · Gratis",
+              "chapter": 2,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/brians-1922.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/brians-1922.webp"
+            },
+            {
+              "id": "w-raul-s-1922",
+              "title": "Raul’s 1922",
+              "text": "Rauls planningsruimte in Stockyard (gameta) · Onbevestigd",
+              "chapter": 3,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/rauls-1922.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-1922.webp"
+            },
+            {
+              "id": "w-ej-s-k17",
+              "title": "EJ’s K17",
+              "text": "Bij het lichaam van crossracer EJ, langs de spoorweg in Manifest Canyon · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/ejs-k17.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/ejs-k17.webp"
+            },
+            {
+              "id": "w-dumpster-k17-mcd",
+              "title": "Dumpster K17 MCD",
+              "text": "Geschenk van een complotdenker die in een afvalcontainer woont · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/dumpster-k17-mcd.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/dumpster-k17-mcd.webp"
             }
           ]
         },
@@ -4503,6 +4751,13 @@
               "text": "Beloning van de Ghost Ship-easter egg bij de vuurtoren op Little Hardin Island · Gratis",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/cursed-knife.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/cursed-knife.webp"
+            },
+            {
+              "id": "w-candy-suxxx-bat",
+              "title": "Candy Suxxx Bat",
+              "text": "Huis van pornomagnaat Gil Reynolds, Peacock Estates · Gratis",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/candy-suxxx-bat.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/candy-suxxx-bat.webp"
             }
           ]
         },
@@ -4546,7 +4801,7 @@
             {
               "id": "w-raul-s-cqb-556",
               "title": "Raul’s CQB 556",
-              "text": "Nog niet gevonden · Onbekend",
+              "text": "Volgens gameta aan boord van Rauls jacht. Wanneer je erbij kunt, is nog niet bekend · Onbekend",
               "chapter": 3,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/rauls-cqb-556.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-cqb-556.webp"
@@ -4560,86 +4815,12 @@
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-heist-556.webp"
             },
             {
-              "id": "w-raul-s-1922",
-              "title": "Raul’s 1922",
-              "text": "Nog niet gevonden · Onbekend",
-              "chapter": 3,
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/rauls-1922.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-1922.webp"
-            },
-            {
-              "id": "w-pete-s-kz-59",
-              "title": "Pete’s KZ-59",
-              "text": "Nog niet gevonden · Onbekend",
-              "chapter": 4,
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/petes-kz-59.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/petes-kz-59.webp"
-            },
-            {
-              "id": "w-bae-luxe-s-w-10",
-              "title": "Bae-Luxe’s W-10",
-              "text": "Nog niet gevonden · Onbekend",
-              "chapter": 3,
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/bae-luxes-w-10.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/bae-luxes-w-10.webp"
-            },
-            {
               "id": "w-dwnply-s-k17",
               "title": "DWNPLY’s K17",
-              "text": "Nog niet gevonden · Onbekend",
+              "text": "Afgenomen van DWNPLY. Waar en wanneer is nog niet bekend · Onbekend",
               "chapter": 3,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/dwnplys-k17.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/dwnplys-k17.webp"
-            },
-            {
-              "id": "w-brian-s-1992",
-              "title": "Brian’s 1992",
-              "text": "Nog niet gevonden · Onbekend",
-              "chapter": 1,
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/brians-1922.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/brians-1922.webp"
-            },
-            {
-              "id": "w-roxy-s-w-10",
-              "title": "Roxy’s W-10",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/roxys-w-10.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/roxys-w-10.webp"
-            },
-            {
-              "id": "w-tyrone-s-w-10",
-              "title": "Tyrone’s W-10",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/tyrones-w-10.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/tyrones-w-10.webp"
-            },
-            {
-              "id": "w-furry-dw-9",
-              "title": "Furry DW-9",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/furry-dw-9.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/furry-dw-9.webp"
-            },
-            {
-              "id": "w-midlife-crisis-vf5",
-              "title": "Midlife Crisis VF5",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/midlife-crisis-vf5.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/midlife-crisis-vf5.webp"
-            },
-            {
-              "id": "w-marabunta-grande-hobo",
-              "title": "Marabunta Grande Hobo",
-              "text": "Mogelijk in een industriegebouw ten zuiden van Hamlet · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/marabunta-grande-hobo.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/marabunta-grande-hobo.webp"
-            },
-            {
-              "id": "w-copperheads-w-14",
-              "title": "Copperheads W-14",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/copperheads-w-14.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/copperheads-w-14.webp"
             },
             {
               "id": "w-mister-mangrove-laird-350",
@@ -4647,20 +4828,6 @@
               "text": "Nog niet gevonden · Onbekend",
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/mister-mangrove-laird-350.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/mister-mangrove-laird-350.webp"
-            },
-            {
-              "id": "w-ej-s-k17",
-              "title": "EJ’s K17",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/ejs-k17.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/ejs-k17.webp"
-            },
-            {
-              "id": "w-dumpster-k17-mcd",
-              "title": "Dumpster K17 MCD",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/dumpster-k17-mcd.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/dumpster-k17-mcd.webp"
             }
           ]
         }
@@ -6638,7 +6805,7 @@
             {
               "id": "k-palmer",
               "title": "Palmer Fishing Warehouse: 1886",
-              "text": "Watson Bay, La Polilla Negra (één bron)."
+              "text": "Watson Bay, La Polilla Negra (één bron). Werkt het niet, probeer dan 1887."
             },
             {
               "id": "k-janjak",
@@ -6658,7 +6825,7 @@
             {
               "id": "k-saber",
               "title": "Saber Shipping Yard: 8046",
-              "text": "Little Cuba (één bron)."
+              "text": "Little Cuba (één bron). Twee andere bronnen geven 1122 voor de Saber Shipping Facility in Balsero: mogelijk een andere plek."
             },
             {
               "id": "k-black-eagle-deur",
@@ -6669,6 +6836,31 @@
               "id": "k-black-eagle-kluis",
               "title": "Black Eagle-magazijn, kluis: 031462",
               "text": "Bevat de Black Eagle Import Kalinga .50."
+            },
+            {
+              "id": "k-thirsty-wolf",
+              "title": "Thirsty Wolf Biker Hideout: 1982",
+              "text": "Bevestigd door twee bronnen."
+            },
+            {
+              "id": "k-saber-balsero",
+              "title": "Saber Shipping Facility (Balsero): 1122",
+              "text": "Bevestigd door twee bronnen."
+            },
+            {
+              "id": "k-leonida-carrier",
+              "title": "Leonida Carrier Warehouse: 9256",
+              "text": "Balsero. Hier ligt ook de GRX 556."
+            },
+            {
+              "id": "k-chatfield",
+              "title": "Chatfield Storage & Logistics: 5800",
+              "text": "Waxman Island. Hier ligt ook de Quarter Mile ES9."
+            },
+            {
+              "id": "k-wasserette",
+              "title": "Verlaten wasserette (Belville): 62412",
+              "text": "Bevestigd door twee bronnen."
             }
           ]
         },
@@ -6742,6 +6934,118 @@
               "id": "k-grayson",
               "title": "Garage met de Declasse Vamos, Grayson: 2727",
               "text": "Deurcode (één bron)."
+            },
+            {
+              "id": "k-watson-safehouse",
+              "title": "Safehouse in Watson Bay: 1819",
+              "text": "Bevestigd door twee bronnen."
+            },
+            {
+              "id": "k-1010",
+              "title": "Southside Storage (1010-garage): 1010",
+              "text": "SW 6th Street in Salton, bij Slator Towing. Pas na de vijf 1010-muurschilderingen (Hoofdstuk 3).",
+              "chapter": 3
+            },
+            {
+              "id": "k-platypus",
+              "title": "Vrachtschip Platypus IV: 290428",
+              "text": "Millport. Zie Easter eggs."
+            }
+          ]
+        },
+        {
+          "id": "een-bron",
+          "title": "Van één bron",
+          "items": [
+            {
+              "id": "k1-deserted-home",
+              "title": "Verlaten huis in Emerald Springs: 23554",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-big-day",
+              "title": "Big Day Motel, kamer 115: 4242",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-stormy",
+              "title": "Kluis van Stormy: 7869",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-burg",
+              "title": "BURG Industries (onder water): 80085",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-belpoint",
+              "title": "Scheepswrak bij Belpoint: 731997",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-gabriella",
+              "title": "Vrachtschip Gabriella: 0521",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-mount-hailes",
+              "title": "Mount Hailes Country Club: 1818",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-royal-bay",
+              "title": "Royal Bay Marina: 0135",
+              "text": "(één bron, kan volgens de bron verschillen per spel)"
+            },
+            {
+              "id": "k1-legendary",
+              "title": "Legendary Custom Jewelry (Mall Rats): 4207",
+              "text": "(één bron, kan verschillen per spel)"
+            },
+            {
+              "id": "k1-rococo",
+              "title": "Rococo Rich: 5853",
+              "text": "Juwelier (één bron)."
+            },
+            {
+              "id": "k1-icegem",
+              "title": "ICEGEM: 2532",
+              "text": "Juwelier (één bron)."
+            },
+            {
+              "id": "k1-blanc",
+              "title": "Blanc & Giroux: 1632",
+              "text": "Juwelier (één bron)."
+            },
+            {
+              "id": "k1-covgari",
+              "title": "Covgari: 0502",
+              "text": "Juwelier (één bron)."
+            },
+            {
+              "id": "k1-roval",
+              "title": "Roval Jewelry: 7256",
+              "text": "Juwelier (één bron)."
+            },
+            {
+              "id": "k1-raul-garage",
+              "title": "Garage van Raul (Waxman Island): 2404",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-kitty-litter",
+              "title": "Garage bij het Kitty Litter-lab (Balsero): 1999",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-red-apple",
+              "title": "Garage van Red Apple Orchard (Kelly County): 360782",
+              "text": "(één bron)"
+            },
+            {
+              "id": "k1-paardenmonument",
+              "title": "Paardenmonument in Manifest Canyon: 7304",
+              "text": "Leidt naar een ritueelkamer bij Lake Tallaloko (één bron)."
             }
           ]
         }
@@ -7042,6 +7346,53 @@
           ]
         },
         {
+          "id": "bugs",
+          "title": "Updates en bekende bugs",
+          "info": true,
+          "items": [
+            {
+              "id": "update-1030",
+              "title": "Update 1.0.3.0 (30 november)",
+              "text": "Loste blokkades in het verhaal op in alle hoofdstukken, waaronder de bug met de vermiste personen in Hoofdstuk 3. Ook: ontbrekende Ultimate Edition-inhoud in winkels, de rente van BuckMe en de tijd die in Hoofdstuk 2 stilstond."
+            },
+            {
+              "id": "update-1031",
+              "title": "Update 1.0.3.1 (8 december)",
+              "text": "Oplossingen voor Fully Catered, Power Play, de tassen met explosieven in The Cartel Heist na een dood, Joey’s Mod Shop, autosaves en wantedniveaus. De glitch om stashtassen te dupliceren door te hurken werkt niet meer. De geldfarm in Apollo Aggregates werkt nog."
+            },
+            {
+              "id": "bug-standouts",
+              "title": "Speciale auto’s kunnen verdwijnen",
+              "text": "Na het herladen van een save of na een missie kan een speciale auto weg zijn. Zet hem in een garage voor je opslaat."
+            },
+            {
+              "id": "bug-herstart",
+              "title": "Herstart geen missie met een uniek wapen",
+              "text": "Raap je in een missie een uniek wapen op en herstart je de missie, dan ben je het wapen kwijt."
+            },
+            {
+              "id": "bug-atm",
+              "title": "Sla niet op aan de bankautomaat",
+              "text": "Opslaan terwijl je personage geld afhaalt, geeft een bug."
+            },
+            {
+              "id": "bug-outfits",
+              "title": "Outfits verdwijnen",
+              "text": "Je kofferbak kan 5/5 outfits tonen terwijl er lege plekken in zitten. Neem een screenshot van je outfits, sluit het spel helemaal af en start opnieuw (op Xbox niet via Quick Resume), en koop ontbrekende kleren niet opnieuw."
+            },
+            {
+              "id": "bug-kledingkast",
+              "title": "Lege kledingkast in Bird in the Hand",
+              "text": "Toont de kast in Giorgio’s penthouse alleen Exit, wissel dan van personage en terug of herstart het spel. Zie Hoofdstuk 5."
+            },
+            {
+              "id": "bug-handboeien",
+              "title": "Lucia blijft geboeid",
+              "text": "Na Dubious Provenance kan Lucia geboeid blijven. Daar is nog geen oplossing voor: maak vooraf een save."
+            }
+          ]
+        },
+        {
           "id": "wapens",
           "title": "Wapens en upgrades",
           "info": true,
@@ -7090,6 +7441,21 @@
               "id": "politieauto",
               "title": "Noodvoorraad: politieauto’s",
               "text": "Uit de kofferbak van een politieauto kun je een jachtgeweer, een karabijn en een vest halen."
+            },
+            {
+              "id": "trefferkleuren",
+              "title": "Kleuren van de hitmarker",
+              "text": "Wit: geraakt, maar nog in leven. Geel: uitgeschakeld maar nog in leven. Rood: gedood of dodelijk gewond."
+            },
+            {
+              "id": "vijandwapens",
+              "title": "Wapens van vijanden",
+              "text": "Een wapen dat je van een vijand afneemt, kun je gebruiken tot de munitie op is. Je kunt het wel in je kofferbak bewaren."
+            },
+            {
+              "id": "munitielimiet",
+              "title": "Beperkte munitie",
+              "text": "Je draagt maar een paar honderd kogels per wapen. Vul bij voor een grote klus."
             }
           ]
         },
@@ -7098,6 +7464,11 @@
           "title": "Geld",
           "info": true,
           "items": [
+            {
+              "id": "portefeuille",
+              "title": "Je portefeuille gaat tot $20.000",
+              "text": "Meer cash kun je niet op zak hebben. Stort tijdig."
+            },
             {
               "id": "storten",
               "title": "Stort na elke klus",
@@ -7164,6 +7535,26 @@
               "id": "criminal-profile",
               "title": "Hou je Criminal Profile proper",
               "text": "Je profiel gaat van Professional naar Irredeemable, en die laatste stap is blijvend. Vermijd onnodig geweld en bedreig mensen liever dan te schieten. Met een Professional-profiel ontsnap je makkelijker. Hou D-pad rechts ingedrukt om je profiel te zien."
+            },
+            {
+              "id": "sterkleuren",
+              "title": "Kleuren van de wantedsterren",
+              "text": "Wit: de politie onderzoekt een misdaad van jou. Witte rand: de misdaad is bekend, maar niet aan jou gelinkt. Grijs: ze weten dat jij het was, maar zijn je kwijt. Rode rand: je lijkt niet op het signalement. Rood: ze zoeken actief naar iemand die op jou lijkt."
+            },
+            {
+              "id": "zoekzones",
+              "title": "Blauwe en rode zoekzones",
+              "text": "Een blauwe zone betekent dat je nog niet aan de misdaad gelinkt bent, een rode zone dat dat wel zo is."
+            },
+            {
+              "id": "bukken-auto",
+              "title": "Duik weg in je auto",
+              "text": "Hou Cirkel/B ingedrukt in de auto om weg te duiken, zodat agenten je niet zien."
+            },
+            {
+              "id": "hondensnacks",
+              "title": "Leid waakhonden af",
+              "text": "Koop dierensnacks in een buurtwinkel en gebruik ze om waakhonden af te leiden. Schiet naast een hond in de grond om hem weg te jagen in plaats van hem te doden."
             }
           ]
         },
@@ -7211,6 +7602,41 @@
               "id": "instellingen",
               "title": "Richtinstellingen",
               "text": "Onder Settings › Gameplay › Combat stel je Targeting (Partial of Free Aim), de sterkte van aim assist en Quick Draw in."
+            },
+            {
+              "id": "focus-kleuren",
+              "title": "Kleuren in Focus-modus",
+              "text": "Rood: wapens, explosieven of vijanden. Paars: drugs. Groen: cash. Wit: dingen waarmee je iets kunt doen."
+            },
+            {
+              "id": "claxon",
+              "title": "Toeteren en pinken",
+              "text": "Klik de linkerstick in om te toeteren. Met links of rechts op de D-pad zet je je richtingaanwijzer aan, en tegemoetkomend verkeer laat je dan voor."
+            },
+            {
+              "id": "cruise",
+              "title": "Rijden aan de snelheidslimiet",
+              "text": "Hou R2/RT half ingedrukt om aan de snelheidslimiet te rijden. Op de PS5 klik je eerst de adaptieve trigger in. Handig als je niet wilt opvallen."
+            },
+            {
+              "id": "achterbank",
+              "title": "Achterin stappen",
+              "text": "Hou Driehoek/Y ingedrukt naast een auto om op de achterbank te gaan zitten."
+            },
+            {
+              "id": "partner-volgt",
+              "title": "Laat je partner volgen",
+              "text": "Laat je partner rijden en stap zelf in een andere auto: hij of zij volgt je dan in de tweede auto."
+            },
+            {
+              "id": "wegduwen",
+              "title": "Vijanden wegduwen",
+              "text": "Druk L2/LT en R2/RT samen in om een vijand vast te grijpen en weg te duwen."
+            },
+            {
+              "id": "voertuigschade",
+              "title": "Minder herstelkosten",
+              "text": "Zet in de instellingen Reduced Vehicle Damage aan. Je auto’s raken minder beschadigd en herstellen kost minder."
             }
           ]
         }
@@ -7231,7 +7657,7 @@
             {
               "id": "r-bediening",
               "title": "Zender kiezen",
-              "text": "Hou de D-pad naar links ingedrukt in een voertuig of bij een radio, en wissel van zender met L1/LB en R1/RB. Te voet luister je via de koptelefoon of oortjes van je smartphone."
+              "text": "Hou de D-pad naar links ingedrukt in een voertuig of bij een radio, en wissel van zender met L1/LB en R1/RB. Te voet heb je draadloze oortjes nodig: die koop je in een elektronicawinkel."
             },
             {
               "id": "r-aantal",
@@ -7318,7 +7744,7 @@
             {
               "id": "r-thrillbilly",
               "title": "Thrillbilly Mud Club Radio",
-              "text": "Rock en nu-metal. Onder meer Linkin Park en Korn. Vermeld door één bron, mogelijk alleen te horen bij de Mud Club."
+              "text": "Rock en nu-metal. Onder meer Linkin Park en Korn. Nog niet bevestigd: GTABase heeft er een pagina over, maar mogelijk is de zender alleen te horen bij de Mud Club."
             }
           ],
           "info": true
@@ -7519,6 +7945,21 @@
               "id": "ee-tmnt",
               "title": "Ninja Turtles",
               "text": "In de riolen van East Lummox County, ten zuiden van Lake Tallaloko en onder de wietkwekerij van M7. Ga na 22 uur om de schildpadden en Splinter te zien."
+            },
+            {
+              "id": "ee-alien-einde",
+              "title": "De alien onder South Point Airfield",
+              "text": "Het einde van de alien-reeks speelt zich af onder South Point Airfield (code 2341). Schiet je de alien neer, dan sterf je door zenuwgas."
+            },
+            {
+              "id": "ee-spookkat",
+              "title": "Spookkat op de dierenbegraafplaats",
+              "text": "Op de dierenbegraafplaats in Grayson roept een kaarsenritueel een spookkat op: Gomez, die ook als dier meetelt."
+            },
+            {
+              "id": "ee-cool-dog",
+              "title": "Cool Dog vindt geld",
+              "text": "Cool Dog kan je naar een verborgen voorraad cash leiden (één bron)."
             }
           ]
         },
@@ -7529,7 +7970,7 @@
             {
               "id": "ee-bunker",
               "title": "Presidentiële bunker",
-              "text": "Sharktooth Island: de ingang ligt op de noordkust. Deurcode 010317, kluiscode 2975 voor Russo’s 1922. Daarna de IAA Black Site bij Big Pine (085355) voor de Cold War 556 en een Hauners Ridgway-tank. Brainwashed volgt daarna."
+              "text": "Sharktooth Island: de ingang ligt op de noordkust. Deurcode 010317, kluiscode 2975 voor Russo’s 1922. Daarna de IAA Black Site bij Big Pine (085355) voor de Cold War 556 en een Hauners Ridgway-tank. Brainwashed volgt daarna. De opdracht start bij Jose Bermudez, bij het Friends of Freedom-monument in Downtown. Eén bron noemt als beloning een Pea Shooter en een Girardi ES9 in plaats van de 556 en de tank."
             },
             {
               "id": "ee-frampton",
@@ -7539,7 +7980,7 @@
             {
               "id": "ee-paasei",
               "title": "Een echt paasei",
-              "text": "Bovenop de hoogste tv-toren van Vice City. Klim naar boven, pak een ei en gooi het."
+              "text": "Op de Bluegrass Antenna Mast ten noorden van Hamlet (South Vice-Dale County): 6 à 7 minuten klimmen, bovenaan ligt een parachute. Pak het ei en gooi het. Oudere bronnen spraken van de hoogste tv-toren van Vice City."
             },
             {
               "id": "ee-ritueel",
@@ -7560,6 +8001,21 @@
               "id": "ee-noflushers",
               "title": "#NOFLUSHERS-poster",
               "text": "Toilet op Corsair Key. Start The Final Flush, zie Permanente boosts."
+            },
+            {
+              "id": "ee-platypus",
+              "title": "Vrachtschip Platypus IV",
+              "text": "In Millport. Aan boord hangt een kaart van Liberty City, en de kluis opent met 290428."
+            },
+            {
+              "id": "ee-freddie",
+              "title": "Bunker van Freddie Gibbs",
+              "text": "Noordwesten van North Leonard County. Spring over het hek via de watertoren, ontwijk de mijnen met Focus en noteer het nummer. Na 1 à 2 dagen krijg je een sms. Ga terug via de tractoren en kies of je blijft of vertrekt. Beloning: Freddie’s Dubsta, en orkanen worden vrijgespeeld. Blijf je, dan krijg je een pyjama maar daalt je relatie."
+            },
+            {
+              "id": "ee-vercetti",
+              "title": "Tommy Vercetti-portaal (onbevestigd)",
+              "text": "Volgens één bron: ontsnap met zes sterren in een tank naar de LPL Turtle Head-centrale en je belandt in de Malibu Club van 2002."
             }
           ]
         },
@@ -7616,7 +8072,7 @@
             {
               "id": "ee-arthur-hoed",
               "title": "Hoed van Arthur Morgan",
-              "text": "Rommelmarkt in het zuiden van Port Gellhorn, voor $35.",
+              "text": "Rommelmarkt in het zuiden van Port Gellhorn, voor $35. Een andere bron noemt de rommelmarkt aan Orchard Avenue, waar de hoed Genuine Cowboy Hat heet.",
               "chapter": 2
             },
             {
@@ -7624,6 +8080,26 @@
               "title": "Sporen van een seriemoordenaar",
               "text": "Aanwijzingen rond Mandy in Key Lento.",
               "chapter": 1
+            },
+            {
+              "id": "ee-undead",
+              "title": "Schilderij uit Undead Nightmare",
+              "text": "In een garage in het noordelijkste gebouw van de Rialto Islands hangt een schilderij met het jade masker uit Red Dead Redemption: Undead Nightmare."
+            },
+            {
+              "id": "ee-paul-walker",
+              "title": "Eerbetoon aan Paul Walker",
+              "text": "De groene Maibatsu ’97 Penumbra FF in een villagarage op Vespucci Island (via de zijingang) verwijst naar zijn auto uit The Fast and the Furious."
+            },
+            {
+              "id": "ee-collateral",
+              "title": "Collateral",
+              "text": "Willekeurige gebeurtenis: een huurmoordenaar neemt Jasons auto en laat zich naar Harborside Park rijden."
+            },
+            {
+              "id": "ee-scarface",
+              "title": "Scarface",
+              "text": "Sunlite Motel aan Shore Drive, Ocean Beach, tussen 12 en 13 uur. Op de tweede verdieping ligt ook de Little Friend W-10."
             }
           ]
         }

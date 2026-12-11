@@ -35,7 +35,7 @@
       search: "Zoeken", searchPh: "Zoek in de hele gids", onlyMissable: "Verdwijnt na hoofdstuk",
       showSpoilers: "Spoilers weergeven", hideDone: "Verberg afgevinkt", offline: "Je bent offline. Je ziet de laatst geladen versie van de gids.",
       resetChapter: "Vinkjes van dit hoofdstuk wissen", resetRubric: "Vinkjes van deze rubriek wissen", relock: "Terugzetten",
-      footer: "Onofficiële fangids. Niet verbonden aan Rockstar Games.", updated: (d) => `Inhoud bijgewerkt op ${d}`,
+      footer: "Onofficiële fangids. Niet verbonden aan Rockstar Games.", updated: "Laatst bijgewerkt:",
       navGroups: "Categorieën", navParts: "Onderdelen", navLinks: "Externe links", controller: "Controller", language: "Taal",
       unlockConfirm: (t) => `Ben je al aan ${t} begonnen?\n\nDan wordt dit hoofdstuk zichtbaar, met missienamen en details die het verhaal kunnen verklappen.`,
       overviewSub: "Je voortgang in de hele gids, en een backup van je vinkjes.",
@@ -691,13 +691,24 @@
     syncOnline();
   }
 
+  // Datum van de laatste inhoudsupdate, bovenaan op elke pagina
+  function renderUpdated(iso) {
+    const box = $("updatedTop");
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    if (!box || !m) return;
+    const date = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    const label = date.toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric" });
+    box.replaceChildren(T().updated, " ", el("time", { datetime: iso, text: label }));
+    box.hidden = false;
+  }
+
   async function loadContent() {
     try {
       const res = await fetch("content.json", { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       content = await res.json();
       if (!Array.isArray(content.chapters) || !content.chapters.length) throw new Error("no chapters");
-      if (content.updated) $("updated").textContent = T().updated(content.updated);
+      renderUpdated(content.updated);
       if (content.imageCredit) {
         $("imgCredit").replaceChildren(T().imgFooter, " ", el("a", { href: content.imageCredit.url, target: "_blank", rel: "noopener", text: content.imageCredit.label }));
       }
