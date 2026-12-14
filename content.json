@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "links": [
     {
       "label": "Interactieve kaart met alles (MapGenie)",
@@ -7052,6 +7052,432 @@
       ]
     },
     {
+      "id": "overvallen",
+      "kind": "rubric",
+      "group": "info",
+      "title": "Overvallen",
+      "subtitle": "De beste aanpak per soort zaak: van buurtwinkel tot bankkluis",
+      "platformSwitch": true,
+      "sections": [
+        {
+          "id": "basis",
+          "title": "Voor elke overval",
+          "info": true,
+          "items": [
+            {
+              "id": "basis-spullen",
+              "title": "Wacht op de juiste spullen",
+              "text": "Twee dingen maken overvallen veel makkelijker. De Snap Gun krijg je van Yasmani na je eerste juwelenlevering in Hoofdstuk 3: daarmee open je achterdeuren zonder lawaai. De Dye Pack Jammer krijg je in de missie Credit Check (Hoofdstuk 3). Zonder dat apparaat ontploffen de verfpatronen in gemerkte biljetten en is die buit waardeloos."
+            },
+            {
+              "id": "basis-opslaan",
+              "title": "Sla eerst op",
+              "text": "Word je gearresteerd of ga je dood, dan verlies je je cash en alle buit in je tassen. Met een save probeer je opnieuw, en de tweede keer weet je al waar het alarm, de camera’s en de bewakers zitten."
+            },
+            {
+              "id": "basis-verkennen",
+              "title": "Verken als klant",
+              "text": "Loop eerst zonder masker binnen. Met Focus ({L3} + {R3}) zie je personeel, bewakers, buit en het alarmpaneel. Markeer bewakers met rechts op de D-pad. De kaart toont de plattegrond: groen achter een gebouw wijst vaak op een achterdeur."
+            },
+            {
+              "id": "basis-vermomming",
+              "title": "Vermom je pas bij de start",
+              "text": "Zet een masker, pet of bril op vlak voor je toeslaat, zodat camera’s je niet herkennen. Achteraf: masker af, een andere outfit uit je kofferbak, en doe kleding met een rood icoon uit."
+            },
+            {
+              "id": "basis-vluchtauto",
+              "title": "Zet je vluchtauto klaar",
+              "text": "Bij een luide overval parkeer je vlak voor de uitgang die je gaat gebruiken, bij een stille in een parkeergarage in de buurt. Neem liefst een andere auto dan die waarmee je kwam verkennen. Volgens Beebom laat je de motor draaien door bij het uitstappen twee keer {triangle} te drukken."
+            },
+            {
+              "id": "basis-partner",
+              "title": "Neem je partner mee",
+              "text": "Je partner dekt je, houdt klanten in toom en draagt extra buit: elk personage kan twee tassen dragen. Ga na de klus elk een andere kant op."
+            },
+            {
+              "id": "basis-stil",
+              "title": "Werk stil en zonder doden",
+              "text": "Gebruik een wapen met demper. Richt op de gele zones (de knieën werken het best) om iemand uit te schakelen zonder te doden: je vizier wordt dan geel. Burgers verwonden maakt je Criminal Profile slechter, en dat telt mee voor het einde."
+            },
+            {
+              "id": "basis-alarm",
+              "title": "Eerst het alarm, dan de beelden",
+              "text": "Het alarmpaneel is een wit kastje aan de muur, meestal achteraan. Schakel het uit voor je een vitrine of deur forceert. Vernietig daarna de recorder of laptop in het kantoor. Camera’s met een wolkje sturen hun beelden online: die schiet je kapot op weg naar binnen."
+            },
+            {
+              "id": "basis-klanten",
+              "title": "Jaag klanten weg",
+              "text": "Richt op een klant en druk {square} om hem weg te jagen, of praat hem weg met Defuse. Getuigen bellen de politie."
+            },
+            {
+              "id": "basis-vluchten",
+              "title": "Ontsnappen",
+              "text": "Breek het zichtcontact en verlaat de rode zone. Wissel van outfit en van auto, of laat je auto overspuiten bij Pay ’n’ Spray ($200). Met 4 of 5 sterren duik je onder een brug of vlucht je per boot. Overval dezelfde zaak niet opnieuw zolang er nog heat hangt: de politie is er dan sneller."
+            },
+            {
+              "id": "basis-heler",
+              "title": "Verkoop aan de juiste heler",
+              "text": "Yasmani (Tropik Haze, Little Cuba) betaalt het meest voor juwelen en gemerkte biljetten. Tyrone (La Perle, vanaf Hoofdstuk 3) betaalt het meest voor drugs. Dunk’s Trailer betaalt weinig, net als Brian en Donnie in Hoofdstuk 1. Gestolen auto’s gaan naar Moses, Randy of Pay ’n’ Spray, verzamelobjecten naar een pandjeshuis. Verkoop je voor $250.000 aan gemerkte biljetten, dan krijg je de trofee Dime on the Dollar."
+            },
+            {
+              "id": "basis-storten",
+              "title": "Stort na elke klus",
+              "text": "Je kunt maximaal $20.000 cash op zak hebben, en wat je op zak hebt ben je kwijt bij een arrestatie."
+            }
+          ]
+        },
+        {
+          "id": "winkels",
+          "title": "Winkels, tankstations en fastfood",
+          "info": true,
+          "items": [
+            {
+              "id": "winkels-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "Kan vanaf het begin. Bijna elke winkel met een deur kun je overvallen, ook zonder icoon op de kaart. De kassa bevat meestal een paar honderd dollar; met de achterkamer erbij kom je tot zo’n $2.000. Fastfood zoals Pollo Diablo levert $1.000 tot $3.000 op."
+            },
+            {
+              "id": "winkels-dreigen",
+              "title": "Bedreig de kassier",
+              "text": "Trek je wapen, richt met {L2} op de kassier en druk {square} om te dreigen: hij maakt de kassa leeg. Doet hij dat niet, open dan zelf de kassa met {triangle} en tik tot alles op is. Hou je wapen op hem gericht, anders grijpt hij misschien zelf naar een wapen."
+            },
+            {
+              "id": "winkels-achterkamer",
+              "title": "Kijk in de achterkamer",
+              "text": "Daar staat vaak een geldkistje en soms een kluis. Focus toont welke medewerker de code kent. Een explosief opent de kluis ook, maar maakt lawaai en beschadigt een deel van het geld."
+            },
+            {
+              "id": "winkels-vertrek",
+              "title": "Wis de beelden en vertrek",
+              "text": "Vernietig de camerabeelden, ga via de achterdeur naar buiten en wissel van outfit. Een winkeloverval levert 1 of 2 sterren op."
+            },
+            {
+              "id": "winkels-dicht",
+              "title": "Daarna een tijd dicht",
+              "text": "Een beroofde winkel sluit een tijd. Kom je terug voor hij is aangevuld, dan levert hij minder op."
+            }
+          ]
+        },
+        {
+          "id": "pandjes",
+          "title": "Pandjeshuizen",
+          "info": true,
+          "chapter": 2,
+          "items": [
+            {
+              "id": "pandjes-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "Vanaf Coffee Break (Hoofdstuk 2). 15 pandjeshuizen, goed voor $1.000 tot $10.000. Ernesto’s Pawn in Southside levert $4.500 tot $12.000 op."
+            },
+            {
+              "id": "pandjes-alarm",
+              "title": "Eerst het alarm, dan de eigenaar",
+              "text": "Schakel eerst de beveiliging achteraan uit: dan heb je veel meer tijd voor de politie er is. Bedreig daarna de eigenaar voor de kluiscode, die in elke zaak anders is."
+            },
+            {
+              "id": "pandjes-vitrines",
+              "title": "Vitrines als laatste",
+              "text": "Een vitrine inslaan zet het alarm af. Doe dat pas als de kluis leeg is en je klaar bent om te vertrekken."
+            }
+          ]
+        },
+        {
+          "id": "juweliers",
+          "title": "Juweliers",
+          "info": true,
+          "chapter": 3,
+          "items": [
+            {
+              "id": "juweliers-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "Na Yasmani’s Jewelry Jobs (Hoofdstuk 3): 20 juweliers, goed voor $10.000 tot $25.000 per overval. Skala en Kowalski in Leonard County leveren het meest op. ICEGEM, Rococo Rich en Covgari hebben gemiddelde beveiliging."
+            },
+            {
+              "id": "juweliers-nacht",
+              "title": "Ga ’s nachts en via achteren",
+              "text": "’s Nachts zijn er minder klanten. Open de achterdeur met de Snap Gun. Bij Victoria Lee Jeweler (Capri) en Blanc & Giroux (Decor District) omzeil je zo het alarm."
+            },
+            {
+              "id": "juweliers-binnen",
+              "title": "Alarm, beelden en code",
+              "text": "Schakel in de achterkamer het beveiligingspaneel uit en vernietig de camerabeelden. De kluiscode staat op een geeltje in het kantoor. Een medewerker bedreigen is een laatste redmiddel."
+            },
+            {
+              "id": "juweliers-kluis",
+              "title": "De kluis telt, de vitrines zijn extra",
+              "text": "De overval telt pas als voltooid met de kluis erbij. Sla daarna eventueel nog de vitrines in voor extra juwelen."
+            },
+            {
+              "id": "juweliers-sneakthief",
+              "title": "Trofee Sneakthief",
+              "text": "Beroof een juwelier zonder gezien te worden. Het makkelijkst bij Richardson Jewelry & Diamonds in Downtown: achterdeur open met de Snap Gun, code van het bureau, alarm uit naast de deur, gehurkt verder, beelden vernietigen, kluis open en langs dezelfde weg terug. Blaas de kluis niet op."
+            }
+          ]
+        },
+        {
+          "id": "payday",
+          "title": "Payday Loans",
+          "info": true,
+          "chapter": 3,
+          "items": [
+            {
+              "id": "payday-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "Na Credit Check (Hoofdstuk 3) koop je bij Yasmani voor $1.000 de tip Payday Loans Jobs. Er zijn 7 zaken. Southside en Quick Buck in La Perle: $5.000 tot $15.000. Little Cuba heeft hoge beveiliging en levert $15.000 tot $25.000 op. Je krijgt gemerkte biljetten."
+            },
+            {
+              "id": "payday-wapen",
+              "title": "Trek je wapen vóór je richt",
+              "text": "Anders krijg je alleen praatopties. Richt met {L2}, druk {square} om te dreigen en blijf {square} drukken bij ‘Anything else?’."
+            },
+            {
+              "id": "payday-bewaker",
+              "title": "Let op de bewaker",
+              "text": "In de lobby staat een geüniformeerde bewaker. Hou hem onder schot of schakel hem eerst uit."
+            },
+            {
+              "id": "payday-loket",
+              "title": "Aan het loket",
+              "text": "Druk {triangle} bij Marked bills: elke greep levert ongeveer $180 op. Neem daarna de kluis achteraan mee."
+            }
+          ]
+        },
+        {
+          "id": "banken",
+          "title": "Kleine banken",
+          "info": true,
+          "chapter": 3,
+          "items": [
+            {
+              "id": "banken-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "Na Credit Check (Hoofdstuk 3): 14 kleine banken, goed voor $5.000 tot $45.000 in gemerkte biljetten. De beste zijn Lombank Bayside, Lombank Ocean Beach en Druthers State Bank. Begin bij ShoreFront: de enige kleine bank met lage beveiliging."
+            },
+            {
+              "id": "banken-jammer",
+              "title": "Nooit zonder Dye Pack Jammer",
+              "text": "Zonder dat apparaat ontploffen de verfpatronen zodra je wegrijdt en is het geld waardeloos."
+            },
+            {
+              "id": "banken-binnen",
+              "title": "Binnen via de zijdeur",
+              "text": "Zoek op de plattegrond een zij- of achterdeur en open die met de Snap Gun. Voor een versterkte deur heb je een kleefbom nodig. Schiet camera’s met een wolkje kapot op weg naar binnen."
+            },
+            {
+              "id": "banken-personeel",
+              "title": "Schakel het personeel achteraan uit",
+              "text": "Sla personeel en bewakers achteraan knock-out, één voor één."
+            },
+            {
+              "id": "banken-code",
+              "title": "Zoek de kluiscode",
+              "text": "Op een geeltje, op een monitor in de beveiligingsruimte of op de computer in het kantoor. Je kunt ook een bediende bedreigen: Focus toont wie de code kent. Een kleefbom opent de kluis ook, maar is luid. Een stil geopende kluis kan een Stealth Bonus opleveren."
+            },
+            {
+              "id": "banken-allebei",
+              "title": "Kassalades én kluis",
+              "text": "Neem allebei mee: voor 100% tellen ze allebei."
+            }
+          ]
+        },
+        {
+          "id": "kluizen",
+          "title": "Bankkluizen",
+          "info": true,
+          "chapter": 4,
+          "items": [
+            {
+              "id": "kluizen-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "Na de optionele missie That’s Where the Money Is… (einde Hoofdstuk 4): 8 grote banken met een kluis, allemaal in Vice City. $65.000 tot $205.000 per kluis. Lombank Downtown en Lombank Ocean Beach leveren het meest op."
+            },
+            {
+              "id": "kluizen-volgen",
+              "title": "Volg het geldtransport",
+              "text": "Je kunt een kluis niet zelf openen. Volg een geldwagen van Gruppe Sechs naar een grote bank, of koop bij Yasmani een tip ($10.000) die twee wagens op je kaart toont. De wagens rijden routes in Ocean Beach en Downtown."
+            },
+            {
+              "id": "kluizen-moment",
+              "title": "Sla toe als de kluis openstaat",
+              "text": "Wacht tot de bewaker de kluis opent voor de levering. Ben je te traag of slaan de bewakers alarm, dan gaat hij dicht en blijft hij dicht."
+            },
+            {
+              "id": "kluizen-buit",
+              "title": "Eerst de kar, dan de kluisjes",
+              "text": "Neem eerst de gemerkte biljetten van de kar van de bewaker. Kleefbommen of granaten openen de kluisjes, en Focus toont welke buit bevatten. Een kluis vult ongeveer vier tassen: twee per personage, dus neem je partner mee."
+            },
+            {
+              "id": "kluizen-aanpak",
+              "title": "Liefst stil",
+              "text": "Ga via achteren binnen, schakel bewakers met je vuisten uit en haal de kar leeg: twee tassen kunnen al meer dan $150.000 opleveren. Er staan soms zes of meer gewapende bewakers. Een grote kluis met hoge beveiliging zet toch het alarm af, en dan heb je al snel 4 sterren."
+            },
+            {
+              "id": "kluizen-trofee",
+              "title": "Trofee Maximum Withdrawal",
+              "text": "Beroof 5 kluizen en ontsnap telkens."
+            }
+          ]
+        },
+        {
+          "id": "geldwagens",
+          "title": "Geldtransporten",
+          "info": true,
+          "chapter": 2,
+          "items": [
+            {
+              "id": "geldwagens-wanneer",
+              "title": "Wanneer",
+              "text": "Je eerste is Twist Wrist, Smash, Grab, een klus voor Billy’s bikers in Hoofdstuk 2. In free roam kan het vanaf Hoofdstuk 3, en de gemerkte biljetten verkoop je pas met de Dye Pack Jammer."
+            },
+            {
+              "id": "geldwagens-waar",
+              "title": "Waar",
+              "text": "Alleen in Vice City, op twee routes tussen banken: Ocean Beach (het makkelijkst) en Downtown."
+            },
+            {
+              "id": "geldwagens-stoppen",
+              "title": "Stop de wagen",
+              "text": "Steek hem voorbij en blokkeer de weg, ram hem tot hij stilstaat, of schiet een achterband kapot."
+            },
+            {
+              "id": "geldwagens-openen",
+              "title": "Blaas de deuren open",
+              "text": "Plak een kleefbom (te koop bij Ammu-Nation) op de achterdeuren. Zet je eigen auto vóór de wagen, niet achter de deuren. Een bewaker kan uitstappen: bedreig hem of schakel hem uit. Draag een kogelwerend vest."
+            },
+            {
+              "id": "geldwagens-buit",
+              "title": "Buit en vlucht",
+              "text": "Schiet de geldkoffers open voor gemerkte biljetten. Reken op een 3-sterrenvlucht. Het levert flink minder op dan een bankkluis."
+            },
+            {
+              "id": "geldwagens-trofee",
+              "title": "Trofee A Classic Blitz Play",
+              "text": "Overval in free roam zelf een geldwagen en raak de politie helemaal kwijt. Billy’s klus telt niet mee, en een arrestatie of dood reset de poging."
+            }
+          ]
+        },
+        {
+          "id": "atm",
+          "title": "Bankautomaten",
+          "info": true,
+          "chapter": 3,
+          "items": [
+            {
+              "id": "atm-wanneer",
+              "title": "Wanneer",
+              "text": "Na Credit Check en Yasmani’s drie juwelenklussen (Hoofdstuk 3). Yasmani belt dan met drie gratis tips over volle automaten, elk 24 uur geldig."
+            },
+            {
+              "id": "atm-lier",
+              "title": "Je hebt een lier nodig",
+              "text": "Monteer een lier op een truck in een modshop, of neem de sleepwagen bij de landingsbaan voor sproeivliegtuigen in Frogswater. Achter Yasmani’s vapeshop staat ook een truck met lier."
+            },
+            {
+              "id": "atm-uitrukken",
+              "title": "Ruk hem uit de muur",
+              "text": "Rij achteruit tegen een automaat aan een buitenmuur, laat de haak zakken en rij vol gas weg. Zo trek je hem los en ben je snel weg bij het alarm."
+            },
+            {
+              "id": "atm-openen",
+              "title": "Open hem",
+              "text": "Laat de automaat tegen obstakels knallen tot de geldcassettes loskomen, of gebruik een kleefbom. Trap de cassettes open en raap de gemerkte biljetten op. Een getipte automaat leverde ongeveer $11.000 op."
+            },
+            {
+              "id": "atm-binnen",
+              "title": "Automaten in winkels",
+              "text": "Die kun je ook openschieten, maar dat levert maar een paar honderd dollar op."
+            }
+          ]
+        },
+        {
+          "id": "bendes",
+          "title": "Bendeoperaties",
+          "info": true,
+          "items": [
+            {
+              "id": "bendes-opbrengst",
+              "title": "Wat het oplevert",
+              "text": "39 operaties van 9 bendes, vanaf het begin. Ze leveren meer op dan winkels: een stash house $1.800 tot $2.200, het methlab van Farm Fix $7.200 tot $12.600, de Gas Station Meth Front $8.100 tot $14.400 en het botenhuis van Carter Mining $18.000 tot $37.000. Vaak ligt er ook een uniek wapen."
+            },
+            {
+              "id": "bendes-vinden",
+              "title": "Vind ze",
+              "text": "Ze verschijnen pas op je kaart als je in de buurt komt, als geel icoon ‘Robbery Opportunity’. Tips, opgevangen gesprekken en geluiden leiden je ook naar een operatie, en Focus wijst de bron aan."
+            },
+            {
+              "id": "bendes-wachters",
+              "title": "Schakel de wachters stil uit",
+              "text": "De bewakers zijn gewapend. Pak ze één voor één vanuit dekking, met een wapen met demper. Lange, luide vuurgevechten trekken politie aan."
+            },
+            {
+              "id": "bendes-sleutelbuit",
+              "title": "Neem alle sleutelbuit",
+              "text": "Een operatie telt pas als je elke ‘key valuable’ hebt, ook de kluis. De code ligt ergens op het terrein of zit bij een uitgeschakelde bewaker. Sommige codes liggen vast: zie Kluiscodes."
+            },
+            {
+              "id": "bendes-vertrek",
+              "title": "Vertrek voor de versterking komt",
+              "text": "Verkoop de drugs daarna bij Tyrone. Een leeggeroofde operatie vult zich na een tijd weer aan."
+            },
+            {
+              "id": "bendes-hoofdstuk1",
+              "title": "Wacht tot na Hoofdstuk 1",
+              "text": "Geld uit Hoofdstuk 1 gaat grotendeels verloren. Bewaar de grote operaties dus voor later."
+            },
+            {
+              "id": "bendes-trofee",
+              "title": "Trofee Pest Control",
+              "text": "Beroof minstens één operatie van elk van de 9 bendes."
+            }
+          ]
+        },
+        {
+          "id": "woningen",
+          "title": "Woningen",
+          "info": true,
+          "items": [
+            {
+              "id": "woningen-welke",
+              "title": "Welke huizen",
+              "text": "Kan vanaf Hoofdstuk 1, op elk uur. Alleen donkerblauwe gebouwen op de kaart kun je binnen. Met Focus voor de deur zie je of het kan."
+            },
+            {
+              "id": "woningen-binnen",
+              "title": "Binnenkomen",
+              "text": "Break Open werkt altijd, maar maakt lawaai. De Snap Gun werkt stil."
+            },
+            {
+              "id": "woningen-bewoners",
+              "title": "Pas op voor bewoners",
+              "text": "Er kan iemand thuis zijn, soms gewapend, en sommige huizen hebben een alarm dat meteen de politie belt. Word je betrapt, dan krijg je een wantedniveau."
+            },
+            {
+              "id": "woningen-buit",
+              "title": "Wat je vindt",
+              "text": "Cash, drugs, wapens (soms een uniek wapen), munitie, verbandkits, verzamelkaarten (sommige liggen alleen in huizen) en soms een kluis. Focus licht alles op. Ligt er niets, ga dan meteen door. Verlaat het huis om de inbraak af te ronden."
+            }
+          ]
+        },
+        {
+          "id": "straat",
+          "title": "Straatroof",
+          "info": true,
+          "items": [
+            {
+              "id": "straat-beroven",
+              "title": "Beroof een voorbijganger",
+              "text": "Richt op een voetganger en druk {triangle} om zijn waardevolle spullen te eisen. Draag een masker en zet het af zodra niemand je ziet."
+            },
+            {
+              "id": "straat-risico",
+              "title": "Het loont weinig",
+              "text": "Je krijgt meestal kleine bedragen. Een voetganger kan zich overgeven, wegrennen of zelf een wapen trekken, en getuigen bellen de politie."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "vechten",
       "kind": "rubric",
       "title": "Vechtcombo’s",
@@ -8109,7 +8535,7 @@
   "groups": [
     {
       "id": "hoofdstukken",
-      "title": "Hoofdstukken"
+      "title": "Chapters"
     },
     {
       "id": "verzamelen",

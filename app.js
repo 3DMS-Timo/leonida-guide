@@ -43,7 +43,7 @@
       spoilerAll: (n) => `Spoilerbescherming: hoofdstuk 1 tot en met ${n} zichtbaar.`, spoilerOne: "Spoilerbescherming: alleen Hoofdstuk 1 zichtbaar.",
       metaSpoilerCh: (n) => `Spoiler · vanaf hoofdstuk ${n}`, metaSpoiler: "Spoiler", metaFrom: (n) => `Vanaf hoofdstuk ${n}`,
       hiddenSpoiler: "Verborgen spoiler.", tagRubric: "Kun je missen", tagChapter: "Verdwijnt na dit hoofdstuk",
-      lockedNote: "Volgende hoofdstukken zijn nog vergrendeld. Je ontgrendelt ze onder Hoofdstukken.",
+      lockedNote: "Volgende hoofdstukken zijn nog vergrendeld. Je ontgrendelt ze onder Chapters.",
       goal: (l, d, t) => `${l}: ${d} van ${t}`, target: (t) => `Doel: ${t}`,
       bkTitle: "Backup van je vinkjes",
       bkText: (n) => `Je ${n} vinkjes staan alleen in de browser op dit toestel. Download af en toe een backup, zodat je ze niet kwijtraakt als je van gsm wisselt of je browsergegevens wist.`,
@@ -169,7 +169,7 @@
 
   const groupOf = (c) => c.group || (isChapter(c) ? "hoofdstukken" : "info");
   const groups = () => (Array.isArray(content.groups) && content.groups.length ? content.groups : [
-    { id: "hoofdstukken", title: { en: "Chapters", nl: "Hoofdstukken" } }, { id: "verzamelen", title: { en: "Collect", nl: "Verzamelen" } },
+    { id: "hoofdstukken", title: "Chapters" }, { id: "verzamelen", title: { en: "Collect", nl: "Verzamelen" } },
     { id: "info", title: "Info & tips" }, { id: OVERVIEW, title: { en: "Progress", nl: "Voortgang" } }]);
   const visibleChapters = () => content.chapters.filter((c) => isRubric(c) || c.number <= prefs.unlocked);
   const chaptersIn = (g) => visibleChapters().filter((c) => groupOf(c) === g);
@@ -339,9 +339,9 @@
     $("hideDone").hidden = !hasCheckables;
     $("resetChapter").hidden = !hasCheckables;
     $("resetChapter").textContent = rubric ? T().resetRubric : T().resetChapter;
-    const controls = !overview && !!(chapter.controlSwitch || chapter.platformSwitch);
-    $("platformSwitch").hidden = !controls;
-    $("schemeSwitch").hidden = !controls;
+    // controlSwitch: controller én besturingsschema; platformSwitch: alleen PS/Xbox
+    $("platformSwitch").hidden = overview || !(chapter.controlSwitch || chapter.platformSwitch);
+    $("schemeSwitch").hidden = overview || !chapter.controlSwitch;
     for (const b of $("schemeSwitch").querySelectorAll("button")) {
       b.setAttribute("aria-checked", String(b.dataset.scheme === (SCHEMES[prefs.scheme] ? prefs.scheme : "default")));
     }
@@ -365,7 +365,8 @@
     const fromChapter = typeof item.chapter === "number" ? item.chapter : section.chapter;
     const hidden = spoiler ? { "aria-hidden": "true" } : {};
     let meta = null;
-    if (isRubric(chapter) && (typeof fromChapter === "number" || spoiler)) {
+    // Een hoofdstuk dat voor de hele sectie geldt, staat al bij de sectietitel
+    if (isRubric(chapter) && (typeof item.chapter === "number" || spoiler)) {
       const label = spoiler
         ? (typeof fromChapter === "number" ? T().metaSpoilerCh(fromChapter) : T().metaSpoiler)
         : T().metaFrom(fromChapter);
@@ -418,6 +419,9 @@
       save(PREFS_KEY, prefs);
     });
     const kids = [el("h2", { class: "section-title", text: title })];
+    if (isRubric(chapter) && typeof section.chapter === "number") {
+      kids.push(el("span", { class: "section-from", text: T().metaFrom(section.chapter) }));
+    }
     if (!section.info) kids.push(el("span", { class: "section-count", "data-count": openKey }));
     details.append(el("summary", {}, kids));
     details.append(el("ul", { class: "items" }, items.map((i) => renderItem(chapter, section, i))));

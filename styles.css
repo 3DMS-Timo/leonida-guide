@@ -267,8 +267,7 @@ h1 .w { white-space: nowrap; }
 
 /* Categorieën: hoofdniveau */
 .groups {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
   gap: 4px;
   padding: 4px;
   margin: 0 0 .75rem;
@@ -276,19 +275,22 @@ h1 .w { white-space: nowrap; }
   border: 1px solid var(--line);
   border-radius: 14px;
 }
+/* Elke knop krijgt de breedte die zijn woord nodig heeft; woorden breken nooit af */
 .groups button {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
   font: inherit;
   font-stretch: 75%;
   font-weight: 800;
-  font-size: .95rem;
+  font-size: clamp(.82rem, 3.7vw, .95rem);
   line-height: 1.15;
   color: var(--muted);
   background: none;
   border: 0;
   border-radius: 10px;
-  padding: .55rem .25rem;
+  padding: .6rem .35rem;
   cursor: pointer;
-  overflow-wrap: anywhere;
 }
 .groups button[aria-current="true"] {
   color: var(--on-accent);
@@ -429,6 +431,12 @@ details[open] > summary .section-title { color: var(--ink); }
   white-space: nowrap;
 }
 .section-count.complete { color: var(--yellow); text-shadow: 0 0 10px var(--glow-yellow); }
+.section-from {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--orange);
+  white-space: nowrap;
+}
 
 ul.items { list-style: none; margin: 0 0 1.1rem; padding: 0; }
 .item { margin: 0 0 .55rem; }
