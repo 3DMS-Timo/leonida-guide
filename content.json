@@ -1211,87 +1211,310 @@
       "group": "hoofdstukken"
     },
     {
-      "id": "verzamel",
+      "id": "honderd",
       "kind": "rubric",
-      "title": "Verzamelobjecten",
-      "subtitle": "Alle soorten, hoeveel er zijn en wat je nodig hebt voor 100%",
+      "group": "verzamelen",
+      "title": "100%",
+      "subtitle": "Alle 35 onderdelen van de 100%-checklist, met hoeveel je er nodig hebt",
       "sections": [
         {
-          "id": "100-procent",
-          "title": "Wat telt voor 100%",
+          "id": "zo-werkt-het",
+          "title": "Zo werkt 100%",
+          "info": true,
           "items": [
             {
-              "id": "v-kaarten",
-              "title": "Verzamelkaarten: 15 van 18 sets",
-              "text": "480 kaarten in 18 sets. Je hebt 15 volledige sets nodig. Kies de drie moeilijkste om over te slaan, best grote sets van 36."
+              "id": "h-checklist",
+              "title": "De checklist verschijnt na het verhaal",
+              "text": "Alles wat je tijdens het verhaal doet, telt mee. De checklist zelf zie je pas na de aftiteling, onder Progress › Stats › 100% Completion. In de spelmenu’s staan de onderdelen in het Engels: die naam staat telkens in de uitleg."
             },
             {
-              "id": "v-wainK",
-              "title": "WAiNK-locaties: 100 scans",
-              "text": "Meer dan 112 plekken: bezienswaardigheden, curiosa, sculpturen en No Flusher-tags. Scan met de WAiNK-app."
+              "id": "h-gewicht",
+              "title": "Wat telt hoeveel",
+              "text": "Het verhaal is goed voor 50%, de taken voor 27%, verkennen en activiteiten voor 20% (1% per onderdeel) en ontdekken voor 3%."
             },
             {
-              "id": "v-flamingos",
-              "title": "Cocaine Flamingos: 100 van 125",
-              "text": "Schiet op het lijf van een roze tuinflamingo. Hij laat cocaïne vallen die je bij een heler verkoopt. Flamingo’s met een zwart-gele bek zijn decoratie en breken niet."
+              "id": "h-trofee",
+              "title": "Trofee A Long Road",
+              "text": "Gouden trofee voor 100%, nodig voor de platina."
             },
             {
-              "id": "v-onderwater",
-              "title": "Onderwatervondsten: alle 33",
-              "text": "In zeven scheepswrakreeksen, via de duikjobs van Kenton (vanaf Hoofdstuk 1). Daarnaast moet je 5 van de 7 reeksen van Kenton afronden."
+              "id": "h-missen",
+              "title": "Bijna niets te missen",
+              "text": "Alles wat je nodig hebt, kun je na het verhaal nog in free roam doen. Een paar losse dingen verdwijnen wel, maar daar heb je genoeg reserve voor: zie onderaan."
             },
             {
-              "id": "v-lezen",
-              "title": "Tijdschriften, boeken en strips: 30 van 34",
-              "text": "27 titels plus 7 Book Swaps. Elke titel telt één keer, en de meeste liggen ook op vaste plekken elders."
-            },
-            {
-              "id": "v-meditatie",
-              "title": "Meditatieplekken: 15 van 18",
-              "text": "Voor de trofee Positive Mental Attitude heb je alle 18 nodig: 9 per personage. De negende, Ascent, opent pas als je de andere acht hebt gedaan."
-            },
-            {
-              "id": "v-styles",
-              "title": "Discovered Styles: 70 van 79",
-              "text": "Tattoo-magazines van Jason, Lucia en algemene, plus 34 luxehorloges. Magazines scan je met WAiNK."
-            },
-            {
-              "id": "v-playlists",
-              "title": "Unieke playlists: allebei",
-              "text": "Twee verborgen playlists: The Sniper of La Perle en The Vault Radio. Hoe je ze vrijspeelt, staat in de rubriek Radio."
-            },
-            {
-              "id": "v-bret-decks",
-              "title": "Bret’s Target Decks: alle 15",
-              "text": "Hoort bij de jacht via Bret."
-            },
-            {
-              "id": "v-basketbal",
-              "title": "Basketbalringen: 90 van 100",
-              "text": "Ook goed voor Focus."
-            },
-            {
-              "id": "v-stunts",
-              "title": "Stunts: 300 van 397",
-              "text": "130 stuntsprongen, 202 keer onder een brug door, 40 vliegtuigen door een smalle opening en 25 basejumps. Met 250 krijg je de trofee Cunning Stunts."
-            },
-            {
-              "id": "v-dieren",
-              "title": "Dieren: 100 van 255",
-              "text": "Bestudeer ze met een verrekijker, je hoeft niet te jagen. Elk hondenras en kattenras telt apart, vissen tellen als je erlangs zwemt."
-            },
-            {
-              "id": "v-voertuigen",
-              "title": "Voertuigen: 200 van 277 basismodellen",
-              "text": "Elk voertuig dat je met WAiNK scant telt. Met 100 krijg je de trofee Whip It Good. Hou je voortgang bij in de lijsten onder Voertuigen."
-            },
-            {
-              "id": "v-wapens",
-              "title": "Standaardwapens: 50",
-              "text": "Wapens ontdekken telt mee voor 100%."
+              "id": "h-cheats",
+              "title": "Geen cheats op je 100%-save",
+              "text": "Een cheat zet trofeeën uit. Gebruik ze alleen op een andere save."
             }
           ]
         },
+        {
+          "id": "verhaal",
+          "title": "Verhaal (50%)",
+          "items": [
+            {
+              "id": "h-verhaal",
+              "title": "Speel het verhaal uit",
+              "text": "Story Completion. Alle hoofdmissies van Hoofdstuk 1 tot 5, tot en met de aftiteling. Maak een manuele save vóór elke hoofdstukfinale."
+            }
+          ]
+        },
+        {
+          "id": "taken",
+          "title": "Taken (27%)",
+          "items": [
+            {
+              "id": "h-optioneel",
+              "title": "Optionele taken: 100",
+              "text": "Optional Tasks (6%). Optionele missies, Strangers & Freaks, elke levering voor Moses en Randy, elk synthetisch lab van Tyrone, elke visuitdaging van Cal en elke meditatie tellen apart. Hoofdmissies tellen niet. De meeste spelers halen er 100 door gewoon te spelen."
+            },
+            {
+              "id": "h-bendes",
+              "title": "Bendeoperaties: 39 van 39",
+              "text": "Gang Operations Cleared (3%). Neem bij elke operatie alle ‘key valuables’ mee, ook de kluis. Mis je iets, dan duurt het lang voor de operatie terugkomt. Zie Overvallen."
+            },
+            {
+              "id": "h-banken",
+              "title": "Bankjobs: 22 van 22",
+              "text": "Bank Jobs (2%). Bij kleine banken tellen de kassalades én de kluis, bij grote banken ook de bankkluis. Vanaf Credit Check (Hoofdstuk 3). Zie Overvallen."
+            },
+            {
+              "id": "h-payday",
+              "title": "Payday Loans: 7 van 7",
+              "text": "Payday Loan Jobs (2%). Het loket én de kluis achteraan. Vanaf Credit Check (Hoofdstuk 3)."
+            },
+            {
+              "id": "h-smash",
+              "title": "Smash ’n’ Grabs: 34 van 35",
+              "text": "Smash ’N’ Grabs (2%). De pandjeshuizen en juweliers, telkens met de kluis in de achterkamer erbij, anders telt het niet."
+            },
+            {
+              "id": "h-stickups",
+              "title": "Winkelovervallen: 50 van 91",
+              "text": "Stick Ups (2%). De kassa van 50 verschillende winkels. Bijna elke winkel met een deur telt."
+            },
+            {
+              "id": "h-drugs",
+              "title": "Drugs verkocht: $100.000",
+              "text": "Narcotics Fenced (2%). Drugs komen vooral uit bendeoperaties en van cocaine flamingo’s. Tyrone betaalt het meest."
+            },
+            {
+              "id": "h-juwelen",
+              "title": "Juwelen verkocht: $100.000",
+              "text": "Jewelry Fenced (2%). Uit de kluis en de vitrines van juweliers. Yasmani betaalt het meest."
+            },
+            {
+              "id": "h-biljetten",
+              "title": "Gemerkte biljetten verkocht: $250.000",
+              "text": "Marked Bills Fenced (2%). Uit banken, Payday Loans, geldwagens en bankautomaten. Je hebt de Dye Pack Jammer uit Credit Check nodig. Eén bankkluis kan al meer dan $200.000 opleveren. Levert ook de trofee Dime on the Dollar op."
+            },
+            {
+              "id": "h-kluizen",
+              "title": "Bankkluizen: 8 van 8",
+              "text": "Vaults Hit (2%). De 8 grote banken in Vice City, na de optionele missie That’s Where the Money Is… (Hoofdstuk 4). Reken op 4 sterren."
+            },
+            {
+              "id": "h-voertuigen-verkocht",
+              "title": "Voertuigen verkocht: $200.000",
+              "text": "Vehicles Fenced (2%). Het snelst via Randy’s Wish List (Hoofdstuk 3): een auto van zijn lijst levert tot $21.250 op, plus tot $10.000 als hij onbeschadigd is, en zijn laatste klus $50.000. Moses (vanaf Hoofdstuk 2) neemt auto’s zonder tracker, Pay ’n’ Spray (vanaf Hoofdstuk 3) auto’s met een gewone tracker."
+            }
+          ]
+        },
+        {
+          "id": "activiteiten",
+          "title": "Verkennen en activiteiten (20%)",
+          "items": [
+            {
+              "id": "h-kenton",
+              "title": "Kentons reeksen: 5 van 7",
+              "text": "Kenton Sets. Voor de onderwatervondsten heb je toch alle 7 nodig. Je kunt al in Hoofdstuk 1 beginnen."
+            },
+            {
+              "id": "h-kaartsets",
+              "title": "Kaartsets: 15 van 18",
+              "text": "Collectible Card Sets. 480 kaarten in 18 sets. Kies de drie moeilijkste om over te slaan, best grote sets van 36. Zie Verzamelobjecten."
+            },
+            {
+              "id": "h-wainK",
+              "title": "WAiNK-locaties: 100",
+              "text": "WAiNK Locations. Meer dan 100 plekken: bezienswaardigheden, curiosa, sculpturen en No Flusher-tags. Scan ze te voet met de WAiNK-app."
+            },
+            {
+              "id": "h-onderwater",
+              "title": "Onderwatervondsten: 33 van 33",
+              "text": "Underwater Discoveries. In de zeven scheepswrakreeksen van Kenton."
+            },
+            {
+              "id": "h-lezen",
+              "title": "Tijdschriften, boeken en strips: 30 van 34",
+              "text": "Magazines, Books & Comics. 27 titels plus 7 Book Swaps. Elke titel telt één keer. Die in Jasons huis zijn na Hoofdstuk 1 weg."
+            },
+            {
+              "id": "h-meditatie",
+              "title": "Meditatieplekken: 15 van 18",
+              "text": "Meditation Spots. Elke plek telt één keer voor Jason en één keer voor Lucia. De balkonmeditatie in Jasons huis kan alleen in Hoofdstuk 1. Voor de trofee Positive Mental Attitude heb je wel alle 18 nodig."
+            },
+            {
+              "id": "h-flamingos",
+              "title": "Cocaine Flamingos: 100 van 125",
+              "text": "Cocaine Flamingos Destroyed. Schiet op het lijf van een roze tuinflamingo met een zwart-witte bek. Hij laat cocaïne vallen die je bij een heler verkoopt. Flamingo’s met een gele bek zijn decoratie en breken niet."
+            },
+            {
+              "id": "h-playlists",
+              "title": "Unieke playlists: 2 van 2",
+              "text": "Unique Playlists. The Sniper of La Perle en The Vault Radio: scan de juiste posters. Zie Radio."
+            },
+            {
+              "id": "h-styles",
+              "title": "Discovered Styles: 70 van 79",
+              "text": "13 stijlmagazines voor Jason, 15 voor Lucia, 17 tattoo-magazines en 34 luxehorloges. Magazines scan je met WAiNK."
+            },
+            {
+              "id": "h-races",
+              "title": "Unieke races: 30 van 40 gewonnen",
+              "text": "Unique Races Won. Het race-icoon verschijnt pas op je kaart als je op zo’n 100 meter van de start bent. Gebruik het racefilter op de kaart."
+            },
+            {
+              "id": "h-racechallenges",
+              "title": "Race Challenges: 10 van 13 goud",
+              "text": "Race Challenge Gold Medals. Kies de 10 makkelijkste."
+            },
+            {
+              "id": "h-schietbaan",
+              "title": "Schietbanen: 42 van 42 goud",
+              "text": "Shooting Range Gold Medals. Griffin Shooting Range in Vice City (18) en Rodgers Ranch bij Port Gellhorn (24). Koop eerst bij de kassa een Waiver van $5, anders verschijnen de uitdagingen niet."
+            },
+            {
+              "id": "h-videogames",
+              "title": "Videospelletjes: 4 van 4 gespeeld",
+              "text": "Video Games Played. Drie spelletjes op de console thuis en Bang For Your Buck op een arcadekast. Starten en afsluiten is genoeg. Zie Tv-gids."
+            },
+            {
+              "id": "h-pool",
+              "title": "Pooltegenstanders: 5 van 7 verslagen",
+              "text": "Pool Opponents Defeated. Ze zitten in bars, taverns en cafés: gebruik het poolfilter op de kaart. Versla de tegenstander in de Delights vóór Checking Out (finale Hoofdstuk 2), anders moet je wachten tot de club weer opengaat."
+            },
+            {
+              "id": "h-minigolf",
+              "title": "Minigolf: 2 van 3 banen",
+              "text": "Mini Golf Locations. King Gator Adventure Golf, Frontier Adventure Golf en Dino Golf Challenge. De grote golfbanen tellen niet."
+            },
+            {
+              "id": "h-basketbal",
+              "title": "Basketbalringen: 90 van 100",
+              "text": "Basketball Hoops. Elke ring telt één keer. Ook goed voor Focus."
+            },
+            {
+              "id": "h-drones",
+              "title": "Drone Time Trials: 42 van 42",
+              "text": "Top Fun Drones, 14 plekken met elk 3 races. Klop de tijd in de eerste twee om de derde vrij te spelen, die je alleen moet uitrijden."
+            },
+            {
+              "id": "h-stunts",
+              "title": "Stunts: 300 van 397",
+              "text": "130 stuntsprongen, 202 keer onder een brug door, 40 vliegtuigen door een smalle opening (Knife Flights) en 25 basejumps, in elke mix. Met 250 krijg je de trofee Cunning Stunts."
+            },
+            {
+              "id": "h-challenges",
+              "title": "Challenges: 70 van 80",
+              "text": "Acht categorieën van tien: vechten, misdaad, verkennen, fitness, winkelen, sport, overleven en voertuigen. Volg ze onder Progress › Challenges. Veel haal je vanzelf: doe ze als laatste en sla de tien traagste over."
+            },
+            {
+              "id": "h-bret",
+              "title": "Bret’s Target Decks: 15 van 15",
+              "text": "Alleen Jason. Bret stuurt een bericht na Coffee Break (Hoofdstuk 2). Haal het Killtelligence SM-69-geweer uit een kluisje bij Ammu-Nation, en schiet in hoofd of hart voor een mooie vacht."
+            }
+          ]
+        },
+        {
+          "id": "ontdekken",
+          "title": "Ontdekken (3%)",
+          "items": [
+            {
+              "id": "h-voertuigen",
+              "title": "Basismodellen: 200 van 277 gescand",
+              "text": "Base Model Vehicles. Scan ze met de WAiNK-app. Speciale auto’s (standouts) tellen niet. Met 100 krijg je de trofee Whip It Good. Vink ze af in de lijsten onder Voertuigen."
+            },
+            {
+              "id": "h-wapens",
+              "title": "Standaardwapens: 50 van 66",
+              "text": "Standard Issue Weapons Found. 53 vuurwapens, 9 slagwapens en 4 explosieven. Elk wapen één keer vasthouden is genoeg."
+            },
+            {
+              "id": "h-dieren",
+              "title": "Dieren: 100 van 255 bestudeerd",
+              "text": "Animals Studied. Bekijk ze met een verrekijker, jagen hoeft niet. Elk hondenras en kattenras telt apart, vissen tellen als je erlangs zwemt. Zie Dieren."
+            }
+          ]
+        },
+        {
+          "id": "te-missen",
+          "title": "Wat je wel kunt missen",
+          "info": true,
+          "items": [
+            {
+              "id": "h-shirley",
+              "title": "De klusjes van Shirley",
+              "text": "Get Shirley’s Rum en Steal the Scooter kunnen alleen in Hoofdstuk 1. Ze tellen als optionele taken, maar je hebt er genoeg andere."
+            },
+            {
+              "id": "h-yago",
+              "title": "Race Against Yago",
+              "text": "Deze race is beperkt in de tijd."
+            },
+            {
+              "id": "h-jasons-huis",
+              "title": "Jasons huis",
+              "text": "De balkonmeditatie en de tijdschriften in het huis zijn na Hoofdstuk 1 weg. Je mag 3 meditaties en 4 tijdschriften missen."
+            },
+            {
+              "id": "h-delights",
+              "title": "Pool in de Delights",
+              "text": "Speel vóór Checking Out (Hoofdstuk 2), anders moet je wachten tot de club weer opengaat."
+            },
+            {
+              "id": "h-missies",
+              "title": "Afgewerkte missies",
+              "text": "Missies kun je niet opnieuw spelen. Optionele taken die je laat verlopen, ben je kwijt, maar je hebt er meer dan 200."
+            }
+          ]
+        },
+        {
+          "id": "volgorde",
+          "title": "Slimme volgorde",
+          "info": true,
+          "items": [
+            {
+              "id": "h-v1",
+              "title": "Vanaf Hoofdstuk 1",
+              "text": "Scan elk nieuw voertuig met WAiNK, bestudeer dieren en raap elk wapen op dat je tegenkomt. Doe optionele missies en Strangers & Freaks zodra ze verschijnen, en mediteer met allebei."
+            },
+            {
+              "id": "h-v2",
+              "title": "Hoofdstuk 2 en 3",
+              "text": "Begin aan Bret’s Target Decks (Jason) na Coffee Break, en aan Randy’s Wish List in Hoofdstuk 3. Met de Dye Pack Jammer doe je banken, Payday Loans, pandjeshuizen, juweliers en bendeoperaties als je erlangs komt."
+            },
+            {
+              "id": "h-v3",
+              "title": "Hoofdstuk 4",
+              "text": "Speel That’s Where the Money Is… en beroof de bankkluizen."
+            },
+            {
+              "id": "h-v4",
+              "title": "Na het verhaal",
+              "text": "Druk na de aftiteling op Continue en open de checklist. Werk de kaart streek per streek af. Doe de schietbanen en race challenges, en de challenges als allerlaatste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verzamel",
+      "kind": "rubric",
+      "title": "Verzamelobjecten",
+      "subtitle": "Alle soorten verzamelobjecten, met de kaartsets en tips",
+      "sections": [
         {
           "id": "kaartsets",
           "title": "De 18 kaartsets",
@@ -1464,7 +1687,7 @@
             {
               "id": "t-checklist",
               "title": "De 100%-checklist",
-              "text": "Alles wat je tijdens het verhaal verzamelt telt mee, maar de checklist zelf verschijnt pas na de aftiteling. Het verhaal is goed voor de helft van de 100%."
+              "text": "Wat je voor 100% nodig hebt, staat in de rubriek 100%. De checklist zelf verschijnt in het spel pas na de aftiteling, maar alles wat je tijdens het verhaal verzamelt, telt mee."
             },
             {
               "id": "t-trofeeen",
@@ -8278,6 +8501,210 @@
               "title": "The Vault Radio",
               "chapter": 3,
               "text": "House en techno, onder meer DJ Koze, Bob Moses en Róisín Murphy. Scan met WAiNK de rode poster net binnen de ingang van nachtclub The Vault in Downtown Vice City. Daarna staat de zender gewoon tussen de andere. Telt mee voor 100%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tv",
+      "kind": "rubric",
+      "group": "info",
+      "title": "Tv-gids",
+      "subtitle": "Welke zenders er zijn en wat er op tv komt",
+      "platformSwitch": true,
+      "sections": [
+        {
+          "id": "over",
+          "title": "Zo kijk je tv",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-aanzetten",
+              "title": "Tv aanzetten",
+              "text": "Loop naar een tv in een safehouse tot de melding verschijnt en druk {square}. Met links of rechts op de D-pad wissel je van zender: de naam van de zender staat onderaan. Druk {R3} om te gaan kijken."
+            },
+            {
+              "id": "tv-programmering",
+              "title": "Geen vast uurrooster",
+              "text": "Geen enkele bron spreekt van een programmering per uur of per dag. Je kiest gewoon een zender en kijkt wat er speelt."
+            },
+            {
+              "id": "tv-afleveringen",
+              "title": "Echte afleveringen",
+              "text": "Anders dan in GTA V, waar tv’s korte filmpjes in een lus toonden, liet Rockstar volledige afleveringen maken, deels door een animatiestudio en deels met acteurs. Hoeveel uur het samen is, heeft niemand bekendgemaakt."
+            },
+            {
+              "id": "tv-nieuws",
+              "title": "Het nieuws volgt jou",
+              "text": "Uitzendingen kunnen verwijzen naar wat Jason en Lucia uithalen."
+            },
+            {
+              "id": "tv-trofee",
+              "title": "Geen trofee",
+              "text": "Tv kijken levert geen trofee of beloning op."
+            }
+          ]
+        },
+        {
+          "id": "weazel",
+          "title": "Weazel",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-weazel-info",
+              "title": "Over de zender",
+              "text": "Parodie op Fox, met de meeste series en het nieuws."
+            },
+            {
+              "id": "tv-weazel-news",
+              "title": "Weazel News",
+              "text": "Nieuws over misdaad en gebeurtenissen in Leonida, ook over die van Jason en Lucia."
+            },
+            {
+              "id": "tv-macca",
+              "title": "Macca’s Magical Smoke Boat Tour",
+              "text": "Animatieserie voor volwassenen over Macca, een roze alligator die vanaf een airboat wiet verkoopt. In de teaser heette ze nog Macca & Friends."
+            },
+            {
+              "id": "tv-right-wing",
+              "title": "Right Wing",
+              "text": "Animatieparodie op superhelden: een ultraconservatieve held tegen progressieve schurken. Er bestaat ook een kaartset van, zie Verzamelobjecten."
+            },
+            {
+              "id": "tv-barnyard",
+              "title": "Barnyard Blue",
+              "text": "Animatieserie over een politiekorps van boerderijdieren: een duistere parodie op kinderseries zoals Paw Patrol."
+            },
+            {
+              "id": "tv-johnsons",
+              "title": "The Johnsons",
+              "text": "Gezinssitcom in animatie, in de stijl van Family Guy."
+            },
+            {
+              "id": "tv-tyrone",
+              "title": "The Tyrone Show",
+              "text": "Sitcom als eerbetoon aan zwarte sitcoms uit de jaren 90 en 2000, mee geschreven door Aaron McGruder (The Boondocks)."
+            },
+            {
+              "id": "tv-dokter",
+              "title": "The Doctor Will See You Now",
+              "text": "Parodie op gezondheidstalkshows, met J.B. Smoove als Dr. Ray D’Angelo Harris."
+            },
+            {
+              "id": "tv-whose",
+              "title": "Whose Dick’s Whose?",
+              "text": "Spelshow met presentatrice Rhonda Tuggle."
+            }
+          ]
+        },
+        {
+          "id": "megamundo",
+          "title": "Megamundo",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-mega-info",
+              "title": "Over de zender",
+              "text": "Spaanstalige parodie op Telemundo, die uitzendt vanuit Vice City."
+            },
+            {
+              "id": "tv-destino",
+              "title": "El Destino Extiende Sus Alas",
+              "text": "Overdreven telenovela, een parodie op Pasión de Gavilanes. Draait rond Marisol en José Luis."
+            },
+            {
+              "id": "tv-hurt",
+              "title": "Where Does It Hurt?",
+              "text": "Ziekenhuisparodie rond Dr. Domingo Domínguez en Yarelis. Veel acteurs spelen ook in El Destino."
+            },
+            {
+              "id": "tv-noticias",
+              "title": "Mega Noticias",
+              "text": "Het Spaanstalige nieuws."
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "title": "Visit Leonida",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-visit-info",
+              "title": "Over de zender",
+              "text": "Toerisme- en overheidszender met waarschuwingen en openbare mededelingen, bijvoorbeeld over lokale gevaren en wat je moet doen bij een politiecontrole."
+            },
+            {
+              "id": "tv-visit-reclame",
+              "title": "Reclame voor Leonida",
+              "text": "Spots voor Hank’s Waffles, Marshland Animal Park, de Thrillbilly Mud Club en advocaat Geraldo Garcia (1-999-REVENGE)."
+            }
+          ]
+        },
+        {
+          "id": "reclame",
+          "title": "Reclame en sport",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-spots",
+              "title": "Reclamespots",
+              "text": "Weazel heeft een twintigtal spots, zoals voor Chacey’s, Phil’s Ammu-Nation, Patriot Beer en Sprunk Fuel. Megamundo zendt veel van dezelfde spots in het Spaans uit."
+            },
+            {
+              "id": "tv-basket",
+              "title": "Basketbal in bars",
+              "text": "In bars en stripclubs speelt een wedstrijd van de League of Basketball: de Vice City Narcos tegen de Liberty City Penetrators in de Sahara Arena."
+            }
+          ]
+        },
+        {
+          "id": "spelletjes",
+          "title": "Spelletjes op je tv",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-console",
+              "title": "De console thuis",
+              "text": "Op de tv in je woning staat een spelconsole met drie spelletjes die je vanaf de bank speelt. Je kunt er voor het eerst bij in Brians appartement (Hoofdstuk 1). Een deel van Hoofdstuk 2 kun je er niet bij, vanaf Hoofdstuk 3 weer wel."
+            },
+            {
+              "id": "tv-tenebrae",
+              "title": "Tenebrae Lux",
+              "text": "Verhalend spel in first person dat begint op een eiland met een vuurtoren. Er zit een bordspel in, met een handleiding van 11 pagina’s."
+            },
+            {
+              "id": "tv-timejackers",
+              "title": "Time Jackers Rewind",
+              "text": "Cyberpunkshooter van bovenaf, in 2055. Met kills laad je een vermogen op dat de tijd vertraagt."
+            },
+            {
+              "id": "tv-streetthrash",
+              "title": "Street Thrash 3: Dezombifier",
+              "text": "Zombieshooter van bovenaf met roguelike-elementen: na elk level kies je uit drie perks."
+            },
+            {
+              "id": "tv-100",
+              "title": "Telt mee voor 100%",
+              "text": "Elk spel één keer starten is genoeg. Het vierde spel, Bang For Your Buck, staat alleen op arcadekasten. Speel je een arcadespel uit, dan krijg je de trofee Stick Fiddler."
+            }
+          ]
+        },
+        {
+          "id": "onbevestigd",
+          "title": "Nog onbevestigd",
+          "info": true,
+          "items": [
+            {
+              "id": "tv-andere-shows",
+              "title": "I Need A Bitch en Senile Isle",
+              "text": "Deze titels worden genoemd, maar het is niet bevestigd dat je ze echt kunt bekijken."
+            },
+            {
+              "id": "tv-kabelgids",
+              "title": "Andere zenders",
+              "text": "In de Jack of Hearts-nachtclub hangen tv’s met een kabelgids vol genummerde zenders. Daar staan ook CNT, MeTV en CCC op, maar of je die zelf kunt kijken, is niet bevestigd."
             }
           ]
         }

@@ -9,8 +9,8 @@ Een onofficiële checklist-gids voor GTA VI. Per hoofdstuk zie je wat je moet do
 De gids is ingedeeld in vier categorieën:
 
 - **Chapters:** per hoofdstuk (1 tot en met 5) alles wat je moet doen vóór het point of no return, met locaties, kluiscodes en tips.
-- **Verzamelen:** verzamelobjecten en wat telt voor 100%, alle 277 voertuigen, alle unieke wapens met hun vindplaats, het volledige dierenlogboek en alles uit de Ultimate Edition.
-- **Info & tips:** alle bekende kluiscodes, de beste aanpak voor overvallen per soort zaak (van buurtwinkel tot bankkluis), vechtcombo’s voor elk besturingsschema (Default, Classic, Left-Handed) met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening), een radiogids per muziekgenre en easter eggs.
+- **Verzamelen:** een checklist met alle 35 onderdelen voor 100%, de verzamelobjecten, alle 277 voertuigen, alle unieke wapens met hun vindplaats, het volledige dierenlogboek en alles uit de Ultimate Edition.
+- **Info & tips:** alle bekende kluiscodes, de beste aanpak voor overvallen per soort zaak (van buurtwinkel tot bankkluis), vechtcombo’s voor elk besturingsschema (Default, Classic, Left-Handed) met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening), een radiogids per muziekgenre, een tv-gids met alle zenders en programma’s, en easter eggs.
 - **Voortgang:** je voortgang per hoofdstuk en rubriek in één oogopslag, en een backup van je vinkjes.
 
 ## Zo werkt de app

@@ -16,6 +16,28 @@
 
   let content = null;
   let progress = load(PROGRESS_KEY, {});
+
+  // Vinkjes uit de vroegere 100%-sectie van Verzamelobjecten verhuizen naar de rubriek 100%
+  const MOVED = {
+    "verzamel:v-kaarten": "honderd:h-kaartsets", "verzamel:v-wainK": "honderd:h-wainK",
+    "verzamel:v-flamingos": "honderd:h-flamingos", "verzamel:v-onderwater": "honderd:h-onderwater",
+    "verzamel:v-lezen": "honderd:h-lezen", "verzamel:v-meditatie": "honderd:h-meditatie",
+    "verzamel:v-styles": "honderd:h-styles", "verzamel:v-playlists": "honderd:h-playlists",
+    "verzamel:v-bret-decks": "honderd:h-bret", "verzamel:v-basketbal": "honderd:h-basketbal",
+    "verzamel:v-stunts": "honderd:h-stunts", "verzamel:v-dieren": "honderd:h-dieren",
+    "verzamel:v-voertuigen": "honderd:h-voertuigen", "verzamel:v-wapens": "honderd:h-wapens",
+  };
+  function migrateProgress() {
+    let changed = false;
+    for (const [from, to] of Object.entries(MOVED)) {
+      if (!(from in progress)) continue;
+      if (progress[from] === true) progress[to] = true;
+      delete progress[from];
+      changed = true;
+    }
+    if (changed) save(PROGRESS_KEY, progress);
+  }
+  migrateProgress();
   let prefs = Object.assign(
     { group: null, chapter: null, lastByGroup: {}, onlyMissable: false, hideDone: false, open: {}, showSpoilers: {}, platform: "ps", scheme: "default" },
     load(PREFS_KEY, {})
@@ -530,6 +552,7 @@
         if (v === true && !progress[k]) { progress[k] = true; added++; }
       }
       if (typeof data.unlocked === "number") prefs.unlocked = Math.max(prefs.unlocked, data.unlocked);
+      migrateProgress();
       save(PROGRESS_KEY, progress);
       save(PREFS_KEY, prefs);
       render();
