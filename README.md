@@ -32,7 +32,7 @@ Je vinkjes worden alleen op je eigen toestel bewaard. Maak daarom af en toe een 
 
 ## Spoilerbescherming
 
-Bij je eerste bezoek zie je alleen Hoofdstuk 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint. In de rubrieken onder Verzamelen en Info & tips zijn tips uit latere hoofdstukken wazig gemaakt, en easter eggs zijn altijd wazig tot je ze wilt zien. Met de knop **Spoilers weergeven** bovenaan elke rubriek maak je ze leesbaar. Onderaan de app kun je de bescherming terugzetten.
+Bij je eerste bezoek zie je alleen Chapter 1. Volgende hoofdstukken ontgrendel je zelf wanneer je eraan begint. In de rubrieken onder Verzamelen en Info & tips zijn tips uit latere hoofdstukken wazig gemaakt, en easter eggs zijn altijd wazig tot je ze wilt zien. Met de knop **Spoilers weergeven** bovenaan elke rubriek maak je ze leesbaar. Onderaan de app kun je de bescherming terugzetten.
 
 ## Bronnen
 
