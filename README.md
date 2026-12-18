@@ -9,7 +9,7 @@ Een onofficiële checklist-gids voor GTA VI. Per hoofdstuk zie je wat je moet do
 De gids is ingedeeld in vier categorieën:
 
 - **Chapters:** per hoofdstuk (1 tot en met 5) alles wat je moet doen vóór het point of no return, met locaties, kluiscodes en tips.
-- **Verzamelen:** een checklist met alle 35 onderdelen voor 100%, de verzamelobjecten, alle 277 voertuigen, alle unieke wapens met hun vindplaats, het volledige dierenlogboek en alles uit de Ultimate Edition.
+- **Verzamelen:** een checklist met alle 35 onderdelen voor 100%, de verzamelobjecten, alle 277 voertuigen, alle unieke wapens met hun vindplaats (voor zover bekend), het volledige dierenlogboek en alles uit de Ultimate Edition.
 - **Info & tips:** alle bekende kluiscodes, de beste aanpak voor overvallen per soort zaak (van buurtwinkel tot bankkluis), vechtcombo’s voor elk besturingsschema (Default, Classic, Left-Handed) met een schakelaar tussen PlayStation en Xbox, tips & tricks (stats, permanente boosts, wapens, geld, politie, bediening), een radiogids per muziekgenre, een tv-gids met alle zenders en programma’s, en easter eggs.
 - **Voortgang:** je voortgang per hoofdstuk en rubriek in één oogopslag, en een backup van je vinkjes.
 
@@ -18,7 +18,8 @@ De gids is ingedeeld in vier categorieën:
 - Vink af wat je gedaan hebt. Je voortgang wordt per hoofdstuk en rubriek bijgehouden.
 - Toon alleen wat na het hoofdstuk verdwijnt, of verberg wat je al afvinkte.
 - Zoek op een naam, een plaats of een missie, in de hele gids tegelijk.
-- Na de eerste keer openen werkt de gids ook offline.
+- Bovenaan elke pagina zie je wanneer de gids het laatst bijgewerkt is.
+- Na de eerste keer openen werkt de gids ook offline. Alleen de foto’s heb je internet voor nodig.
 
 ## Installeren op je telefoon
 
@@ -36,7 +37,7 @@ Bij je eerste bezoek zie je alleen Chapter 1. Volgende hoofdstukken ontgrendel j
 
 ## Bronnen
 
-De inhoud is samengesteld uit gidsen, wiki’s, video’s en meldingen van spelers. Belangrijke gegevens zoals kluiscodes en missables zijn tegen meerdere bronnen gecontroleerd.
+De inhoud is samengesteld uit gidsen, wiki’s, video’s en meldingen van spelers. Belangrijke gegevens zoals kluiscodes en missables zijn tegen meerdere bronnen gecontroleerd. De foto’s van voertuigen, wapens en dieren worden rechtstreeks van [gameta.gg](https://gameta.gg) geladen.
 
 ## Disclaimer
 
