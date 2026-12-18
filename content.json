@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "links": [
     {
       "label": "Interactieve kaart met alles (MapGenie)",
@@ -450,7 +450,7 @@
             {
               "id": "capri-cops",
               "title": "CPD Moreland 850 (Capri Cops)",
-              "text": "Geheime missie na Coffee Break. Als je je spullen uit de kofferbak van de politieauto haalt, ligt rechts het CPD Moreland 850-jachtgeweer. Laat je het liggen, dan krijg je het niet meer.",
+              "text": "Geheime missie, ook By Invitation Only genoemd. Laat je arresteren in het centrum van Capri, bij het bord Beacon Lane Market, of geef je daar over met 1 of 2 sterren. Gidsen zijn het oneens over wanneer het kan: na Coffee Break in Chapter 2 of pas in Chapter 3. Als je je spullen uit de kofferbak van de politieauto haalt, ligt rechts het CPD Moreland 850-jachtgeweer. Laat je het liggen, dan krijg je het niet meer.",
               "missable": true,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/cpd-moreland-850.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/cpd-moreland-850.webp"
@@ -555,7 +555,7 @@
             {
               "id": "scooter-bros",
               "title": "Overweeg Scooter Bros Premium",
-              "text": "Drie gratis leveringen per dag, gerepareerd en volgetankt, ook uit de takeldienst. De prijs van $12.500 komt uit één video en is niet bevestigd. Met GTA+ krijg je Premium gratis vanaf Chapter 3."
+              "text": "Drie gratis leveringen per dag, gerepareerd en volgetankt, ook uit de takeldienst. Premium kost $12.500 (twee bronnen noemen $12.000). Met GTA+ krijg je Premium gratis vanaf Chapter 3, en dan zijn het vijf leveringen per dag."
             },
             {
               "id": "outfit",
@@ -1054,6 +1054,12 @@
               "title": "Pete’s KZ-59 en de kluis van Pete",
               "text": "In de hangar van Pilot Pete op Sundown Private Airfield (Waning Sands), tijdens The Last Mile: achterkamer achter de rode deur, code 3718. Pak het wapen op de tafel en open de kluis vóór je aan boord gaat. Alleen Jason.",
               "missable": true
+            },
+            {
+              "id": "dwnply-k17",
+              "title": "DWNPLY’s K17 (Headliners)",
+              "text": "Blijf na de show in Club VYB, loop voorbij de DJ-booth naar de opslagruimte en dan de studio. Het pistool ligt op de grond.",
+              "missable": true
             }
           ]
         },
@@ -1085,6 +1091,11 @@
               "id": "apart",
               "title": "Jason en Lucia apart",
               "text": "Van Making Gainz tot VCIA Takedown zijn Jason en Lucia gescheiden. Doe wat je samen wilt doen dus vóór Making Gainz."
+            },
+            {
+              "id": "dwnply-schutzen-h4",
+              "title": "DWNPLY’s Schutzen",
+              "text": "Na Headliners (volgens één bron al na Cooties) staat zijn auto achter de Pay ’n’ Spray in Stockyard, naast Vice Vinyl, bewaakt door twee mannen. Registreren kost $9.500, verkopen levert $15.900 op."
             }
           ]
         },
@@ -1343,7 +1354,7 @@
             {
               "id": "h-onderwater",
               "title": "Underwater Discoveries: 33 van 33",
-              "text": "In de zeven scheepswrakreeksen van Kenton."
+              "text": "In de zeven scheepswrakreeksen van Kenton. Ook het Leviathan-skelet ten westen van Bobcat Key telt mee (Aquatic Bones)."
             },
             {
               "id": "h-lezen",
@@ -1892,6 +1903,18 @@
               "chapter": 4,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/vehicles/game/nagasaki-sfb-1000.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/vehicles/game/nagasaki-sfb-1000.webp"
+            },
+            {
+              "id": "gentrifier-comet",
+              "title": "Gentrifier Comet",
+              "text": "Gooi het paasei van de Bluegrass Antenna Mast (zie Easter eggs) en vernietig het Kitty Litter-lab in de Salton Condo (Take Out Kitty Litter, na Here, Kitty Kitty), in willekeurige volgorde. Daarna staat de auto op de parking bij de Salton, met een makelaar die aan het bellen is. Steel hem met de Key Cloner en registreer hem voor $9.350. Hoe lang je wacht, verschilt per bron: van dezelfde avond tot 2 à 4 in-game dagen.",
+              "chapter": 3
+            },
+            {
+              "id": "dwnply-schutzen",
+              "title": "DWNPLY’s Schutzen",
+              "text": "Achter de Pay ’n’ Spray in Stockyard, naast Vice Vinyl. Registreren kost $9.500, verkopen levert $15.900 op. Zie Chapter 4.",
+              "chapter": 4
             }
           ]
         },
@@ -4114,6 +4137,14 @@
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/guardia-brothers-fra.webp"
             },
             {
+              "id": "w-raul-s-cqb-556",
+              "title": "Raul’s CQB 556",
+              "text": "Sunset: Jason haalt het uit Rauls wapenkast op de woonboot. Je houdt het · Missie",
+              "chapter": 4,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/rauls-cqb-556.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-cqb-556.webp"
+            },
+            {
               "id": "w-star-spangled-556",
               "title": "Star Spangled 556",
               "text": "Phil’s Ammu-Nation, Southside · $3.050",
@@ -4607,6 +4638,14 @@
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/gun-nut-sms-01.webp"
             },
             {
+              "id": "w-mister-mangrove-laird-350",
+              "title": "Mister Mangrove Laird 350",
+              "text": "Van Kirk in Help Kirk Find Mr. Mangrove (Skunk Ape-reeks), als je in zijn helikopter stapt. Of je het houdt, is niet bekend · Missie",
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/mister-mangrove-laird-350.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/mister-mangrove-laird-350.webp",
+              "chapter": 2
+            },
+            {
               "id": "w-fincredible-laird-350",
               "title": "Fincredible Laird 350",
               "text": "Guns Aplenty!, Watson Bay · $2.000",
@@ -4767,6 +4806,15 @@
               "id": "w-president-russo-s-pistol",
               "title": "President Russo’s Pistol",
               "text": "Afgelegen strand ten noordoosten van Waning Sands (verhaalopdracht) · Missie"
+            },
+            {
+              "id": "w-dwnply-s-k17",
+              "title": "DWNPLY’s K17",
+              "text": "Headliners: blijf in Club VYB, loop voorbij de DJ-booth naar de opslagruimte en dan de studio. Het ligt op de grond · Missie",
+              "chapter": 4,
+              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/dwnplys-k17.webp",
+              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/dwnplys-k17.webp",
+              "missable": true
             },
             {
               "id": "w-sand-storm-es9",
@@ -5022,35 +5070,12 @@
           "title": "Locatie nog onbekend",
           "items": [
             {
-              "id": "w-raul-s-cqb-556",
-              "title": "Raul’s CQB 556",
-              "text": "Volgens gameta aan boord van Rauls jacht. Wanneer je erbij kunt, is nog niet bekend · Onbekend",
-              "chapter": 3,
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/rauls-cqb-556.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-cqb-556.webp"
-            },
-            {
               "id": "w-raul-s-heist-556",
               "title": "Raul’s Heist 556",
               "text": "Nog niet gevonden · Onbekend",
               "chapter": 3,
               "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/rauls-heist-556.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/rauls-heist-556.webp"
-            },
-            {
-              "id": "w-dwnply-s-k17",
-              "title": "DWNPLY’s K17",
-              "text": "Afgenomen van DWNPLY. Waar en wanneer is nog niet bekend · Onbekend",
-              "chapter": 3,
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/dwnplys-k17.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/dwnplys-k17.webp"
-            },
-            {
-              "id": "w-mister-mangrove-laird-350",
-              "title": "Mister Mangrove Laird 350",
-              "text": "Nog niet gevonden · Onbekend",
-              "image": "https://gameta.gg/_ipx/w_280&q_80/media/weapons/game/mister-mangrove-laird-350.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_560&q_80/media/weapons/game/mister-mangrove-laird-350.webp"
             }
           ]
         }
@@ -5102,7 +5127,7 @@
             {
               "id": "dr-overig",
               "title": "Tabblad ‘Other’",
-              "text": "Dit tabblad telt 23 dieren, waarvan er 21 bekend zijn: vooral verklede of bijzondere huisdieren en een paar gemuteerde of verzonnen dieren. De rest vul ik aan zodra ze gevonden zijn."
+              "text": "Dit tabblad telt 23 dieren: vooral verklede of bijzondere huisdieren en een paar gemuteerde of verzonnen dieren. Van Pretty Pig en Bob-cut Maltese is nog niet bekend waar ze zitten."
             }
           ]
         },
@@ -6516,7 +6541,7 @@
         },
         {
           "id": "overig",
-          "title": "Other (21 van 23 bekend)",
+          "title": "Other (23)",
           "items": [
             {
               "id": "d-burmese-python",
@@ -6558,7 +6583,8 @@
               "id": "d-polar-bear",
               "title": "Polar Bear",
               "image": "https://gameta.gg/_ipx/w_240&q_80/media/animals/game/polar-bear.webp",
-              "imageLarge": "https://gameta.gg/_ipx/w_480&q_80/media/animals/game/polar-bear.webp"
+              "imageLarge": "https://gameta.gg/_ipx/w_480&q_80/media/animals/game/polar-bear.webp",
+              "text": "Zit in een vrachtwagen van Leonida Animal Services. Zie Easter eggs."
             },
             {
               "id": "d-ride-em-chihuahua",
@@ -6654,6 +6680,16 @@
               "text": "Een wasbeer met een hemd en hoed in de Amerikaanse vlag.",
               "image": "https://gameta.gg/_ipx/w_240&q_80/media/animals/game/star-spangled-raccoon.webp",
               "imageLarge": "https://gameta.gg/_ipx/w_480&q_80/media/animals/game/star-spangled-raccoon.webp"
+            },
+            {
+              "id": "d-pretty-pig",
+              "title": "Pretty Pig",
+              "text": "Waar je dit dier vindt, is nog niet bekend."
+            },
+            {
+              "id": "d-bob-cut-maltese",
+              "title": "Bob-cut Maltese",
+              "text": "Waar je dit dier vindt, is nog niet bekend."
             }
           ]
         }
@@ -6795,7 +6831,7 @@
             {
               "id": "ue-electric-fang",
               "title": "Electric Fang Tattoo",
-              "text": "Chapter 1: tattooshop in Stockyard met meer dan 50 tatoeages voor beide personages, ontworpen door FAILE.",
+              "text": "Chapter 1: tattooshop in Stockyard met meer dan 50 tatoeages voor beide personages, ontworpen door FAILE. Achter de arcadekast zit een geheim: zie Easter eggs.",
               "chapter": 1
             },
             {
@@ -6863,7 +6899,7 @@
             {
               "id": "ue-gtaplus",
               "title": "GTA+",
-              "text": "Abonnees krijgen onder meer een garage in Crosstown met een Elegy en gratis Scooter Bros Premium, beide vanaf Chapter 3.",
+              "text": "Abonnees krijgen onder meer een garage in Crosstown met een Elegy en gratis Scooter Bros Premium (vijf gratis leveringen per dag in plaats van drie), beide vanaf Chapter 3.",
               "chapter": 3
             }
           ],
@@ -8204,6 +8240,11 @@
               "id": "hondensnacks",
               "title": "Leid waakhonden af",
               "text": "Koop Pet Treats in een buurtwinkel en gebruik ze om waakhonden af te leiden. Schiet naast een hond in de grond om hem weg te jagen in plaats van hem te doden."
+            },
+            {
+              "id": "busje-verstoppen",
+              "title": "Verstop je achterin een busje (werkt niet altijd)",
+              "text": "Spring achterin een geparkeerd busje, sluit de deuren en wacht. Volgens een virale clip lopen agenten er dan voorbij. Niet iedereen krijgt het voor elkaar: soms begint de politie op het busje te schieten."
             }
           ]
         },
@@ -8393,7 +8434,7 @@
             {
               "id": "r-thrillbilly",
               "title": "Thrillbilly Mud Club Radio",
-              "text": "Rock en nu-metal. Onder meer Linkin Park en Korn. Nog niet bevestigd: GTABase heeft er een pagina over, maar mogelijk is de zender alleen te horen bij de Mud Club."
+              "text": "Rock en nu-metal, alleen te horen rond de Mud Club. Volgens GTABase en gta.wiki speelt de zender nummers van The Chamber 106.6 (en mogelijk Dirty South Classics), plus twee eigen nummers: In The End van Linkin Park en Freak on a Leash van Korn. Nog niet bevestigd."
             }
           ],
           "info": true
@@ -8405,7 +8446,7 @@
             {
               "id": "r-circoloco",
               "title": "CircoLoco Records Radio",
-              "text": "House en techno van het Ibiza-label. Onder meer Skream, Chris Stussy, Seth Troxler en Prospa."
+              "text": "House en techno van het Ibiza-label. Onder meer Skream, Chris Stussy, Seth Troxler en Prospa. In Rhythm of the Night van Michael Bibi zit een verborgen stem: zie Easter eggs."
             },
             {
               "id": "r-worldwide",
@@ -8813,6 +8854,37 @@
               "id": "ee-cool-dog",
               "title": "Cool Dog vindt geld",
               "text": "Cool Dog kan je naar een verborgen voorraad cash leiden (één bron)."
+            },
+            {
+              "id": "ee-killer-karen",
+              "title": "Killer Karen in Lake Bonner",
+              "text": "Ga na middernacht en alleen naar Lake Bonner (Waning Sands). Bekijk vier slachtoffers met een briefje; voor het laatste, in een SCOOP-container, heb je de Cut-Off Tool nodig. Daarna gaat de zijdeur van Karens huis in het noordwesten open. Pak het notitieboek met HOA-regels en verdedig je. Beloning: $400 uit een doos in de garage en haar crossmotor (één bron noemt hem Maibatsu Memorial Sanchez).",
+              "chapter": 3
+            },
+            {
+              "id": "ee-leviathan",
+              "title": "Leviathan-skelet",
+              "text": "Ongeveer 1 km west-zuidwest van Bobcat Key, op zo’n 20 m diepte. Neem een boot en duikuitrusting mee, en let op haaien. Telt als Aquatic Bones mee voor de Underwater Discoveries (100%), maar levert niets op."
+            },
+            {
+              "id": "ee-tootsie",
+              "title": "Tootsie, de pratende koe",
+              "text": "In de boomgaarden tegenover Howe Dairy, ten westen van Ambrosia. Laad je haar in de trailer, dan krijg je $1.000. Laat je haar vrij, dan zie je haar volgens verschillende gidsen later terug met Kyle aan de Emerald River."
+            },
+            {
+              "id": "ee-ijsbeer",
+              "title": "IJsbeer in een vrachtwagen",
+              "text": "Activisten van de Dodos houden een vrachtwagen van Leonida Animal Services tegen. Open je hem, dan valt de ijsbeer de activisten aan. Kies je Run Them Over, dan blijft de beer opgesloten. Een foto van het karkas levert bij Bret $9.800 tot $17.250 op, meer bij een nette kill. De vrachtwagen is gemeld in Vice City en in Waning Sands."
+            },
+            {
+              "id": "ee-circoloco-stem",
+              "title": "Verborgen stem op CircoLoco",
+              "text": "Ongeveer 1:48 in Rhythm of the Night van Michael Bibi op CircoLoco Records Radio zit een vervormde stem. Ze beschrijft een verborgen stad onder palmen aan zee en een brandende vuurtoren. Niemand vond de plek al, en Rockstar reageerde niet."
+            },
+            {
+              "id": "ee-flessen",
+              "title": "Flessenpost in de Shoeless Keys",
+              "text": "Zes flessen op de zandbanken ten westen en noordwesten van Key Lento, elk bij een opvallend voorwerp zoals een emmer of frisbee. Samen vertellen ze het verhaal van Yordanis Castillo Perez, vast op een boot. Er hoort geen beloning bij en ze zijn niet nodig voor 100%. Volgens sommige gidsen moet je de fles kapotschieten, volgens andere volstaat Examine."
             }
           ]
         },
@@ -8863,12 +8935,30 @@
             {
               "id": "ee-freddie",
               "title": "Bunker van Freddie Gibbs",
-              "text": "Noordwesten van North Leonard County. Spring over het hek via de watertoren, ontwijk de mijnen met Focus en noteer het nummer. Na 1 à 2 dagen krijg je een sms. Ga terug via de tractoren en kies of je blijft of vertrekt. Beloning: Freddie’s Dubsta, en orkanen worden vrijgespeeld. Blijf je, dan krijg je een pyjama maar daalt je relatie."
+              "text": "Noordwesten van North Leonard County. Spring over het hek via de watertoren, ontwijk de mijnen met Focus en noteer het nummer. Na 1 à 2 dagen krijg je een sms. Ga terug via de tractoren en kies of je blijft of vertrekt. Beloning: Freddie’s Dubsta, en orkanen worden vrijgespeeld. De pyjama (Cream Bunny Print Pajama T-Shirt en Shorts) krijg je alleen als Lucia en als je blijft. Bel Jason vóór je Stay kiest, anders daalt jullie relatie. Als Jason of als je vertrekt, mis je de pyjama: sla vooraf op.",
+              "missable": true
             },
             {
               "id": "ee-vercetti",
-              "title": "Tommy Vercetti-portaal (onbevestigd)",
-              "text": "Volgens één bron: ontsnap met zes sterren in een tank naar de LPL Turtle Head-centrale en je belandt in de Malibu Club van 2002."
+              "title": "Tommy Vercetti-portaal",
+              "text": "Alleen als Jason. Haal in de Badger R&D-toren in Key Lento de hendel over en druk op de knop bij de tv. Zet daarna de 12 LPL-onderstations in een vaste volgorde aan (zoek de route op: bronnen verschillen over de laatste stop), tot je de tekst U-235 REACTOR2 19-06 krijgt. Ga tussen 19 en 6 uur naar Reactor 2 van de Turtle Head Power Station. Je belandt in de Malibu Club van 2002, met Kent Paul, en komt buiten aan de Paradiso. Beloning: een blauw Hawaïhemd (voor Jason en Lucia) en een motor waarvan de naam per bron verschilt. Snel reizen, van personage wisselen, doodgaan, gearresteerd worden of een verkeerd onderstation zet de puzzel terug. Komt de politie naar de centrale, dan werkt het portaal niet: sla eerst op."
+            },
+            {
+              "id": "ee-arcade-faile",
+              "title": "Arcadekast in Electric Fang (Ultimate Edition)",
+              "text": "Gebruik ’s nachts de DELUXX-kast in de achterkamer van Electric Fang Tattoo in Stockyard. Daarna kun je de geheime rugtattoo Butterfly Lady kopen ($6.620). Gebruik de kast opnieuw terwijl je hem draagt en haal een gratis kledingstuk bij Stock 305. Lucia kan pas vanaf Chapter 2 tatoeages laten zetten.",
+              "chapter": 1
+            },
+            {
+              "id": "ee-paarse-beker",
+              "title": "Paarse beker in Big House Storage",
+              "text": "Ga alleen naar Big House Storage in Crosstown. Op de opslagverdieping staat achter een blauw rolluik met een rode SCARED SHIT-sticker een beker met een paars drankje. Drink ervan en je wordt wakker in vrije val boven de stad: open snel je parachute. Je krijgt de Scared Shit Coveralls. Sla eerst op.",
+              "chapter": 3
+            },
+            {
+              "id": "ee-peewees",
+              "title": "Peewees-billboards (Mr Enigma)",
+              "text": "Scan de vier Peewees-billboards van Mr Enigma met WAiNK, één per county. Hun letters vormen BELVILLE. Spreek de manager van de Peewees in Belville aan voor de Mr Enigma x Peewees-pet en -T-shirt. Draag je beide, dan zijn de maaltijden bij Peewees gratis (drankjes niet)."
             }
           ]
         },
@@ -8953,6 +9043,16 @@
               "id": "ee-scarface",
               "title": "Scarface",
               "text": "Sunlite Motel aan Shore Drive, Ocean Beach, tussen 12 en 13 uur. Op de tweede verdieping ligt ook de Little Friend W-10."
+            },
+            {
+              "id": "ee-blista",
+              "title": "Back to the Future-Blista",
+              "text": "Een zilveren ’85 Dinka Blista met nummerplaat FLX PWRD, voor een villa aan het strand in het noorden van Waning Sands. Geen alarm of tracker. Registreer je hem ($2.750), dan verdwijnt de nummerplaat. De virale DeLorean-video’s zijn nep."
+            },
+            {
+              "id": "ee-stranger-things",
+              "title": "Stranger Things-grot (onbevestigd)",
+              "text": "Volgens één bron: een grot in Manifest Canyon, het makkelijkst te vinden vanuit een helikopter. Binnen liggen afval en een fiets, de dagen staan afgestreept op de muur, en een gat geeft flikkerend wit en blauw licht."
             }
           ]
         }
